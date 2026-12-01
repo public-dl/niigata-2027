@@ -1119,6 +1119,32 @@ def seo_transform(fname, s):
         fail(f"{fname}: no meta description anchor found")
     return s.replace(anchor, anchor + "\n" + block(fname, m).rstrip(), 1)
 
+def _urlset(urls):
+    body = "\n".join(f"""  <url>
+    <loc>{u}</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>""" for u in urls)
+    return """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+""" + body + "\n</urlset>\n"
+
+def sitemap_files():
+    by_lang = {"en": [], "ja": [], "fr": []}
+    for g in GROUPS:
+        for f in g:
+            by_lang[LANG_OF[f]].append(url_of(f))
+    files = {}
+    for lang in ("en", "ja", "fr"):
+        files[f"sitemap-{lang}.xml"] = _urlset(by_lang[lang])
+    index_entries = "\n".join(f"""  <sitemap>
+    <loc>{ROOT}sitemap-{lang}.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>""" for lang in ("en", "ja", "fr"))
+    files["sitemap.xml"] = """<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+""" + index_entries + "\n</sitemapindex>\n"
+    return files
+
 def sitemap_text():
     entries = []
     for g in GROUPS:
@@ -1191,7 +1217,7 @@ def main():
         if not p.exists():
             fail(f"missing page {fname} (expected in the repository)")
         outputs[fname] = seo_transform(fname, p.read_text(encoding="utf-8"))
-    outputs["sitemap.xml"] = sitemap_text()
+    outputs.update(sitemap_files())
     outputs["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {ROOT}sitemap.xml\n"
 
     # ---- validation of the generated output (nothing written yet) ----
