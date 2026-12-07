@@ -1,20 +1,34 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "total": 181,
  "counts": {
-  "ok": 122,
+  "ok": 139,
   "dead": 0,
-  "restricted": 56,
-  "error": 3
+  "restricted": 33,
+  "error": 9
  },
  "dead": [],
  "errors": [
   [
    "酒蔵",
+   "越後桜酒造株式会社",
+   "https://www.echigozakura.co.jp",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "原酒造株式会社",
+   "http://www.harashuzou.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
    "猪又酒造株式会社",
    "http://www.tsukimizunoike.com/",
    "error",
-   "RemoteDisconnected: Remote end closed connection without response"
+   "URLError: <urlopen error timed out>"
   ],
   [
    "酒蔵",
@@ -29,6 +43,34 @@
    "http://www.morohashi-shuzo.co.jp/",
    "error",
    "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "笹祝酒造株式会社",
+   "http://www.sasaiwai.com",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "塩川酒造株式会社",
+   "https://www.shiokawa.biz",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "雪椿酒造株式会社",
+   "http://www.yukitsubaki.co.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "STEAK FIVE",
+   "http://www.kyosagami.jp/five/",
+   "error",
+   "URLError: <urlopen error timed out>"
   ]
  ],
  "restricted": [
@@ -41,45 +83,10 @@
   ],
   [
    "酒蔵",
-   "雪と里山醸造所",
-   "https://www.instagram.com/snow_satoyama/",
-   "restricted",
-   "429"
-  ],
-  [
-   "酒蔵",
    "合資会社竹田酒造店",
    "http://www.katafune.jp/",
    "restricted",
    "403"
-  ],
-  [
-   "酒蔵",
-   "雪椿酒造株式会社",
-   "http://www.yukitsubaki.co.jp/",
-   "restricted",
-   "403"
-  ],
-  [
-   "古町",
-   "酒と飯 古今",
-   "https://www.instagram.com/saketomeshi_cocon/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "古町さいとう",
-   "https://www.instagram.com/furumachisaito/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "柳都古町 旬菜 すゞ家",
-   "https://www.instagram.com/suzuya_ryuto_furumachi",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -90,24 +97,10 @@
   ],
   [
    "古町",
-   "あがの割烹 千原六助",
-   "https://www.instagram.com/chihara.rokusuke/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
    "さい三郎",
    "https://tabelog.com/niigata/A1501/A150101/15005829/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "ひとてま小皿 くわばら",
-   "https://www.instagram.com/hitotema_kuwabara",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -122,13 +115,6 @@
    "https://tabelog.com/niigata/A1501/A150101/15015177/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "腹ぺこむっこ",
-   "https://www.instagram.com/harapecomucco/",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -174,31 +160,10 @@
   ],
   [
    "古町",
-   "居酒屋 ひゃくさい",
-   "https://www.instagram.com/hyakusai.furumachi/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "佐渡自然食レストラン 貴支",
-   "https://www.instagram.com/sado_takashi0901",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
    "新堀寿司",
    "https://tabelog.com/niigata/A1501/A150101/15001547/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "すし 黒衣",
-   "https://www.instagram.com/sushi_kurogo/",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -279,24 +244,10 @@
   ],
   [
    "古町",
-   "winebar Chouette",
-   "https://www.instagram.com/wine_bar_chouette",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
    "ワインバー コルク",
    "https://tabelog.com/niigata/A1501/A150101/15015206/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "ワイン屋えいち",
-   "https://www.instagram.com/wine_eichi/",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -307,31 +258,10 @@
   ],
   [
    "古町",
-   "Jyozo",
-   "https://www.instagram.com/jyozo2009",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
    "くまじ（孫四郎そば）",
    "https://tabelog.com/niigata/A1501/A150101/15021911/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "西堀そば",
-   "https://www.instagram.com/nishibori_soba/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "らぁめん 倉井",
-   "https://www.instagram.com/ramen_kurai/",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -342,31 +272,10 @@
   ],
   [
    "古町",
-   "めん処 乃木",
-   "https://www.instagram.com/mendokoro_nogi/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
    "リストランテ イタリアーノ イン サリータ",
    "https://lasalita-niigata.com/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "おこめとぶどう こふ",
-   "https://www.instagram.com/risoevitigno.cof.it/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "bistro meiku（ビストロメイク）",
-   "https://www.instagram.com/bistro___meiku",
-   "restricted",
-   "429"
   ],
   [
    "古町",
@@ -391,38 +300,10 @@
   ],
   [
    "古町",
-   "ふるまち見上",
-   "https://www.instagram.com/furumachi.mikami/",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "旬菜中華 十嵐",
-   "https://www.instagram.com/tougarasi2023",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
    "中国料理 慶龍飯店",
    "https://tabelog.com/niigata/A1501/A150101/15004909/",
    "restricted",
    "403"
-  ],
-  [
-   "古町",
-   "小皿中華 non-",
-   "https://www.instagram.com/non_kozara_chuka",
-   "restricted",
-   "429"
-  ],
-  [
-   "古町",
-   "宇呀（うが）",
-   "https://www.instagram.com/restaurant_uga/",
-   "restricted",
-   "429"
   ]
  ]
 }
