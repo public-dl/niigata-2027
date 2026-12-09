@@ -18,9 +18,9 @@ import html, json, re, sys, pathlib
 ROOT_DIR = pathlib.Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 
-GENRES = ["jp", "sushi", "bar", "soba", "west", "other"]
+GENRES = ["jp", "sushi", "bar", "soba", "west", "other", "breakfast"]
 GENRE_COLORS = {"jp": "#1f5c3d", "sushi": "#b3402a", "bar": "#6b3fa0",
-                "soba": "#20508c", "west": "#b8860b", "other": "#555f58"}
+                "soba": "#20508c", "west": "#b8860b", "other": "#555f58", "breakfast": "#c25e1e"}
 
 # Populated by main() from the JSON data files.
 SHOPS = []      # furumachi entries (JSON order)
@@ -527,11 +527,11 @@ def build_fr():
 # === Furumachi directory templates (from data/build_furumachi_pages.py) ===
 GENRE_TITLES = {
  "en": {"jp": "Japanese, kappo & izakaya", "sushi": "Sushi", "bar": "Bars",
-        "soba": "Soba & noodles", "west": "French, Italian & Western", "other": "Yakitori & more"},
+        "soba": "Soba & noodles", "west": "French, Italian & Western", "other": "Yakitori & more", "breakfast": "Breakfast"},
  "ja": {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー",
-        "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他"},
+        "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他", "breakfast": "朝食"},
  "fr": {"jp": "Cuisine japonaise, kappo & izakaya", "sushi": "Sushis", "bar": "Bars",
-        "soba": "Soba & nouilles", "west": "Français, italien & occidental", "other": "Yakitori & autres"},
+        "soba": "Soba & nouilles", "west": "Français, italien & occidental", "other": "Yakitori & autres", "breakfast": "Petit-déjeuner"},
 }
 
 # Recommended blurbs, carried over from the top pages' wording.
@@ -739,7 +739,7 @@ def furumachi_map_page(lang):
                  "Click a pin for the shop's note, hours and website. Pins are coloured by genre. "
                  f"{NFULL} pins sit on the shop's exact street number; the rest are placed at street or block level, so treat each pin as “on this street, around here”.")
         back, backhref, o1, o1h, o2, o2h = "← Furumachi: 100 places", "furumachi.html", "日本語版", "furumachi-map-ja.html", "Version française", "furumachi-map-fr.html"
-        legend = {"jp": "Japanese / kappo / izakaya", "sushi": "Sushi", "bar": "Bars", "soba": "Soba & noodles", "west": "French / Italian / Western", "other": "Yakitori & more"}
+        legend = {"jp": "Japanese / kappo / izakaya", "sushi": "Sushi", "bar": "Bars", "soba": "Soba & noodles", "west": "French / Italian / Western", "other": "Yakitori & more", "breakfast": "Breakfast"}
         popup = """`<strong>${p.en}</strong><br><span style="color:#5c665f">${p.ja}</span><br>${p.note_en}<br>${p.hours[1]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "")"""
         tooltip = "p.en"
@@ -755,7 +755,7 @@ def furumachi_map_page(lang):
                  "Cliquez sur un repère pour la note, les horaires et le site de l'établissement. Les repères sont colorés par genre. "
                  f"{NFULL} repères sont sur le numéro exact de l'établissement ; les autres sont placés au niveau de la rue ou du pâté de maisons — considérez chaque repère comme « dans cette rue, par ici ».")
         back, backhref, o1, o1h, o2, o2h = "← Furumachi : 100 adresses", "furumachi-fr.html", "English version", "furumachi-map.html", "日本語版", "furumachi-map-ja.html"
-        legend = {"jp": "Japonais / kappo / izakaya", "sushi": "Sushis", "bar": "Bars", "soba": "Soba & nouilles", "west": "Français / italien / occidental", "other": "Yakitori & autres"}
+        legend = {"jp": "Japonais / kappo / izakaya", "sushi": "Sushis", "bar": "Bars", "soba": "Soba & nouilles", "west": "Français / italien / occidental", "other": "Yakitori & autres", "breakfast": "Petit-déjeuner"}
         popup = """`<strong>${p.en}</strong><br><span style="color:#5c665f">${p.ja}</span><br>${p.note_fr}<br>${p.hours[2]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "")"""
         tooltip = "p.en"
@@ -771,7 +771,7 @@ def furumachi_map_page(lang):
                  "ピンを押すと、店の一言・営業時間目安・公式サイトが表示されます。色はジャンル別です。"
                  f"{NFULL}店は番地まで特定した位置、それ以外は通り・番町レベルの位置ですので、ピンは「この通りのこのあたり」とお考えください。")
         back, backhref, o1, o1h, o2, o2h = "← 古町100店", "furumachi-ja.html", "English version", "furumachi-map.html", "Version française", "furumachi-map-fr.html"
-        legend = {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー", "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他"}
+        legend = {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー", "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他", "breakfast": "朝食"}
         popup = """`<strong>${p.ja}</strong><br>${p.note_ja}<br>${p.hours[0]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト等</a>` : "")"""
         tooltip = "p.ja"
