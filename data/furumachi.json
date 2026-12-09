@@ -1820,26 +1820,6 @@
     "precision": "full"
   },
   {
-    "slug": "juban",
-    "genre": "soba",
-    "ja": "ラーメン拾番",
-    "en": "Ramen Jūban",
-    "addr": "新潟市中央区古町通10-1664",
-    "note_ja": "1977年創業、煮干し塩の〆ラーメン",
-    "note_en": "Since 1977; a niboshi-salt ramen to end the night",
-    "note_fr": "Depuis 1977 ; ramen de fin de soirée au sel et au niboshi",
-    "hours": [
-      "18:00–翌2:00（水・日休）",
-      "18:00–02:00 (closed Wed & Sun)",
-      "18:00–02:00 (fermé mer. et dim.)"
-    ],
-    "url": "https://tabelog.com/niigata/A1501/A150101/15003285/",
-    "rec": null,
-    "lat": 37.926643,
-    "lng": 139.045761,
-    "precision": "full"
-  },
-  {
     "slug": "jo",
     "genre": "other",
     "ja": "鉄板・備長炭火焼 ジョー",
@@ -1997,6 +1977,26 @@
     "rec": null,
     "lat": 37.925114,
     "lng": 139.04808,
+    "precision": "full"
+  },
+  {
+    "slug": "takuzo",
+    "genre": "breakfast",
+    "ja": "越後たくぞう",
+    "en": "Echigo Takuzō",
+    "addr": "新潟市中央区古町通8-1436",
+    "note_ja": "お米が主役のごはん屋、羽釜炊きコシヒカリと十三日熟成の焼き鮭、朝7時から",
+    "note_en": "Rice is the star — hagama-cooked Koshihikari and 13-day-aged grilled salmon, from 7 a.m.",
+    "note_fr": "Le riz est la vedette : Koshihikari cuit au hagama et saumon grillé affiné treize jours, dès 7 h",
+    "hours": [
+      "7:00–10:00（L.O. 9:30）／11:00–14:00（L.O. 13:30）（火曜休）",
+      "07:00–10:00 (L.O. 09:30) / 11:00–14:00 (L.O. 13:30) (closed Tue)",
+      "07:00–10:00 (dernière commande 09:30) / 11:00–14:00 (dernière commande 13:30) (fermé mar.)"
+    ],
+    "url": "https://echigo-takuzo-lp.dawndishproject.com/",
+    "rec": null,
+    "lat": 37.92384,
+    "lng": 139.045547,
     "precision": "full"
   }
 ]
