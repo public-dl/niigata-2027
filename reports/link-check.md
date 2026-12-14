@@ -1,16 +1,9 @@
-# リンクチェック 2026-12-07
-対象 181 件（酒蔵と古町の公式リンク等）: 正常 139 / リンク切れ 0 / 制限の可能性 33 / エラー 9
+# リンクチェック 2026-12-14
+対象 181 件（酒蔵と古町の公式リンク等）: 正常 146 / リンク切れ 0 / 制限の可能性 33 / エラー 2
 
 ## エラー（5xx・接続不可など）
-- [古町] STEAK FIVE — http://www.kyosagami.jp/five/ （URLError: <urlopen error timed out>）
-- [酒蔵] 原酒造株式会社 — http://www.harashuzou.com/ （URLError: <urlopen error timed out>）
-- [酒蔵] 塩川酒造株式会社 — https://www.shiokawa.biz （URLError: <urlopen error timed out>）
-- [酒蔵] 株式会社丸山酒造場 — https://maruyama-shuzojo.jp （URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)>）
 - [酒蔵] 猪又酒造株式会社 — http://www.tsukimizunoike.com/ （URLError: <urlopen error timed out>）
-- [酒蔵] 笹祝酒造株式会社 — http://www.sasaiwai.com （URLError: <urlopen error timed out>）
 - [酒蔵] 諸橋酒造株式会社 — http://www.morohashi-shuzo.co.jp/ （URLError: <urlopen error timed out>）
-- [酒蔵] 越後桜酒造株式会社 — https://www.echigozakura.co.jp （URLError: <urlopen error timed out>）
-- [酒蔵] 雪椿酒造株式会社 — http://www.yukitsubaki.co.jp/ （URLError: <urlopen error timed out>）
 
 ## アクセス制限の可能性（401/403など、自動アクセス遮断）
 - [古町] Bar Laric — https://tabelog.com/niigata/A1501/A150101/15021619/ （403）
@@ -30,7 +23,6 @@
 - [古町] カフェ&バー スープ — https://tabelog.com/niigata/A1501/A150101/15018764/ （403）
 - [古町] クチーナ ヴィットーリア — https://tabelog.com/niigata/A1501/A150101/15025156/ （403）
 - [古町] ラーメン 古町 浦咲 — https://tabelog.com/niigata/A1501/A150101/15020010/ （403）
-- [古町] ラーメン拾番 — https://tabelog.com/niigata/A1501/A150101/15003285/ （403）
 - [古町] リストランテ イタリアーノ イン サリータ — https://lasalita-niigata.com/ （403）
 - [古町] ワインバー コルク — https://tabelog.com/niigata/A1501/A150101/15015206/ （403）
 - [古町] 中国料理 慶龍飯店 — https://tabelog.com/niigata/A1501/A150101/15004909/ （403）
@@ -46,3 +38,4 @@
 - [古町] 翁寿し — https://tabelog.com/niigata/A1501/A150101/15001306/ （403）
 - [酒蔵] 久須美酒造株式会社 — https://www.facebook.com/profile.php?id=100057280607069 （400）
 - [酒蔵] 合資会社竹田酒造店 — http://www.katafune.jp/ （403）
+- [酒蔵] 雪椿酒造株式会社 — http://www.yukitsubaki.co.jp/ （403）

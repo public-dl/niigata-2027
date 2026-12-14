@@ -1,28 +1,14 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "total": 181,
  "counts": {
-  "ok": 139,
+  "ok": 146,
   "dead": 0,
   "restricted": 33,
-  "error": 9
+  "error": 2
  },
  "dead": [],
  "errors": [
-  [
-   "酒蔵",
-   "越後桜酒造株式会社",
-   "https://www.echigozakura.co.jp",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "原酒造株式会社",
-   "http://www.harashuzou.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
   [
    "酒蔵",
    "猪又酒造株式会社",
@@ -32,43 +18,8 @@
   ],
   [
    "酒蔵",
-   "株式会社丸山酒造場",
-   "https://maruyama-shuzojo.jp",
-   "error",
-   "URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1147)>"
-  ],
-  [
-   "酒蔵",
    "諸橋酒造株式会社",
    "http://www.morohashi-shuzo.co.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "笹祝酒造株式会社",
-   "http://www.sasaiwai.com",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "塩川酒造株式会社",
-   "https://www.shiokawa.biz",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "雪椿酒造株式会社",
-   "http://www.yukitsubaki.co.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "STEAK FIVE",
-   "http://www.kyosagami.jp/five/",
    "error",
    "URLError: <urlopen error timed out>"
   ]
@@ -85,6 +36,13 @@
    "酒蔵",
    "合資会社竹田酒造店",
    "http://www.katafune.jp/",
+   "restricted",
+   "403"
+  ],
+  [
+   "酒蔵",
+   "雪椿酒造株式会社",
+   "http://www.yukitsubaki.co.jp/",
    "restricted",
    "403"
   ],
@@ -288,13 +246,6 @@
    "古町",
    "焼鳥 まつ本",
    "https://tabelog.com/niigata/A1501/A150101/15014644/",
-   "restricted",
-   "403"
-  ],
-  [
-   "古町",
-   "ラーメン拾番",
-   "https://tabelog.com/niigata/A1501/A150101/15003285/",
    "restricted",
    "403"
   ],
