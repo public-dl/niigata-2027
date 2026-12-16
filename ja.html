@@ -75,6 +75,20 @@
   .guidestrip .sep { color:var(--vermillion); margin:0 .45rem; }
   .access-video { width:100%; display:block; border-radius:6px; margin-top:1.2rem; }
   .music-credit { font-size:.82rem; color:#5c665f; margin-top:.4rem; }
+  .statband { display:flex; gap:1rem; flex-wrap:wrap; max-width:880px; margin:1.4rem auto 0; padding:0 1.2rem; }
+  .statband .stat { flex:1 1 150px; background:var(--card); border:1px solid #ddd5c3; border-top:4px solid var(--vermillion); padding:.9rem 1rem; text-align:center; }
+  .statband .num { font-size:1.6rem; color:var(--accent); display:block; line-height:1.25; font-weight:bold; }
+  .statband .lbl { font-size:.82rem; color:#5c665f; }
+  .navcards { display:grid; grid-template-columns:repeat(4,1fr); gap:.9rem; max-width:880px; margin:1.1rem auto 0; padding:0 1.2rem; }
+  .ncard { background:var(--card); border:1px solid #ddd5c3; box-shadow:0 1px 4px rgba(29,42,36,.08); text-decoration:none; color:var(--ink); display:block; }
+  .ncard img { width:100%; aspect-ratio:3/2; object-fit:cover; display:block; }
+  .ncard .nt { padding:.55rem .8rem .7rem; font-size:.95rem; }
+  .ncard .nt strong { color:var(--accent); display:block; font-size:1.02rem; }
+  .ncard:hover .nt strong { text-decoration:underline; }
+  @media (max-width:640px){ .navcards { grid-template-columns:repeat(2,1fr); } }
+  .gcard { box-shadow:0 1px 4px rgba(29,42,36,.08); }
+  .badge { box-shadow:0 1px 4px rgba(29,42,36,.08); }
+
 </style>
 </head>
 <body>
@@ -85,7 +99,18 @@
     <p>ナショナルジオグラフィックとコンデナスト・トラベラーが、そろって新潟県を選びました。日本で選ばれたのは新潟だけです。2誌が何を見たのかを、新潟から紹介します。</p>
   </div>
 </header>
-<div class="guidestrip"><strong>ガイドと地図：</strong> 酒蔵92軒 <a href="sake-ja.html">一覧</a>・<a href="map-ja.html">地図</a><span class="sep">｜</span>古町100店 <a href="furumachi-ja.html">一覧</a>・<a href="furumachi-map-ja.html">地図</a><span class="sep">｜</span>寿司30店 <a href="sushi-ja.html">特集</a>・<a href="sushi-map-ja.html">地図</a><span class="sep">｜</span>燕三条 <a href="tsubame-sanjo-ja.html">特集</a></div>
+<div class="statband">
+  <div class="stat"><span class="num">2誌</span><span class="lbl">日本で唯一、両誌に選出</span></div>
+  <div class="stat"><span class="num">92軒</span><span class="lbl">県内の酒蔵</span></div>
+  <div class="stat"><span class="num">100店</span><span class="lbl">古町の食べる・飲む</span></div>
+  <div class="stat"><span class="num">85日間</span><span class="lbl">大地の芸術祭 2027</span></div>
+</div>
+<nav class="navcards">
+  <a class="ncard" href="sake-ja.html"><img src="images/guide_sake.jpg" alt="今代司酒造"><span class="nt"><strong>酒蔵</strong>全92軒の一覧と地図</span></a>
+  <a class="ncard" href="furumachi-ja.html"><img src="images/guide_furumachi2.jpg" alt="古町の料亭「鍋茶屋」"><span class="nt"><strong>古町</strong>食べる・飲む100店</span></a>
+  <a class="ncard" href="sushi-ja.html"><img src="images/guide_sushi2.jpg" alt="寿司カウンター"><span class="nt"><strong>寿司</strong>新潟市の30店特集</span></a>
+  <a class="ncard" href="tsubame-sanjo-ja.html"><img src="images/tsubame_cutlery.jpg" alt="燕三条の職人"><span class="nt"><strong>燕三条</strong>カトラリーの街の特集</span></a>
+</nav>
 <div class="lang"><a href="index.html">English version</a> · <a href="fr.html">Version française</a></div>
 <main>
 
@@ -95,16 +120,6 @@
   <div class="badges">
     <div class="badge"><strong>ナショナルジオグラフィック「Best of the World 2027」</strong>2026年10月20日発表、全25か所。選出理由は、大地の芸術祭と、何世紀も続く発酵文化。</div>
     <div class="badge"><strong>コンデナスト・トラベラー「The 27 Best Places to Go in 2027」</strong>2026年11月13日発表、全27か所。見出しは「芸術によって生まれ変わる風景」。大都市を離れる再生型の旅のモデルとして紹介されました。</div>
-  </div>
-</section>
-
-<section id="international-press">
-  <h2>海外メディアが伝える新潟</h2>
-  <p>米国2誌の選出に続いて、海外のメディアでも新潟が紹介されています。独自の旅行先選出と、既存報道の紹介は区別して掲載します。</p>
-  <div class="badges">
-    <div class="badge"><strong>EnVols（独自選出と特集）</strong><p>清津峡のアート、星峠の棚田、越後妻有、温泉を紹介。2027年の旅行先10選にも新潟を選んでいます。</p><a href="https://www.en-vols.com/en/getaways/travel/japan-niigata-visit/">新潟特集（英語）</a> · <a href="https://www.en-vols.com/en/getaways/travel/best-places-travel-2027/">2027年の旅行先10選（英語）</a></div>
-    <div class="badge"><strong>Sumikai（続報）</strong><p>コンデナストの選出を伝え、古町の歴史的建築を生かした宿にも触れています。</p><a href="https://sumikai.com/nachrichten-aus-japan/conde-nast-traveler-empfiehlt-japans-praefektur-niigata-als-reiseziel-fuer-2027-383902/">記事を読む（ドイツ語）</a> · <a href="furumachi-ja.html">古町ガイド</a></div>
-    <div class="badge"><strong>YAPPARI（FNN報道の紹介）</strong><p>日本のFNNの報道をフランス語で紹介。南魚沼の里山、清津峡、日本酒などを取り上げています。</p><a href="https://yappari.fr/a/niigata-choisie-par-deux-magazines-de-voyage-americains-comme-destination-2027-1523166">記事を読む（フランス語）</a></div>
   </div>
 </section>
 
