@@ -74,6 +74,20 @@
   .guidestrip .sep { color:var(--vermillion); margin:0 .45rem; }
   .access-video { width:100%; display:block; border-radius:6px; margin-top:1.2rem; }
   .music-credit { font-size:.82rem; color:#5c665f; margin-top:.4rem; }
+  .statband { display:flex; gap:1rem; flex-wrap:wrap; max-width:880px; margin:1.4rem auto 0; padding:0 1.2rem; }
+  .statband .stat { flex:1 1 150px; background:var(--card); border:1px solid #ddd5c3; border-top:4px solid var(--vermillion); padding:.9rem 1rem; text-align:center; }
+  .statband .num { font-size:1.6rem; color:var(--accent); display:block; line-height:1.25; font-weight:bold; }
+  .statband .lbl { font-size:.82rem; color:#5c665f; }
+  .navcards { display:grid; grid-template-columns:repeat(4,1fr); gap:.9rem; max-width:880px; margin:1.1rem auto 0; padding:0 1.2rem; }
+  .ncard { background:var(--card); border:1px solid #ddd5c3; box-shadow:0 1px 4px rgba(29,42,36,.08); text-decoration:none; color:var(--ink); display:block; }
+  .ncard img { width:100%; aspect-ratio:3/2; object-fit:cover; display:block; }
+  .ncard .nt { padding:.55rem .8rem .7rem; font-size:.95rem; }
+  .ncard .nt strong { color:var(--accent); display:block; font-size:1.02rem; }
+  .ncard:hover .nt strong { text-decoration:underline; }
+  @media (max-width:640px){ .navcards { grid-template-columns:repeat(2,1fr); } }
+  .gcard { box-shadow:0 1px 4px rgba(29,42,36,.08); }
+  .badge { box-shadow:0 1px 4px rgba(29,42,36,.08); }
+
 </style>
 </head>
 <body>
@@ -84,7 +98,18 @@
     <p>National Geographic and Condé Nast Traveler both picked Niigata Prefecture — and no other part of Japan. Here is what they saw, explained from Niigata itself.</p>
   </div>
 </header>
-<div class="guidestrip"><strong>Guides &amp; maps:</strong> 92 sake breweries — <a href="sake.html">List</a> · <a href="map.html">Map</a><span class="sep">|</span>Furumachi 100 — <a href="furumachi.html">List</a> · <a href="furumachi-map.html">Map</a><span class="sep">|</span>Sushi 30 — <a href="sushi.html">Feature</a> · <a href="sushi-map.html">Map</a><span class="sep">|</span>Tsubame-Sanjo — <a href="tsubame-sanjo.html">Feature</a></div>
+<div class="statband">
+  <div class="stat"><span class="num">2 lists</span><span class="lbl">Japan's only double selection</span></div>
+  <div class="stat"><span class="num">92</span><span class="lbl">sake breweries in the prefecture</span></div>
+  <div class="stat"><span class="num">100</span><span class="lbl">Furumachi places to eat & drink</span></div>
+  <div class="stat"><span class="num">85 days</span><span class="lbl">Echigo-Tsumari Art Triennale 2027</span></div>
+</div>
+<nav class="navcards">
+  <a class="ncard" href="sake.html"><img src="images/guide_sake.jpg" alt="Imayotsukasa sake brewery"><span class="nt"><strong>Sake</strong>All 92 breweries — list & map</span></a>
+  <a class="ncard" href="furumachi.html"><img src="images/guide_furumachi2.jpg" alt="Nabedyaya restaurant in Furumachi"><span class="nt"><strong>Furumachi</strong>100 places to eat & drink</span></a>
+  <a class="ncard" href="sushi.html"><img src="images/guide_sushi2.jpg" alt="A sushi counter"><span class="nt"><strong>Sushi</strong>30 shops in Niigata City</span></a>
+  <a class="ncard" href="tsubame-sanjo.html"><img src="images/tsubame_cutlery.jpg" alt="A Tsubame-Sanjo craftsman"><span class="nt"><strong>Tsubame-Sanjo</strong>The cutlery town — a feature</span></a>
+</nav>
 <div style="max-width:880px;margin:0 auto;padding:.8rem 1.2rem 0;text-align:right;font-size:.9rem;"><a href="ja.html">日本語版はこちら</a> · <a href="fr.html">Version française</a></div>
 <main>
 
@@ -94,16 +119,6 @@
   <div class="badges">
     <div class="badge"><strong>National Geographic — Best of the World 2027</strong>25 destinations, announced 20 October 2026. Niigata's reasons: the Echigo-Tsumari Art Triennale and a centuries-old fermentation culture.</div>
     <div class="badge"><strong>Condé Nast Traveler — The 27 Best Places to Go in 2027</strong>27 destinations, announced 13 November 2026. Niigata's headline: "landscapes reimagined through art" — a model of regenerative travel beyond the big cities.</div>
-  </div>
-</section>
-
-<section id="international-press">
-  <h2>Niigata in the international press</h2>
-  <p>International outlets have also featured Niigata. Here, independent destination picks are listed separately from follow-up coverage and adaptations.</p>
-  <div class="badges">
-    <div class="badge"><strong>EnVols (selection and feature)</strong><p>The travel magazine highlights Kiyotsu Gorge, the Hoshitoge rice terraces, Echigo-Tsumari and hot springs. It also includes Niigata in its own list of ten destinations for 2027.</p><a href="https://www.en-vols.com/en/getaways/travel/japan-niigata-visit/">Niigata feature</a> · <a href="https://www.en-vols.com/en/getaways/travel/best-places-travel-2027/">Ten destinations for 2027</a></div>
-    <div class="badge"><strong>Sumikai (follow-up coverage)</strong><p>The German-language outlet reports on the Condé Nast selection and mentions a hotel set in historic buildings in Furumachi.</p><a href="https://sumikai.com/nachrichten-aus-japan/conde-nast-traveler-empfiehlt-japans-praefektur-niigata-als-reiseziel-fuer-2027-383902/">Read the article (German)</a> · <a href="furumachi.html">Our Furumachi guide</a></div>
-    <div class="badge"><strong>YAPPARI (adaptation of FNN)</strong><p>This French-language adaptation of a Japanese FNN report covers the rural landscapes of Minamiuonuma, Kiyotsu Gorge and sake.</p><a href="https://yappari.fr/a/niigata-choisie-par-deux-magazines-de-voyage-americains-comme-destination-2027-1523166">Read the article (French)</a></div>
   </div>
 </section>
 
