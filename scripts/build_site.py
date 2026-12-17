@@ -338,20 +338,23 @@ def rows(region, lang):
         if lang == "en":
             brand = en_brand if en_brand else "—"
             link = f'<a href="{html.escape(url)}">Website</a>' if url else "—"
-            out.append(f"<tr><td><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span></td>"
+            mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Website</a>' if url else ""
+            out.append(f"<tr><td><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}</td>"
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
-                       f"<td>{founding_en(r)}</td><td>{'Yes' if tours else '—'}</td><td>{link}</td></tr>")
+                       f"<td>{founding_en(r)}</td><td>{'Yes' if tours else '—'}</td><td class=\"links\">{link}</td></tr>")
         elif lang == "fr":
             brand = en_brand if en_brand else "—"
             link = f'<a href="{html.escape(url)}">Site officiel</a>' if url else "—"
-            out.append(f"<tr><td><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span></td>"
+            mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Site officiel</a>' if url else ""
+            out.append(f"<tr><td><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}</td>"
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
-                       f"<td>{founding_fr(r)}</td><td>{'Oui' if tours else '—'}</td><td>{link}</td></tr>")
+                       f"<td>{founding_fr(r)}</td><td>{'Oui' if tours else '—'}</td><td class=\"links\">{link}</td></tr>")
         else:
             link = f'<a href="{html.escape(url)}">公式サイト</a>' if url else "—"
-            out.append(f"<tr><td><strong>{html.escape(r['name'])}</strong></td>"
+            mlink = f'<a class="sitelink-m" href="{html.escape(url)}">公式サイト</a>' if url else ""
+            out.append(f"<tr><td><strong>{html.escape(r['name'])}</strong>{mlink}</td>"
                        f"<td>{html.escape(r['municipality'])}</td><td>{html.escape(brand_ja)}</td>"
-                       f"<td>{founding_ja(r)}</td><td>{'あり' if tours else '—'}</td><td>{link}</td></tr>")
+                       f"<td>{founding_ja(r)}</td><td>{'あり' if tours else '—'}</td><td class=\"links\">{link}</td></tr>")
     return "\n".join(out)
 
 CSS = """
@@ -370,6 +373,11 @@ CSS = """
   a { color:var(--accent); }
   footer { border-top:1px solid #ddd5c3; margin-top:3rem; padding-top:1.2rem; font-size:.85rem; color:#5c665f; }
   .tablewrap { overflow-x:auto; }
+  .sitelink-m { display:none; }
+  @media (max-width:640px) {
+    th:nth-child(6), td.links { display:none; }
+    .sitelink-m { display:block; margin-top:.35rem; font-size:.85em; font-weight:700; }
+  }
 """
 
 def build_en():
@@ -713,7 +721,7 @@ def furumachi_page(lang):
   footer {{ border-top:1px solid #ddd5c3; margin-top:3rem; padding-top:1.2rem; font-size:.85rem; color:#5c665f; }}
   .tablewrap {{ overflow-x:auto; }}
   td:target {{ background:#fdf3d8; }}
-td.links {{ white-space:nowrap; }}
+  td.links {{ white-space:nowrap; }}
   .maplink-m {{ display:none; }}
   @media (max-width:640px) {{
     th:nth-child(5), td.links {{ display:none; }}
@@ -909,11 +917,13 @@ def brewery_map_page(lang):
           (p.brand_en ? `<br>Brand: ${p.brand_en}` : "") +
           (p.founded ? `<br>Founded: ${p.founded}` : "") +
           `<br>Tours: ${p.tours ? "Yes" : "—"}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "")"""
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "") +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.municipality_ja)}" target="_blank" rel="noopener">Open in Google Maps</a>`"""
         tooltip = "p.name_en"
         names_label = "Show names"
         tile_url = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}"
         tile_attr = "Esri, OpenStreetMap contributors"
+        tile_native = 18
         src_note = "Data: Niigata Sake Brewers Association brewery directory (as of 23 November 2026); English names cross-checked against the National Tax Agency's English sake brewery map (2021). Base map: Esri World Street Map, with place names in Japanese and English; map data © OpenStreetMap contributors. The plotted data is also published as <a href=\"breweries.geojson\">breweries.geojson</a>."
         part = "Part of <a href=\"index.html\">Niigata 2027 — the place two travel magazines chose</a>, an independent guide made in Niigata, Japan."
     elif lang == "fr":
@@ -932,11 +942,13 @@ def brewery_map_page(lang):
           (p.brand_en ? `<br>Marque : ${p.brand_en}` : "") +
           (p.founded ? `<br>Fondation : ${p.founded}` : "") +
           `<br>Visites : ${p.tours ? "Oui" : "—"}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "")"""
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "") +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.municipality_ja)}" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>`"""
         tooltip = "p.name_en"
         names_label = "Afficher les noms"
         tile_url = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}"
         tile_attr = "Esri, OpenStreetMap contributors"
+        tile_native = 18
         src_note = "Données : annuaire des brasseries de l'Association des brasseurs de saké de Niigata (au 23 novembre 2026) ; noms en caractères latins vérifiés dans la carte anglaise des brasseries de l'Agence nationale des impôts (2021). Fond de carte : Esri World Street Map, noms de lieux en japonais et en anglais ; données cartographiques © OpenStreetMap contributors. Les données sont aussi publiées au format <a href=\"breweries.geojson\">breweries.geojson</a>."
         part = "Page du guide <a href=\"fr.html\">Niigata 2027 — l'endroit choisi par deux magazines de voyage</a>, un guide indépendant réalisé à Niigata, au Japon."
     else:
@@ -955,11 +967,13 @@ def brewery_map_page(lang):
           (p.brand_ja ? `<br>代表銘柄：${p.brand_ja}` : "") +
           (p.founded ? `<br>創業：${p.founded}年` : "") +
           `<br>見学：${p.tours ? "あり" : "—"}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト</a>` : "")"""
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト</a>` : "") +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.municipality_ja)}" target="_blank" rel="noopener">Googleマップで開く</a>`"""
         tooltip = "p.name_ja"
         names_label = "店名を表示"
         tile_url = "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         tile_attr = "&copy; OpenStreetMap contributors"
+        tile_native = 19
         src_note = "データ：新潟県酒造組合「蔵元紹介」（2026年11月23日現在）。英語表記は国税局の英語版酒蔵マップ（2021年）で照合。地図 © OpenStreetMap contributors。プロットしたデータは <a href=\"breweries.geojson\">breweries.geojson</a> でも公開しています。"
         part = "<a href=\"ja.html\">新潟 2027 ― 2誌が選んだ場所</a> の一部です。新潟で作った独立したガイドです。"
     legend_items = "".join(
@@ -1011,7 +1025,7 @@ const DATA = {data_js};
 const COLORS = {colors_js};
 const map = L.map('map');
 L.tileLayer('{tile_url}', {{
-  maxZoom: 18, attribution: '{tile_attr}'
+  maxZoom: 20, maxNativeZoom: {tile_native}, attribution: '{tile_attr}'
 }}).addTo(map);
 let layer = null;
 function draw() {{
