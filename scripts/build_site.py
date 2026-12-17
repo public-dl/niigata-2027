@@ -752,7 +752,8 @@ def furumachi_map_page(lang):
         legend = {"jp": "Japanese / kappo / izakaya", "sushi": "Sushi", "bar": "Bars", "soba": "Soba & noodles", "west": "French / Italian / Western", "other": "Yakitori & more", "breakfast": "Breakfast"}
         popup = """`<strong>${p.en}</strong><br><span style="color:#5c665f">${p.ja}</span><br>${p.note_en}<br>${p.hours[1]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "") +
-          `<br><a href="furumachi.html#shop-${p.slug}">See in the directory</a>`"""
+          `<br><a href="furumachi.html#shop-${p.slug}">See in the directory</a>` +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.ja + ' ' + p.addr)}" target="_blank" rel="noopener">Open in Google Maps</a>`"""
         tooltip = "p.en"
         names_label = "Show names"
         tile_url, tile_attr, tile_native = ESRI, "Esri, OpenStreetMap contributors", 18
@@ -769,7 +770,8 @@ def furumachi_map_page(lang):
         legend = {"jp": "Japonais / kappo / izakaya", "sushi": "Sushis", "bar": "Bars", "soba": "Soba & nouilles", "west": "Français / italien / occidental", "other": "Yakitori & autres", "breakfast": "Petit-déjeuner"}
         popup = """`<strong>${p.en}</strong><br><span style="color:#5c665f">${p.ja}</span><br>${p.note_fr}<br>${p.hours[2]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "") +
-          `<br><a href="furumachi-fr.html#shop-${p.slug}">Voir dans l'annuaire</a>`"""
+          `<br><a href="furumachi-fr.html#shop-${p.slug}">Voir dans l'annuaire</a>` +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.ja + ' ' + p.addr)}" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>`"""
         tooltip = "p.en"
         names_label = "Afficher les noms"
         tile_url, tile_attr, tile_native = ESRI, "Esri, OpenStreetMap contributors", 18
@@ -786,7 +788,8 @@ def furumachi_map_page(lang):
         legend = {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー", "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他", "breakfast": "朝ごはん"}
         popup = """`<strong>${p.ja}</strong><br>${p.note_ja}<br>${p.hours[0]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト等</a>` : "") +
-          `<br><a href="furumachi-ja.html#shop-${p.slug}">名簿で見る</a>`"""
+          `<br><a href="furumachi-ja.html#shop-${p.slug}">名簿で見る</a>` +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.ja + ' ' + p.addr)}" target="_blank" rel="noopener">Googleマップで開く</a>`"""
         tooltip = "p.ja"
         names_label = "店名を表示"
         tile_url, tile_attr, tile_native = OSM, "&copy; OpenStreetMap contributors", 19
