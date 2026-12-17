@@ -755,7 +755,7 @@ def furumachi_map_page(lang):
           `<br><a href="furumachi.html#shop-${p.slug}">See in the directory</a>`"""
         tooltip = "p.en"
         names_label = "Show names"
-        tile_url, tile_attr = ESRI, "Esri, OpenStreetMap contributors"
+        tile_url, tile_attr, tile_native = ESRI, "Esri, OpenStreetMap contributors", 18
         src_note = "Addresses checked November 2026 against official websites, Tabelog and local guides; coordinates from Japan's Geospatial Information Authority address search. Base map: Esri World Street Map, with place names in Japanese and English; map data © OpenStreetMap contributors."
         geojson_note = 'The plotted data is also published as <a href="furumachi.geojson">furumachi.geojson</a>.'
         part = "Part of <a href=\"index.html\">Niigata 2027 — the place two travel magazines chose</a>, an independent guide made in Niigata, Japan."
@@ -772,7 +772,7 @@ def furumachi_map_page(lang):
           `<br><a href="furumachi-fr.html#shop-${p.slug}">Voir dans l'annuaire</a>`"""
         tooltip = "p.en"
         names_label = "Afficher les noms"
-        tile_url, tile_attr = ESRI, "Esri, OpenStreetMap contributors"
+        tile_url, tile_attr, tile_native = ESRI, "Esri, OpenStreetMap contributors", 18
         src_note = "Adresses vérifiées en novembre 2026 sur les sites officiels, Tabelog et des guides locaux ; coordonnées issues de la recherche d'adresses de l'Autorité d'information géospatiale du Japon. Fond de carte : Esri World Street Map, noms de lieux en japonais et en anglais ; données cartographiques © OpenStreetMap contributors."
         geojson_note = 'Les données sont aussi publiées au format <a href="furumachi.geojson">furumachi.geojson</a>.'
         part = "Page du guide <a href=\"fr.html\">Niigata 2027 — l'endroit choisi par deux magazines de voyage</a>, un guide indépendant réalisé à Niigata, au Japon."
@@ -789,7 +789,7 @@ def furumachi_map_page(lang):
           `<br><a href="furumachi-ja.html#shop-${p.slug}">名簿で見る</a>`"""
         tooltip = "p.ja"
         names_label = "店名を表示"
-        tile_url, tile_attr = OSM, "&copy; OpenStreetMap contributors"
+        tile_url, tile_attr, tile_native = OSM, "&copy; OpenStreetMap contributors", 19
         src_note = "住所は各店の公式サイト、食べログ、地元ガイドで2026年11月に確認。座標は国土地理院の住所検索による。地図 © OpenStreetMap contributors。"
         geojson_note = 'プロットしたデータは <a href="furumachi.geojson">furumachi.geojson</a> でも公開しています。'
         part = "<a href=\"ja.html\">新潟 2027 ― 2誌が選んだ場所</a> の一部です。新潟で作った独立したガイドです。"
@@ -841,7 +841,7 @@ const DATA = {data_js};
 const COLORS = {colors_js};
 const map = L.map('map');
 L.tileLayer('{tile_url}', {{
-  maxZoom: 18, attribution: '{tile_attr}'
+  maxZoom: 20, maxNativeZoom: {tile_native}, attribution: '{tile_attr}'
 }}).addTo(map);
 const layer = L.geoJSON(DATA, {{
   pointToLayer: (f, latlng) => L.circleMarker(latlng, {{
