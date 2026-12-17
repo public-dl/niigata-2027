@@ -43,11 +43,12 @@ GROUPS = [
     ["sushi-map.html", "sushi-map-ja.html", "sushi-map-fr.html"],
     ["furumachi.html", "furumachi-ja.html", "furumachi-fr.html"],
     ["furumachi-map.html", "furumachi-map-ja.html", "furumachi-map-fr.html"],
+    ["tsubame-sanjo.html", "tsubame-sanjo-ja.html", "tsubame-sanjo-fr.html"],
 ]
 LANG_OF = {}
 for g in GROUPS:
     for f in g:
-        LANG_OF[f] = "en" if f in ("index.html", "sake.html", "map.html", "sushi.html", "sushi-map.html", "furumachi.html", "furumachi-map.html") else ("fr" if f.endswith("-fr.html") or f == "fr.html" else "ja")
+        LANG_OF[f] = "en" if f in ("index.html", "sake.html", "map.html", "sushi.html", "sushi-map.html", "furumachi.html", "furumachi-map.html", "tsubame-sanjo.html") else ("fr" if f.endswith("-fr.html") or f == "fr.html" else "ja")
 GROUP_OF = {f: g for g in GROUPS for f in g}
 
 PAGES = {
