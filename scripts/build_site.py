@@ -682,7 +682,8 @@ def furumachi_page(lang):
             link = f"<a href=\"{s['url']}\">{t['link']}</a>" if s["url"] else "—"
             maplink = f"<a href=\"{t['mapfile']}#{s['slug']}\">{t['maplink']}</a>"
             cell = f"{link} · {maplink}" if s["url"] else maplink
-            trs.append(f"<tr class=\"shop\"><td id=\"shop-{s['slug']}\">{name_html(s, lang)}</td><td>{s['addr']}</td>"
+            mlink = f'<a class="maplink-m" href="{t["mapfile"]}#{s["slug"]}">{t["maplink"]}</a>'
+            trs.append(f"<tr class=\"shop\"><td id=\"shop-{s['slug']}\">{name_html(s, lang)}{mlink}</td><td>{s['addr']}</td>"
                        f"<td>{s[nk]}</td><td>{s['hours'][hi]}</td><td class=\"links\">{cell}</td></tr>")
         sections.append(f"<section>\n<h2>{t and GENRE_TITLES[lang][g]} ({len(rows)})</h2>\n"
                         f"<div class=\"tablewrap\"><table>\n<tr>{''.join(f'<th>{c}</th>' for c in t['cols'])}</tr>\n"
@@ -712,7 +713,12 @@ def furumachi_page(lang):
   footer {{ border-top:1px solid #ddd5c3; margin-top:3rem; padding-top:1.2rem; font-size:.85rem; color:#5c665f; }}
   .tablewrap {{ overflow-x:auto; }}
   td:target {{ background:#fdf3d8; }}
-  td.links {{ white-space:nowrap; }}
+td.links {{ white-space:nowrap; }}
+  .maplink-m {{ display:none; }}
+  @media (max-width:640px) {{
+    th:nth-child(5), td.links {{ display:none; }}
+    .maplink-m {{ display:block; margin-top:.35rem; font-size:.85em; font-weight:700; }}
+  }}
   tr.shop:has(> td:target) {{ background:#fdf3d8; }}
 </style>
 </head>
