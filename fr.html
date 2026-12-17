@@ -61,7 +61,7 @@
   figcaption { font-size:.82rem; color:#5c665f; margin-top:.35rem; }
   .cols { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
   .cols.cols3 { grid-template-columns:repeat(3, 1fr); }
-  @media (max-width:640px){ .cols, .cols.cols3 { grid-template-columns:1fr; } }
+  @media (max-width:640px){ .cols { gap:.6rem; } .cols figcaption { font-size:.78rem; line-height:1.5; } }
   .guides { display:grid; grid-template-columns:repeat(3,1fr); gap:.9rem; margin-top:1.4rem; }
   .gcard { background:var(--card); border:1px solid #ddd5c3; border-top:5px solid var(--vermillion); padding:1rem 1.1rem 1.1rem; display:flex; flex-direction:column; }
   .gcard img.gimg { width:calc(100% + 2.2rem); margin:-1rem -1.1rem .9rem; aspect-ratio:3/2; object-fit:cover; display:block; }
