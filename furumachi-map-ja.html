@@ -86,7 +86,8 @@ const layer = L.geoJSON(DATA, {
     const p = f.properties;
     l.bindPopup(`<strong>${p.ja}</strong><br>${p.note_ja}<br>${p.hours[0]}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト等</a>` : "") +
-          `<br><a href="furumachi-ja.html#shop-${p.slug}">名簿で見る</a>`);
+          `<br><a href="furumachi-ja.html#shop-${p.slug}">名簿で見る</a>` +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.ja + ' ' + p.addr)}" target="_blank" rel="noopener">Googleマップで開く</a>`);
     l.bindTooltip(p.ja, { permanent: true, direction: 'top', offset: [0, -9], className: 'name-label', interactive: false });
   }
 }).addTo(map);
