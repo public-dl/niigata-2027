@@ -20,7 +20,8 @@ DATA_DIR = ROOT_DIR / "data"
 
 GENRES = ["jp", "sushi", "bar", "soba", "west", "other", "breakfast"]
 GENRE_COLORS = {"jp": "#1f5c3d", "sushi": "#b3402a", "bar": "#6b3fa0",
-                "soba": "#20508c", "west": "#b8860b", "other": "#555f58", "breakfast": "#c25e1e"}
+                "soba": "#20508c", "west": "#b8860b", "other": "#555f58",
+                "breakfast": "#0f7b8a"}
 
 # Populated by main() from the JSON data files.
 SHOPS = []      # furumachi entries (JSON order)
@@ -32,7 +33,7 @@ colors_js = ""  # genre/region colours embedded in the map page being built
 
 # === SEO data and block builder (from data/apply_seo.py) ===
 ROOT = "https://public-dl.github.io/niigata-2027/"
-HERO = ROOT + "images/kiyotsu.jpg"
+HERO = ROOT + "images/hoshitoge_kaii.jpg"
 
 GROUPS = [
     ["index.html", "ja.html", "fr.html"],
@@ -527,11 +528,14 @@ def build_fr():
 # === Furumachi directory templates (from data/build_furumachi_pages.py) ===
 GENRE_TITLES = {
  "en": {"jp": "Japanese, kappo & izakaya", "sushi": "Sushi", "bar": "Bars",
-        "soba": "Soba & noodles", "west": "French, Italian & Western", "other": "Yakitori & more", "breakfast": "Breakfast"},
+        "soba": "Soba & noodles", "west": "French, Italian & Western", "other": "Yakitori & more",
+        "breakfast": "Breakfast"},
  "ja": {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー",
-        "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他", "breakfast": "朝食"},
+        "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他",
+        "breakfast": "朝ごはん"},
  "fr": {"jp": "Cuisine japonaise, kappo & izakaya", "sushi": "Sushis", "bar": "Bars",
-        "soba": "Soba & nouilles", "west": "Français, italien & occidental", "other": "Yakitori & autres", "breakfast": "Petit-déjeuner"},
+        "soba": "Soba & nouilles", "west": "Français, italien & occidental", "other": "Yakitori & autres",
+        "breakfast": "Petit-déjeuner"},
 }
 
 # Recommended blurbs, carried over from the top pages' wording.
@@ -608,7 +612,7 @@ TEXT = {
     "The author's own recommendations are places he has actually visited. The rest are listed as a factual directory, compiled from official sites, Tabelog and local guides in November 2026. Hours are a guide; check before you go. There is also <a href=\"furumachi-map.html\">a map of all 100</a>."],
    dir_h="The directory — all 100",
    cols=("Name", "Address", "About", "Hours", "Link"),
-   link="Website",
+   link="Website", maplink="See on the map", mapfile="furumachi-map.html",
    src="Directory compiled November 2026 from restaurant official websites and Instagram accounts, Tabelog, the Niigata Furumachi official guide and local media. The list is as of November 2026.",
    part="Part of <a href=\"index.html\">Niigata 2027 — the place two travel magazines chose</a>, an independent guide made in Niigata, Japan.",
    langbar=[("index.html", "← Niigata 2027"), ("furumachi-ja.html", "日本語版"), ("furumachi-fr.html", "Version française")]),
@@ -621,7 +625,7 @@ TEXT = {
     "おすすめは筆者が実際に行った店だけです。それ以外は公式サイト、食べログ、地元ガイドをもとにした事実の名簿です（2026年11月調査）。営業時間は目安ですので、お出かけ前にご確認ください。<a href=\"furumachi-map-ja.html\">100店の地図</a>もあります。"],
    dir_h="名簿 ― 全100店",
    cols=("店名", "住所", "一言", "営業時間目安", "リンク"),
-   link="公式サイト等",
+   link="公式サイト等", maplink="地図で見る", mapfile="furumachi-map-ja.html",
    src="名簿は各店の公式サイト・Instagram、食べログ、新潟ふるまち公式ガイド、地元メディアをもとに2026年11月に作成。掲載内容は2026年11月現在のものです。",
    part="<a href=\"ja.html\">新潟 2027 ― 2誌が選んだ場所</a> の一部です。新潟で作った独立したガイドです。",
    langbar=[("ja.html", "← 新潟 2027"), ("furumachi.html", "English version"), ("furumachi-fr.html", "Version française")]),
@@ -634,7 +638,7 @@ TEXT = {
     "Les recommandations de l'auteur sont des lieux où il est réellement allé. Les autres forment un annuaire factuel, compilé à partir des sites officiels, de Tabelog et de guides locaux en novembre 2026. Les horaires sont indicatifs ; vérifiez avant de partir. Il existe aussi <a href=\"furumachi-map-fr.html\">une carte des 100 adresses</a>."],
    dir_h="L'annuaire — les 100 adresses",
    cols=("Nom", "Adresse", "À propos", "Horaires", "Lien"),
-   link="Site officiel",
+   link="Site officiel", maplink="Voir sur la carte", mapfile="furumachi-map-fr.html",
    src="Annuaire compilé en novembre 2026 à partir des sites officiels et comptes Instagram des établissements, de Tabelog, du guide officiel de Niigata Furumachi et de médias locaux. Liste arrêtée à novembre 2026.",
    part="Page du guide <a href=\"fr.html\">Niigata 2027 — l'endroit choisi par deux magazines de voyage</a>, un guide indépendant réalisé à Niigata, au Japon.",
    langbar=[("fr.html", "← Niigata 2027"), ("furumachi.html", "English version"), ("furumachi-ja.html", "日本語版")]),
@@ -675,8 +679,10 @@ def furumachi_page(lang):
         trs = []
         for s in rows:
             link = f"<a href=\"{s['url']}\">{t['link']}</a>" if s["url"] else "—"
-            trs.append(f"<tr class=\"shop\"><td>{name_html(s, lang)}</td><td>{s['addr']}</td>"
-                       f"<td>{s[nk]}</td><td>{s['hours'][hi]}</td><td>{link}</td></tr>")
+            maplink = f"<a href=\"{t['mapfile']}#{s['slug']}\">{t['maplink']}</a>"
+            cell = f"{link}<br>{maplink}" if s["url"] else maplink
+            trs.append(f"<tr class=\"shop\"><td id=\"shop-{s['slug']}\">{name_html(s, lang)}</td><td>{s['addr']}</td>"
+                       f"<td>{s[nk]}</td><td>{s['hours'][hi]}</td><td>{cell}</td></tr>")
         sections.append(f"<section>\n<h2>{t and GENRE_TITLES[lang][g]} ({len(rows)})</h2>\n"
                         f"<div class=\"tablewrap\"><table>\n<tr>{''.join(f'<th>{c}</th>' for c in t['cols'])}</tr>\n"
                         + "\n".join(trs) + "\n</table></div>\n</section>")
@@ -704,6 +710,8 @@ def furumachi_page(lang):
   a {{ color:var(--accent); }}
   footer {{ border-top:1px solid #ddd5c3; margin-top:3rem; padding-top:1.2rem; font-size:.85rem; color:#5c665f; }}
   .tablewrap {{ overflow-x:auto; }}
+  td:target {{ background:#fdf3d8; }}
+  tr.shop:has(> td:target) {{ background:#fdf3d8; }}
 </style>
 </head>
 <body>
@@ -741,7 +749,8 @@ def furumachi_map_page(lang):
         back, backhref, o1, o1h, o2, o2h = "← Furumachi: 100 places", "furumachi.html", "日本語版", "furumachi-map-ja.html", "Version française", "furumachi-map-fr.html"
         legend = {"jp": "Japanese / kappo / izakaya", "sushi": "Sushi", "bar": "Bars", "soba": "Soba & noodles", "west": "French / Italian / Western", "other": "Yakitori & more", "breakfast": "Breakfast"}
         popup = """`<strong>${p.en}</strong><br><span style="color:#5c665f">${p.ja}</span><br>${p.note_en}<br>${p.hours[1]}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "")"""
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "") +
+          `<br><a href="furumachi.html#shop-${p.slug}">See in the directory</a>`"""
         tooltip = "p.en"
         names_label = "Show names"
         tile_url, tile_attr = ESRI, "Esri, OpenStreetMap contributors"
@@ -757,7 +766,8 @@ def furumachi_map_page(lang):
         back, backhref, o1, o1h, o2, o2h = "← Furumachi : 100 adresses", "furumachi-fr.html", "English version", "furumachi-map.html", "日本語版", "furumachi-map-ja.html"
         legend = {"jp": "Japonais / kappo / izakaya", "sushi": "Sushis", "bar": "Bars", "soba": "Soba & nouilles", "west": "Français / italien / occidental", "other": "Yakitori & autres", "breakfast": "Petit-déjeuner"}
         popup = """`<strong>${p.en}</strong><br><span style="color:#5c665f">${p.ja}</span><br>${p.note_fr}<br>${p.hours[2]}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "")"""
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "") +
+          `<br><a href="furumachi-fr.html#shop-${p.slug}">Voir dans l'annuaire</a>`"""
         tooltip = "p.en"
         names_label = "Afficher les noms"
         tile_url, tile_attr = ESRI, "Esri, OpenStreetMap contributors"
@@ -771,9 +781,10 @@ def furumachi_map_page(lang):
                  "ピンを押すと、店の一言・営業時間目安・公式サイトが表示されます。色はジャンル別です。"
                  f"{NFULL}店は番地まで特定した位置、それ以外は通り・番町レベルの位置ですので、ピンは「この通りのこのあたり」とお考えください。")
         back, backhref, o1, o1h, o2, o2h = "← 古町100店", "furumachi-ja.html", "English version", "furumachi-map.html", "Version française", "furumachi-map-fr.html"
-        legend = {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー", "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他", "breakfast": "朝食"}
+        legend = {"jp": "日本料理・割烹・居酒屋", "sushi": "寿司", "bar": "バー", "soba": "蕎麦・麺", "west": "フレンチ・イタリアン・洋食", "other": "焼鳥・その他", "breakfast": "朝ごはん"}
         popup = """`<strong>${p.ja}</strong><br>${p.note_ja}<br>${p.hours[0]}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト等</a>` : "")"""
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト等</a>` : "") +
+          `<br><a href="furumachi-ja.html#shop-${p.slug}">名簿で見る</a>`"""
         tooltip = "p.ja"
         names_label = "店名を表示"
         tile_url, tile_attr = OSM, "&copy; OpenStreetMap contributors"
@@ -842,6 +853,15 @@ const layer = L.geoJSON(DATA, {{
   }}
 }}).addTo(map);
 map.fitBounds(layer.getBounds().pad(0.08));
+const bySlug = {{}};
+layer.eachLayer(l => {{ if (l.feature) bySlug[l.feature.properties.slug] = l; }});
+function openFromHash() {{
+  const slug = location.hash.replace('#', '');
+  const l = bySlug[slug];
+  if (l) {{ map.setView(l.getLatLng(), 17); l.openPopup(); }}
+}}
+window.addEventListener('hashchange', openFromHash);
+openFromHash();
 const LABEL_ZOOM = 16;
 let namesOverride = null;
 const namesBox = document.getElementById('showNames');
@@ -1129,6 +1149,8 @@ def _urlset(urls):
 """ + body + "\n</urlset>\n"
 
 def sitemap_files():
+    """Sitemap index + one urlset per language (split-sitemap experiment,
+    2026-12-01: the single-file sitemap stayed 'couldn't fetch' in GSC)."""
     by_lang = {"en": [], "ja": [], "fr": []}
     for g in GROUPS:
         for f in g:
@@ -1144,18 +1166,6 @@ def sitemap_files():
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 """ + index_entries + "\n</sitemapindex>\n"
     return files
-
-def sitemap_text():
-    entries = []
-    for g in GROUPS:
-        for f in g:
-            entries.append(f"""  <url>
-    <loc>{url_of(f)}</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>""")
-    return """<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-""" + "\n".join(entries) + "\n</urlset>\n"
 
 GENERATED_HTML = ["furumachi.html", "furumachi-ja.html", "furumachi-fr.html",
                   "furumachi-map.html", "furumachi-map-ja.html", "furumachi-map-fr.html",
