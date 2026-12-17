@@ -75,7 +75,7 @@ const DATA = {"type": "FeatureCollection", "features": [{"type": "Feature", "geo
 const COLORS = {"counter": "#b3402a", "classic": "#1f5c3d", "station": "#20508c", "casual": "#6b3fa0"};
 const map = L.map('map');
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-  maxZoom: 18, attribution: 'Esri, OpenStreetMap contributors'
+  maxZoom: 20, maxNativeZoom: 18, attribution: 'Esri, OpenStreetMap contributors'
 }).addTo(map);
 const layer = L.geoJSON(DATA, {
   pointToLayer: (f, latlng) => L.circleMarker(latlng, {
@@ -85,7 +85,8 @@ const layer = L.geoJSON(DATA, {
   onEachFeature: (f, l) => {
     const p = f.properties;
     l.bindPopup(`<strong>${p.name_en}</strong><br><span style="color:#5c665f">${p.name_ja}</span><br>${p.area_en}<br>${p.note_en}` +
-          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : ""));
+          (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "") +
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.area_ja)}" target="_blank" rel="noopener">Open in Google Maps</a>`);
     l.bindTooltip(p.name_en, { permanent: true, direction: 'top', offset: [0, -9], className: 'name-label', interactive: false });
   }
 }).addTo(map);
