@@ -75,7 +75,7 @@ const DATA = {"type": "FeatureCollection", "features": [{"type": "Feature", "geo
 const COLORS = {"jp": "#1f5c3d", "sushi": "#b3402a", "bar": "#6b3fa0", "soba": "#20508c", "west": "#b8860b", "other": "#555f58", "breakfast": "#0f7b8a"};
 const map = L.map('map');
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 18, attribution: '&copy; OpenStreetMap contributors'
+  maxZoom: 20, maxNativeZoom: 19, attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 const layer = L.geoJSON(DATA, {
   pointToLayer: (f, latlng) => L.circleMarker(latlng, {
