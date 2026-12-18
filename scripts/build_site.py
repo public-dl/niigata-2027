@@ -1272,9 +1272,9 @@ NAV_CSS = """.sitenav { position:sticky; top:0; z-index:60; background:#1d2a24; 
 """
 NAV_SECTIONS = ["city", "prefecture", "sake", "furumachi", "sushi", "tsubame"]
 NAV_LABELS = {
- "en": ["Niigata City", "Niigata Prefecture", "Sake Breweries", "Furumachi", "Sushi", "Sanjo & Tsubame"],
- "ja": ["\u65b0\u6f5f\u5e02", "\u65b0\u6f5f\u770c", "\u9152\u8535", "\u53e4\u753a", "\u5bff\u53f8", "\u4e09\u6761\u5e02\u30fb\u71d5\u5e02"],
- "fr": ["Niigata (ville)", "Préfecture de Niigata", "Brasseries de saké", "Furumachi", "Sushi", "Sanjo et Tsubame"],
+ "en": ["Niigata City", "Niigata 2027 Special", "Sake Breweries", "Furumachi", "Sushi", "Sanjo & Tsubame"],
+ "ja": ["\u65b0\u6f5f\u5e02", "\u65b0\u6f5f2027\u7279\u8a2d", "\u9152\u8535", "\u53e4\u753a", "\u5bff\u53f8", "\u4e09\u6761\u5e02\u30fb\u71d5\u5e02"],
+ "fr": ["Niigata (ville)", "Dossier Niigata 2027", "Brasseries de saké", "Furumachi", "Sushi", "Sanjo et Tsubame"],
 }
 NAV_TARGETS = {
  "city": {"en": "index.html", "ja": "ja.html", "fr": "fr.html"},
