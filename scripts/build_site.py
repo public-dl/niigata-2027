@@ -1304,20 +1304,19 @@ def section_of(fname):
     return None
 
 def nav_transform(fname, s):
-    """Insert the shared site navigation bar (idempotent)."""
-    if 'class="sitenav"' in s:
-        return s
+    """Insert the shared site navigation bar (rebuilt fresh each run)."""
     lang = LANG_OF.get(fname)
     sec = section_of(fname)
     if not lang or not sec:
         return s
+    s = re.sub(r"<style>\n\.sitenav.*?</style>\n", "", s, flags=re.S)
+    s = re.sub(r"<nav class=\"sitenav\">.*?</nav>\n?", "", s, flags=re.S)
     sib = next((g for g in GROUPS if fname in g), [fname])
     langlinks = " · ".join(f'<a href="{f}">{LANG_NAMES[LANG_OF[f]]}</a>' for f in sib if f != fname)
     items = "".join(
         f'<a href="{NAV_TARGETS[k][lang]}"' + (' class="cur"' if k == sec else "") + f'>{NAV_LABELS[lang][i]}</a>'
         for i, k in enumerate(NAV_SECTIONS))
-    brand = "\u65b0\u6f5f 2027" if lang == "ja" else "Niigata 2027"
-    nav = (f'<nav class="sitenav"><div class="in"><span class="brand">{brand}</span>'
+    nav = (f'<nav class="sitenav"><div class="in">'
            f'{items}<span class="langs">{langlinks}</span></div></nav>')
     s = s.replace("</head>", "<style>\n" + NAV_CSS + "</style>\n</head>", 1)
     s = re.sub(r"(<body[^>]*>)", lambda mo: mo.group(1) + "\n" + nav, s, count=1)
