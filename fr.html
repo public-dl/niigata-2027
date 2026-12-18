@@ -131,6 +131,21 @@
 .prefmapsec .ppin.main { background:#b3402a; font-weight:700; }
 @media (max-width:640px){ .prefmapsec .ppin{ font-size:.66rem; padding:.08rem .38rem; } }
 </style>
+
+<style>
+.collage { margin:2.2rem 0; border-radius:14px; overflow:hidden; position:relative; }
+.collage a { display:block; text-decoration:none; }
+.collage .grid { display:grid; grid-template-columns:2fr 1fr 1fr; grid-template-rows:180px 180px; gap:4px; background:#0d241b; }
+.collage .grid img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s ease; }
+.collage .grid .big { grid-row:1 / span 2; }
+.collage a:hover .grid img { transform:scale(1.04); }
+.collage .shade { position:absolute; inset:auto 0 0 0; padding:2.6rem 1.6rem 1.3rem; background:linear-gradient(transparent, rgba(7,18,12,.88) 55%); color:#fff; pointer-events:none; }
+.collage .shade .k { color:#e8b64c; font-size:.85rem; letter-spacing:.08em; margin:0 0 .3rem; }
+.collage .shade h2 { color:#fff; border:none; margin:0 0 .5rem; font-size:1.7rem; }
+.collage .shade .places { color:#e6efe9; margin:0 0 .9rem; font-size:.95rem; }
+.collage .btn { display:inline-block; background:#b3402a; color:#fff; padding:.55rem 1.3rem; border-radius:999px; font-weight:700; }
+@media (max-width:640px){ .collage .grid{ grid-template-rows:120px 120px; } .collage .shade h2{ font-size:1.3rem; } }
+</style>
 </head>
 <body>
 <header class="hero">
@@ -151,12 +166,11 @@
   <a class="ncard" href="sake-fr.html"><img src="images/guide_sake.jpg" alt="La brasserie Imayotsukasa"><span class="nt"><strong>Saké</strong>Les 92 brasseries — liste et carte</span></a>
   <a class="ncard" href="furumachi-fr.html"><img src="images/guide_furumachi2.jpg" alt="Le restaurant Nabedyaya à Furumachi"><span class="nt"><strong>Furumachi</strong>The Sake Hanamachi — cent adresses</span></a>
   <a class="ncard" href="sushi-fr.html"><img src="images/guide_sushi2.jpg" alt="Un comptoir de sushis"><span class="nt"><strong>Sushis</strong>30 adresses à Niigata</span></a>
-  <a class="ncard" href="tsubame-sanjo-fr.html"><img src="images/tsubame_cutlery.jpg" alt="Un artisan de Tsubame-Sanjo"><span class="nt"><strong>Tsubame-Sanjo</strong>La ville des couverts — dossier</span></a>
+  <a class="ncard" href="tsubame-sanjo-fr.html"><img src="images/tsubame_cutlery.jpg" alt="Un artisan de Sanjo et Tsubame"><span class="nt"><strong>Sanjo et Tsubame</strong>Les villes des couverts — dossier</span></a>
 </nav>
 
 <div style="max-width:880px;margin:0 auto;padding:.8rem 1.2rem 0;text-align:right;font-size:.9rem;"><a href="index.html">English version</a> · <a href="ja.html">日本語版</a></div>
 <main>
-
 <section class="accessmapsec">
 <h2>De la gare de Niigata à Furumachi, le Hanamachi du saké</h2>
 <figure class="amap"><div class="pos"><img src="images/access_map_illust.jpg" alt="Carte illustrée de la gare de Niigata au pont Bandai et à Furumachi">
@@ -174,8 +188,6 @@
 </div><figcaption>Carte illustrée réalisée par IA à partir d'une photographie aérienne Google Earth ; les positions suivent la ville réelle.</figcaption></figure>
 <p>Furumachi est à environ 2,5 km de la gare de Niigata : une dizaine de minutes en voiture, ou une trentaine de minutes à pied. À pied, on traverse le pont Bandai, symbole de la ville, au-dessus de la rivière Shinano — la traversée fait partie de l'expérience. Si vous avez le temps, c'est la marche que nous recommandons.</p>
 </section>
-
-
 <section>
   <h2>Choisi deux fois</h2>
   <p>À l'automne 2026, deux des principaux magazines de voyage américains ont publié leurs listes des destinations de 2027. La préfecture de Niigata, sur la côte de la mer du Japon, figure dans les deux — comme la <strong>seule destination du Japon</strong> dans chacune d'elles. Selon l'Association du tourisme de la préfecture de Niigata, c'est la première fois depuis 2013 que la même préfecture japonaise est choisie la même année par deux des « trois grands » magazines de voyage américains (National Geographic, Condé Nast Traveler, Travel + Leisure).</p>
@@ -185,77 +197,19 @@
   </div>
 </section>
 
-<section>
-  <h2>Première raison : l'art à travers 200 villages</h2>
-  <p class="locline"><span class="loctag">Tōkamachi et Tsunan</span>À environ 1 h 10 en train de la gare de Niigata, 1 h 30 en voiture — une région de montagne à quelque 60 km au sud de Niigata.</p>
-  <p>Les deux magazines mettent en avant la <strong><a href="https://www.echigo-tsumari.jp/triennale/">Triennale d'art d'Echigo-Tsumari</a></strong>, l'un des plus grands festivals d'art au monde, organisé dans les villages de montagne de Tokamachi et Tsunan. Sa 10e édition se tiendra du <strong>17 juillet au 7 novembre 2027</strong>. Les œuvres occupent rizières, écoles fermées et maisons vides dans quelque 200 villages — un art utilisé, comme l'écrit Condé Nast Traveler, pour faire revivre une région rurale de rizières en terrasses et de forêts de hêtres, ce paysage que les Japonais appellent <em>satoyama</em>.</p>
-  <div class="cols">
-    <figure>
-      <img src="images/tsumari.jpg" alt="Tsumari in Bloom de Yayoi Kusama à la gare de Matsudai">
-      <figcaption><span class="caploc">Tōkamachi</span>« Tsumari in Bloom » de Yayoi Kusama, devant la gare de Matsudai.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/nobutai.jpg" alt="Matsudai Nobutai, Echigo-Tsumari">
-      <figcaption><span class="caploc">Tōkamachi</span>Matsudai Nōbutai, un pôle du champ d'art d'Echigo-Tsumari.</figcaption>
-    </figure>
-  </div>
-  <p>Parmi les noms cités par les magazines figurent le <strong>Tunnel of Light</strong> aux gorges de Kiyotsu (MAD Architects) et <strong>The Last Class</strong> de Christian Boltanski, installé dans une école de village fermée. Condé Nast Traveler présente la région comme une réponse au surtourisme : quittez les grandes villes du Japon, plaide le magazine, et voyagez là où les visiteurs aident une campagne à rester vivante.</p>
-  <div class="cols">
-    <figure>
-      <img src="images/kiyotsu_tunnel.jpg" alt="Illustration du Tunnel of Light aux gorges de Kiyotsu">
-      <figcaption><span class="caploc">Tōkamachi</span>Le Tunnel of Light aux gorges de Kiyotsu (MAD Architects). Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/last_classroom.jpg" alt="Illustration du gymnase de The Last Class">
-      <figcaption><span class="caploc">Tōkamachi</span>Christian Boltanski et Jean Kalman, « The Last Class » (ancienne école primaire Higashikawa, Matsuyama). Bancs et ventilateurs sur un sol couvert de paille, sous des ampoules nues suspendues. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-  </div>
-  <p>Un autre artiste, 150 ans plus tôt. Ceux qui viennent pour Boltanski devraient aussi voir Ishikawa Unchō (1814–1883), le maître sculpteur sur bois surnommé « le Michel-Ange d'Echigo ». Au temple <a href="https://saifukuji-k.com" target="_blank" rel="noopener">Saifukuji</a>, à Uonuma, sur la route entre les collines de la Triennale et la ville de Niigata, le plafond du Kaizandō est couvert de sa sculpture du fondateur zen Dōgen domptant un tigre — un bois peint si dense et si vivant que le temple est surnommé « le Nikkō d'Echigo ». Unchō, lui aussi, travaillait la frontière entre la vie et la mort : un pilier de la salle cache un fantôme dont l'expression change selon l'angle de vue. Deux artistes, à un siècle et demi de distance, posant la même question dans le même pays de neige.</p>
-  <p>Et mangez sur place. Tokamachi, la scène principale de la Triennale, est aussi l'une des grandes villes du soba à Niigata — le pays du hegisoba. Trois noms à retenir : <strong><a href="https://www.kojimaya.co.jp/">Kojimaya Sōhonten</a></strong>, fondé en 1922, dont le premier maître passe pour l'inventeur du liant à l'algue funori ; <strong>Yoshiya</strong>, une adresse de hegisoba et de tempura qu'aimait l'artiste Tarō Okamoto ; et <strong>Matsuo</strong>, à Matsudai, qui sert un soba au funori fait main avec des tempura de plantes de montagne, juste à côté des œuvres.</p>
-</section>
-
-<section>
-  <h2>Deuxième raison : une culture de la fermentation</h2>
-  <p class="locline"><span class="loctag">Nagaoka, Yuzawa et Niigata</span>Settaya est à Nagaoka (environ 25 min de Shinkansen depuis la gare de Niigata) ; le Ponshukan est à la gare d'Echigo-Yuzawa, à Yuzawa (environ 40 min de Shinkansen), et à la gare de Niigata ; Nabejaya est à Niigata.</p>
-  <p>La deuxième raison de National Geographic est le goût. Les neiges abondantes, l'eau pure et le riz de Niigata nourrissent depuis des siècles la fermentation — saké, miso et sauce soja. La préfecture compte <strong>88 brasseries de saké</strong>, plus que toute autre au Japon, et en hiver beaucoup ouvrent leurs portes pour des dégustations.</p>
-  <p>À <strong>Settaya</strong>, un quartier de brasseurs de la ville de Nagaoka, un itinéraire piéton d'environ un mile — le « Hakko Trip » — relie un ancien entrepôt de miso, une boutique historique de dango et une boulangerie, ainsi qu'une brasserie de saké fondée en 1548. Nagaoka abrite aussi <strong>HAKKO HOUSE</strong>, une maison d'hôtes culinaire ouverte en 2022 et limitée à un groupe par jour, où le chef Sho Suzuki propose un menu en 11 services entièrement bâti sur les aliments fermentés, chaque plat accordé à un saké. Pour tout goûter, direction le <strong><a href="https://ponshukan.com/en/niigata/">Ponshukan</a></strong>, la halle au saké de la gare d'Echigo-Yuzawa — la porte d'entrée du pays de la Triennale. Pour 500 ¥, son mur de machines à déguster verse cinq petites coupes au choix, parmi les étiquettes représentatives des brasseries de toute la préfecture. Niigata City a aussi son Ponshukan, à l'intérieur de la gare de Niigata.</p>
-  <div class="cols">
-    <figure>
-      <img src="images/settaya.jpg" alt="Illustration de la ruelle des brasseries de Settaya">
-      <figcaption><span class="caploc">Nagaoka</span>Settaya, à Nagaoka — une ruelle d'anciens entrepôts de brasseries. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/hakko_house.jpg" alt="Illustration du comptoir de HAKKO HOUSE">
-      <figcaption><span class="caploc">Nagaoka</span>Le comptoir de HAKKO HOUSE, à Nagaoka — un menu composé uniquement d'aliments fermentés, pour un seul groupe par jour. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-  </div>
-  <div class="cols">
-    <figure>
-      <img src="images/ponshukan_bottles.jpg" alt="Illustration des étagères de saké du Ponshukan">
-      <figcaption><span class="caploc">Yuzawa · Niigata</span>Les étagères de saké du Ponshukan (gares d'Echigo-Yuzawa et de Niigata) — les bouteilles emblématiques des brasseries de tout le département, réunies au même endroit. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/ponshukan_machines.jpg" alt="Illustration des machines de dégustation du Ponshukan">
-      <figcaption><span class="caploc">Yuzawa · Niigata</span>Le mur de machines de dégustation du Ponshukan. Pour 500 yens, vous recevez cinq jetons et une coupelle, et vous servez vous-même les sakés de votre choix. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-  </div>
-  <p>Une fois par an, tout se rassemble dans une même halle. <strong>Niigata Sake no Jin</strong>, organisé chaque mois de mars au Toki Messe, à Niigata City, est l'un des plus grands festivals de saké du Japon : plus de 80 brasseries de la préfecture y servent plus de 500 étiquettes le temps d'un week-end. Avant la pandémie, il attirait 140 000 visiteurs en deux jours ; l'entrée est aujourd'hui limitée et répartie en sessions du matin et de l'après-midi. Les amateurs de saké y viennent de tout le Japon.</p>
-  <p>Si vous aimez le vin, ceci vous parlera : le saké, lui aussi, se choisit en accord avec le plat. Et les mets qui l'accompagnent ont leurs propres noms — <em>tsumami</em>, ou <em>ate</em> dans l'ouest du Japon — de petites assiettes pensées pour être savourées lentement, avec la coupe.</p>
-  <p>Furumachi, à Niigata City, est le quartier où se retrouvent ces amateurs de saké : grandes tables et petits bars populaires s'y côtoient le long des rues. À l'époque d'Edo, Furumachi comptait parmi les trois grands quartiers de geishas du Japon, cité aux côtés de Shinbashi à Tokyo et de Gion à Kyoto — et avec un peu de chance, en vous promenant dans ces rues aujourd'hui, vous croiserez peut-être encore une <em>geigi</em>, une geisha en kimono, en route pour sa soirée. Il est facile d'accès depuis le Toki Messe, où se tient le festival — alors faites du dîner à Furumachi, saké et tsumami à l'appui, une partie de la journée.</p>
-    <div class="cols">
-    <figure>
-      <img src="images/nabejaya.jpg" alt="Illustration de Nabejaya">
-      <figcaption><span class="caploc">Niigata · Furumachi</span>Nabejaya, restaurant historique de Furumachi. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/sake_no_jin.jpg" alt="Illustration du Niigata Sake no Jin">
-      <figcaption><span class="caploc">Niigata</span>Le Niigata Sake no Jin au Toki Messe — plus de 80 brasseries sous un même toit. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-  </div>
-<p><a href="furumachi-fr.html"><strong>→ Furumachi : cent adresses pour manger et boire — les adresses de l'auteur et l'annuaire complet</strong></a></p>
-  <p><a href="sake-fr.html"><strong>→ La liste complète : toutes les brasseries de saké de Niigata, par région</strong></a></p>
-  <p><a href="sushi-fr.html"><strong>→ Les sushis dans la ville de Niigata : là où le poisson et le riz sont tous deux locaux</strong></a></p>
-</section>
+<section class="collage"><a href="prefecture-fr.html">
+<div class="grid">
+<img class="big" src="images/hoshitoge_kaii.jpg" alt="Les rizières en terrasses de Hoshitoge, Tōkamachi">
+<img src="images/kiyotsu_tunnel.jpg" alt="Le tunnel des gorges de Kiyotsu, Tōkamachi">
+<img src="images/sado_kinzan.jpg" alt="La mine d’or de Sado">
+<img src="images/tsubame_cutlery.jpg" alt="Les couverts de Sanjo et Tsubame">
+<img src="images/gala_yuzawa.jpg" alt="GALA Yuzawa, Yuzawa">
+</div>
+<div class="shade"><p class="k">Choisi par deux magazines</p>
+<h2>Parcourir le Niigata que le monde a choisi.</h2>
+<p class="places">L'art à Tōkamachi, la fermentation à Nagaoka, Sanjo et Tsubame, l'île de Sado, Yuzawa — le département que les magazines ont vu.</p>
+<span class="btn">Visiter le département →</span></div>
+</a></section>
 
 <section>
   <h2>Guides et cartes</h2>
@@ -285,24 +239,6 @@
     </div>
   </div>
 </section>
-
-<section>
-  <h2>Le pays de la neige, et une île d'or</h2>
-  <p class="locline"><span class="loctag">Yuzawa et Sado</span>GALA Yuzawa est à environ 40 min de Shinkansen de la gare de Niigata ; Sado est à environ 65 min de jetfoil du port de Niigata.</p>
-  <p>Niigata est l'un des endroits habités les plus enneigés de la planète — il peut tomber jusqu'à 12 mètres (40 pieds) de neige dans ses montagnes — avec <strong>55 stations de ski</strong>, de Yuzawa (à environ une heure de Tokyo en train à grande vitesse) à Myoko. Au large se trouve l'<strong>île de Sado</strong>, dont les mines d'or ont été inscrites au patrimoine mondial de l'UNESCO en 2024. À l'été 2027, le festival Earth Celebration de l'île, bâti autour des tambours taiko de Kodo, fêtera sa 40e édition ; l'île abrite aussi le toki, ibis nippon réintroduit, et les petits bateaux tarai-bune.</p>
-  <p>L'accès à Yuzawa est spectaculaire en soi : un téléphérique vers les pistes part à quelques minutes de la gare d'Echigo-Yuzawa, et en hiver le Shinkansen ouvre même <strong>la gare de GALA Yuzawa</strong> — une gare saisonnière directement reliée aux pistes. On descend du train, et l'on est à la télécabine.</p>
-  <div class="cols">
-    <figure>
-      <img src="images/sado_kinzan.jpg" alt="Illustration de Doyū no Warito, mine d’or de Sado">
-      <figcaption><span class="caploc">Sado</span>Doyū no Warito, le sommet fendu de la mine d'or de Sado — des siècles d'extraction de l'or et de l'argent ont coupé la montagne en deux. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/gala_yuzawa.jpg" alt="Illustration de GALA Yuzawa">
-      <figcaption><span class="caploc">Yuzawa</span>GALA Yuzawa — la gare Shinkansen fait partie de la station de ski : la télécabine est à quelques pas des portiques. Illustration générée par IA à partir d'une photographie.</figcaption>
-    </figure>
-  </div>
-</section>
-
 <section>
   <h2>Et, parole d'habitant : ce que nous ajouterions</h2>
   <p class="locline"><span class="loctag">Niigata</span>Tous les plats de cette page se mangent à Niigata.</p>
@@ -328,31 +264,6 @@
     </figure>
   </div>
 </section>
-
-<section>
-  <h2>S'y rendre</h2>
-  <ul>
-    <li><strong>Tokyo → Echigo-Yuzawa :</strong> environ 1 heure par le Shinkansen Jōetsu. De là, la plupart des visiteurs de la Triennale prennent la ligne Hokuhoku jusqu'aux gares de Matsudai ou de Tokamachi, au cœur du pays de l'art — le mur de dégustation du Ponshukan, dans la gare d'Echigo-Yuzawa elle-même, est donc sur la route de presque tous les visiteurs. La ville est aussi le décor de <em>Pays de neige</em>, le roman de Yasunari Kawabata, prix Nobel de littérature.</li>
-    <li><strong>Amateurs de rock, retenez le nom de Yuzawa :</strong> chaque juillet, le Fuji Rock Festival remplit la station de ski de Naeba, à Yuzawa — le plus grand festival de musique en plein air du Japon. Oasis, Radiohead, Bob Dylan et Björk ont tous joué sur sa scène principale.</li>
-    <li><strong>Tokyo → ville de Niigata :</strong> environ 2 heures par le Shinkansen Jōetsu.</li>
-    <li><strong>Île de Sado :</strong> ferries et hydroptères depuis le port de Niigata (environ 1 heure en hydroptère).</li>
-    <li>La région d'Echigo-Tsumari est rurale — une voiture de location ou les bus du festival rendent l'exploration bien plus facile.</li>
-  </ul>
-</section>
-
-<section class="prefmapsec">
-<h2>Les lieux de cette page</h2>
-<figure class="pmap"><div class="ppos"><img src="images/pref_map_illust.jpg" alt="Carte illustrée du département de Niigata">
-<span class="ppin main" style="left:56.5%;top:32.4%">Niigata</span>
-<span class="ppin " style="left:33.3%;top:28.0%">Sado</span>
-<span class="ppin " style="left:45.6%;top:44.1%">Tsubame-Sanjo</span>
-<span class="ppin " style="left:49.4%;top:53.0%">Nagaoka</span>
-<span class="ppin " style="left:53.5%;top:63.6%">Uonuma</span>
-<span class="ppin " style="left:46.4%;top:68.0%">Tōkamachi</span>
-<span class="ppin " style="left:42.7%;top:72.6%">Tsunan</span>
-<span class="ppin " style="left:48.1%;top:76.7%">Yuzawa</span>
-</div><figcaption>Carte illustrée du département de Niigata réalisée par IA à partir d'une photographie aérienne Google Earth. Les points indiquent les villes présentées sur cette page.</figcaption></figure>
-</section>
 <section>
   <h2>Venir à Niigata, en un coup d'œil</h2>
   <p>Le trajet en 16 secondes d'animation : le Shinkansen depuis Tokyo vers Echigo-Yuzawa et Niigata, la ligne Hokuhoku jusqu'à Matsudai, et les vols directs pour l'aéroport de Niigata — chaque itinéraire avec son temps de parcours.</p>
@@ -361,7 +272,6 @@
   </video>
   <p class="music-credit">Music: Erik Satie, Gymnopédie No. 1 (public domain recording).</p>
 </section>
-
 <section>
   <h2>Lire les articles originaux</h2>
   <ul>
@@ -371,12 +281,6 @@
   </ul>
   <p>Pour les lecteurs du japonais : une série en cinq volets qui lit en profondeur les articles originaux des deux magazines — <a href="https://note.com/alan_macdonald/m/m032a4e44b8d1">「新潟はなぜ選ばれたのか」 sur note</a>.</p>
 </section>
-
-<footer>
-  <p>Un guide indépendant réalisé à Niigata, au Japon. Faits vérifiés sur les articles originaux des magazines (octobre–novembre 2026).</p>
-  <p>Powered by <a href="https://public-dl.github.io/wooltech/">WoolTech</a></p>
-  <p>Photos (via Wikimedia Commons) : Kiyotsu Gorge — Araisyohei, CC BY 4.0 · Hoshitoge terraces — Nihongo1234, CC BY-SA 4.0 · Tsumari in Bloom — Makoto Shimokoshi, CC BY 2.0 (œuvre © Yayoi Kusama) · Matsudai Nōbutai — Kentaro Ohno, CC BY 2.0 · Illustrations des plats d'après des photos de Yuki Shimazu (CC BY-SA 2.0), Siriusplot (CC BY-SA 3.0) et du Niigata Visitors & Convention Bureau · Cartes des guides (Brasserie Imayo Tsukasa (illustration d'après une photo PR TIMES) ; Nabedyaya (illustration d'après une photo de Suikotei, CC BY 4.0) ; un comptoir à sushis (illustration d'après une photo PR TIMES)).</p>
-</footer>
 </main>
 <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
