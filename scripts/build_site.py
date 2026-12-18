@@ -628,7 +628,8 @@ TEXT = {
    title="Furumachi — 100 Places to Eat and Drink | Niigata 2027",
    h1="Furumachi: one hundred places to eat and drink",
    intro=[
-    "Furumachi, in Niigata City, is where Niigata's sake lovers gather. In the Edo period it was counted among Japan's three great geisha districts, named alongside Shinbashi in Tokyo and Gion in Kyoto — and if you are lucky, walking these streets today you may still pass a <em>geigi</em>, a geisha in full kimono, on her way to an evening engagement. High-end ryotei and humble drinking spots stand side by side along the same few streets, a short trip from Toki Messe, the hall that hosts the Niigata Sake no Jin festival each March.",
+    "Furumachi, in Niigata City, is where sake lovers gather. Restaurants of every kind, from high-end ryotei to humble drinking spots, line its streets, and it is an easy trip from Toki Messe, the hall that hosts the Niigata Sake no Jin festival each March. In the Edo period Furumachi was counted among Japan's three great geisha districts, named alongside Shinbashi in Tokyo and Gion in Kyoto — and if you are lucky, walking these streets today you may still pass a <em>geigi</em>, a geisha in full kimono, on her way to an evening engagement. Come to Furumachi for dinner, and enjoy sake the local way, with <em>tsumami</em> and <em>ate</em>, the small dishes made to go with it.",
+    "Furumachi is about 2.5 km from Niigata Station: roughly 10 minutes by car, or 30 minutes on foot. The walk crosses the Bandai Bridge over the Shinano River — the symbol of Niigata City — and the crossing itself is part of the experience. If you have the time, walking is the way we recommend.",
     "Sake here is chosen to match the dish, as wine is — and the food that goes with it has its own names, <em>tsumami</em> or <em>ate</em>: small plates meant to be enjoyed slowly, together with the cup. This page lists one hundred places in and around Furumachi where that culture lives: kappo counters and izakaya, sushi shops, bars open until dawn, soba for the road home, and the French and Italian restaurants scattered through the same streets.",
     "The author's own recommendations are places he has actually visited. The rest are listed as a factual directory, compiled from official sites, Tabelog and local guides in November 2026. Hours are a guide; check before you go. There is also <a href=\"furumachi-map.html\">a map of all 100</a>."],
    dir_h="The directory — all 100",
@@ -641,7 +642,8 @@ TEXT = {
    title="古町100店 ― 食べる・飲む店の全名簿 | Niigata 2027",
    h1="古町100店 ― 食べる・飲む店の全名簿",
    intro=[
-    "新潟市の古町は、酒好きが集まる街です。江戸時代には日本三大花街の一つとされ、東京の新橋、京都の祇園と並び称されました。今も運が良ければ、街を歩く芸妓の姿に出会うことができます。高級料亭から大衆酒場までが同じ通りに軒を連ね、にいがた酒の陣の会場・朱鷺メッセからも行きやすい場所にあります。",
+    "新潟市の古町は、酒好きが集まる街です。高級店から大衆店まで軒を連ね、酒の陣の会場・朱鷺メッセからも行きやすい場所にあります。古町は江戸時代、日本三大花街の一つとされ、東京の新橋、京都の祇園と並び称されました。今も運が良ければ、街を歩く芸妓の姿に出会うことができます。夕食はぜひ古町で、日本酒とつまみ、あてで楽しんでください。",
+    "新潟駅からは約2.5キロ、車で約10分、歩いて約30分です。歩く道は信濃川に架かる萬代橋を渡ります。新潟市のシンボルである萬代橋からの眺めは、それ自体が新潟らしい体験です。時間に余裕があれば、歩くのがおすすめです。",
     "日本酒は料理に合わせて銘柄を選び、酒に合わせて食べる料理を「つまみ」「あて」と呼びます。このページは、古町とその周辺でその文化を味わえる店を100店、名簿としてまとめました。割烹と居酒屋、寿司、明け方まで開くバー、帰り道の蕎麦、そして同じ通りに点在するフレンチとイタリアンです。",
     "おすすめは筆者が実際に行った店だけです。それ以外は公式サイト、食べログ、地元ガイドをもとにした事実の名簿です（2026年11月調査）。営業時間は目安ですので、お出かけ前にご確認ください。<a href=\"furumachi-map-ja.html\">100店の地図</a>もあります。"],
    dir_h="名簿 ― 全100店",
@@ -654,7 +656,8 @@ TEXT = {
    title="Furumachi — 100 adresses pour manger et boire | Niigata 2027",
    h1="Furumachi : cent adresses pour manger et boire",
    intro=[
-    "Furumachi, à Niigata City, est le quartier où se retrouvent les amateurs de saké de Niigata. À l'époque d'Edo, il comptait parmi les trois grands quartiers de geishas du Japon, cité aux côtés de Shinbashi à Tokyo et de Gion à Kyoto — et avec un peu de chance, en vous promenant dans ces rues aujourd'hui, vous croiserez peut-être encore une <em>geigi</em>, une geisha en kimono, en route pour sa soirée. Grandes tables ryotei et petits bars populaires s'y côtoient dans les mêmes rues, à quelques minutes du Toki Messe, la halle qui accueille chaque mois de mars le festival Niigata Sake no Jin.",
+    "Furumachi, à Niigata, est le quartier où se retrouvent les amateurs de saké. Des grandes tables ryotei aux petits bars populaires, les adresses s'y côtoient dans les mêmes rues, à quelques minutes du Toki Messe, la halle qui accueille chaque mois de mars le festival Niigata Sake no Jin. À l'époque d'Edo, Furumachi comptait parmi les trois grands quartiers de geishas du Japon, cité aux côtés de Shinbashi à Tokyo et de Gion à Kyoto — et avec un peu de chance, en vous promenant dans ces rues aujourd'hui, vous croiserez peut-être encore une geigi, une geisha en kimono, en route pour sa soirée. Pour le dîner, venez à Furumachi, et savourez le saké à la manière locale, avec tsumami et ate, les petits plats pensés pour l'accompagner.",
+    "Furumachi est à environ 2,5 km de la gare de Niigata : une dizaine de minutes en voiture, ou une trentaine de minutes à pied. À pied, on traverse le pont Bandai, symbole de la ville, au-dessus de la rivière Shinano — la traversée fait partie de l'expérience. Si vous avez le temps, c'est la marche que nous recommandons.",
     "Ici, le saké se choisit en accord avec le plat, comme le vin — et les mets qui l'accompagnent ont leurs propres noms, <em>tsumami</em> ou <em>ate</em> : de petites assiettes pensées pour être savourées lentement, avec la coupe. Cette page recense cent adresses de Furumachi et des alentours où vit cette culture : comptoirs kappo et izakaya, restaurants de sushis, bars ouverts jusqu'à l'aube, soba pour le retour, et les restaurants français et italiens des mêmes rues.",
     "Les recommandations de l'auteur sont des lieux où il est réellement allé. Les autres forment un annuaire factuel, compilé à partir des sites officiels, de Tabelog et de guides locaux en novembre 2026. Les horaires sont indicatifs ; vérifiez avant de partir. Il existe aussi <a href=\"furumachi-map-fr.html\">une carte des 100 adresses</a>."],
    dir_h="L'annuaire — les 100 adresses",
@@ -663,6 +666,11 @@ TEXT = {
    src="Annuaire compilé en novembre 2026 à partir des sites officiels et comptes Instagram des établissements, de Tabelog, du guide officiel de Niigata Furumachi et de médias locaux. Liste arrêtée à novembre 2026.",
    part="Page du guide <a href=\"fr.html\">Niigata 2027 — l'endroit choisi par deux magazines de voyage</a>, un guide indépendant réalisé à Niigata, au Japon.",
    langbar=[("fr.html", "← Niigata 2027"), ("furumachi.html", "English version"), ("furumachi-ja.html", "日本語版")]),
+}
+ACCESS_MAP = {
+ "en": ("furumachi_access_en.jpg", "Schematic map from Niigata Station across the Bandai Bridge to Furumachi", "How Niigata Station, the Bandai Bridge and Furumachi fit together (schematic). The walk crosses the Bandai Bridge, the symbol of the city."),
+ "ja": ("furumachi_access_ja.jpg", "新潟駅から萬代橋を渡って古町へ向かう道の模式図", "新潟駅・萬代橋・古町の位置関係（模式図）。歩く道は、新潟市のシンボル・萬代橋を渡ります。"),
+ "fr": ("furumachi_access_fr.jpg", "Schéma : de la gare de Niigata à Furumachi par le pont Bandai", "La gare de Niigata, le pont Bandai et Furumachi (schéma). À pied, on traverse le pont Bandai, symbole de la ville."),
 }
 NOTE_KEY = {"en": "note_en", "ja": "note_ja", "fr": "note_fr"}
 HOURS_IDX = {"en": 1, "ja": 0, "fr": 2}
@@ -740,6 +748,9 @@ def furumachi_page(lang):
     .maplink-m {{ display:block; margin-top:.35rem; font-size:.85em; font-weight:700; }}
   }}
   tr.shop:has(> td:target) {{ background:#fdf3d8; }}
+  .accessmap {{ margin:1.4rem 0 .6rem; }}
+  .accessmap img {{ width:100%; height:auto; display:block; border:1px solid #e5ddc8; }}
+  .accessmap figcaption {{ font-size:.85rem; color:#5c665f; margin-top:.45rem; }}
 </style>
 </head>
 <body>
@@ -747,6 +758,7 @@ def furumachi_page(lang):
 <main>
 <h1>{t['h1']}</h1>
 {intro}
+<figure class="accessmap"><img src="images/{ACCESS_MAP[lang][0]}" alt="{ACCESS_MAP[lang][1]}"><figcaption>{ACCESS_MAP[lang][2]}</figcaption></figure>
 <div class="note">
 {rec_block(lang)}
 </div>
