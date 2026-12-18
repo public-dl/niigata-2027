@@ -378,6 +378,9 @@ CSS = """
   th, td { border:1px solid #ddd5c3; padding:.45rem .55rem; text-align:left; vertical-align:top; }
   th { background:#f1ebdd; }
   .jp { color:#5c665f; font-size:.85em; }
+  .pageguide { background:#f4efe2; border-left:4px solid var(--vermillion); padding:.7rem 1rem; margin:1rem 0 1.4rem; font-size:.95rem; }
+  .pageguide .pg-l { font-weight:700; color:var(--accent); font-size:.82rem; letter-spacing:.06em; display:block; margin-bottom:.25rem; }
+  .pageguide p { margin:0; }
   .note { font-size:.88rem; color:#444; background:#fff; border:1px solid #ddd5c3; border-left:5px solid var(--vermillion); padding:.8rem 1rem; }
   a { color:var(--accent); }
   footer { border-top:1px solid #ddd5c3; margin-top:3rem; padding-top:1.2rem; font-size:.85rem; color:#5c665f; }
@@ -417,6 +420,7 @@ def build_en():
 <div class="lang"><a href="index.html">← Niigata 2027</a> · <a href="sake-ja.html">日本語版</a> · <a href="sake-fr.html">Version française</a></div>
 <main>
 <h1>Niigata's sake breweries — the complete list</h1>
+<aside class="pageguide"><span class="pg-l">About this page</span><p>This page is a database of all 92 sake breweries in Niigata Prefecture. Browse the list by area or use the map; each entry links to the brewery's own site, and visiting information is included.</p></aside>
 <p>Niigata has more sake breweries than any other prefecture in Japan — <strong>88</strong> by the count usually cited, and the Niigata Sake Brewers Association's own directory currently lists <strong>92</strong>, including new micro-breweries founded in the last few years. Until now there has been no single English list of them all: the association's detailed brewery pages are Japanese-only. This page is that list — and there is also <a href="map.html">a map of all the breweries</a>.</p>
 <p>Every brewery below is in the association's directory (as of 23 November 2026), grouped by region. English names and brands are cross-checked against the National Tax Agency's English sake brewery map; founding years and tour availability are as the association lists them. "Tours: Yes" means the brewery accepts visitors in some form — most require booking, and details change, so check the brewery's own site before you go.</p>
 <div class="note"><strong>Short on time? Start with these.</strong>
@@ -467,6 +471,7 @@ def build_ja():
 <div class="lang"><a href="ja.html">← 新潟 2027</a> · <a href="sake.html">English version</a> · <a href="sake-fr.html">Version française</a></div>
 <main>
 <h1>新潟の酒蔵 ― 全一覧</h1>
+<aside class="pageguide"><span class="pg-l">このページについて</span><p>このページは、新潟県の酒蔵 全92軒のデータベースです。地域別の一覧と地図で蔵を探せて、各蔵の公式サイトへも行けます。見学の可否も載せています。</p></aside>
 <p>新潟県の酒蔵は全国最多で、通常は<strong>88蔵</strong>とされます。新潟県酒造組合の蔵元紹介には現在<strong>92蔵</strong>が掲載されており、近年の新しい小規模な蔵も含まれます。このページは、その全蔵を地域別に並べたものです。<a href="map-ja.html">地図版（酒蔵マップ）</a>もあります。英語版では、蔵名と銘柄の英語表記を国税局の英語版酒蔵マップで照合しています。</p>
 <p>創業年と見学の可否は酒造組合の掲載情報（2026年11月23日現在）によります。「見学：あり」は何らかの形で受け入れがあるという意味で、多くは予約が必要です。行く前に各蔵の公式サイトで確認してください。</p>
 <div class="note"><strong>時間がないときは、まずこのあたりから。</strong>
@@ -520,6 +525,7 @@ def build_fr():
 <div class="lang"><a href="fr.html">← Niigata 2027</a> · <a href="sake.html">English version</a> · <a href="sake-ja.html">日本語版</a></div>
 <main>
 <h1>Les brasseries de saké de Niigata — la liste complète</h1>
+<aside class="pageguide"><span class="pg-l">À propos de cette page</span><p>Cette page est une base de données des 92 brasseries de saké de la préfecture de Niigata. Parcourez la liste par secteur ou utilisez la carte ; chaque brasserie renvoie à son site officiel, et les possibilités de visite sont indiquées.</p></aside>
 <p>Niigata compte plus de brasseries de saké que toute autre préfecture du Japon — <strong>88</strong> selon le chiffre habituellement cité, et l'annuaire de l'Association des brasseurs de saké de Niigata en recense actuellement <strong>92</strong>, y compris de nouvelles micro-brasseries fondées ces dernières années. Il n'existait jusqu'ici aucune liste complète en français ni en anglais : les pages détaillées de l'association sont en japonais uniquement. Voici cette liste — il existe aussi <a href="map-fr.html">une carte de toutes les brasseries</a>.</p>
 <p>Toutes les brasseries ci-dessous figurent dans l'annuaire de l'association (au 23 novembre 2026), classées par région. Les noms et marques en caractères latins ont été vérifiés dans la carte anglaise des brasseries publiée par l'Agence nationale des impôts ; les années de fondation et les possibilités de visite sont celles indiquées par l'association. « Visites : Oui » signifie que la brasserie accueille les visiteurs sous une forme ou une autre — la plupart exigent une réservation, et les conditions changent : vérifiez le site de la brasserie avant de vous y rendre.</p>
 <div class="note"><strong>Peu de temps ? Commencez par celles-ci.</strong>
@@ -628,6 +634,8 @@ TEXT = {
    title="Furumachi, the Sake Hanamachi — 100 Places to Eat and Drink | Niigata 2027",
    h1="Furumachi: one hundred places to eat and drink",
    tagline="The Sake Hanamachi",
+   guide_l="About this page",
+   guide="This page is a database of 100 places to eat and drink in Furumachi. Move between the list and the map to find a shop — every shop also opens in Google Maps.",
    market="One more face of the neighbourhood, just next door. The covered market hall in Honcho, known as \"the kitchen of Niigata's citizens\", lines up fishmongers under one roof, and you can eat right there — grilled-fish set meals and bowls of sashimi over rice. No tourist polish: a real, working market. The Edo-period Honcho street market and Ninjo Yokocho, an alley of small eateries, are right beside it.",
    intro=[
     "Furumachi, in Niigata City, is where sake lovers gather. Restaurants of every kind, from high-end ryotei to humble drinking spots, line its streets, and it is an easy trip from Toki Messe, the hall that hosts the Niigata Sake no Jin festival each March. In the Edo period Furumachi was counted among Japan's three great geisha districts, named alongside Shinbashi in Tokyo and Gion in Kyoto — and if you are lucky, walking these streets today you may still pass a <em>geigi</em>, a geisha in full kimono, on her way to an evening engagement. Come to Furumachi for dinner, and enjoy sake the local way, with <em>tsumami</em> and <em>ate</em>, the small dishes made to go with it.",
@@ -644,6 +652,8 @@ TEXT = {
    title="酒の花街・古町100店 ― 食べる・飲む店の全名簿 | Niigata 2027",
    h1="古町100店 ― 食べる・飲む店の全名簿",
    tagline="酒の花街（The Sake Hanamachi）",
+   guide_l="このページについて",
+   guide="このページは、古町の食べる・飲む100店のデータベースです。一覧と地図を行き来しながら店を探せて、各店はGoogleマップでも開けます。",
    market="もう一つ、古町の隣の顔を。本町エリアの青海ショッピングセンターは「新潟市民の台所」と呼ばれる市場です。鮮魚店が軒を連ね、焼き魚の定食や海鮮丼をその場で食べられます。観光地の顔ではない、働く市場のリアルが好きな方に。隣には江戸時代から続く本町市場と人情横丁もあります。",
    intro=[
     "新潟市の古町は、酒好きが集まる街です。高級店から大衆店まで軒を連ね、酒の陣の会場・朱鷺メッセからも行きやすい場所にあります。古町は江戸時代、日本三大花街の一つとされ、東京の新橋、京都の祇園と並び称されました。今も運が良ければ、街を歩く芸妓の姿に出会うことができます。夕食はぜひ古町で、日本酒とつまみ、あてで楽しんでください。",
@@ -660,6 +670,8 @@ TEXT = {
    title="Furumachi, the Sake Hanamachi — 100 adresses pour manger et boire | Niigata 2027",
    h1="Furumachi : cent adresses pour manger et boire",
    tagline="The Sake Hanamachi",
+   guide_l="À propos de cette page",
+   guide="Cette page est une base de données de 100 adresses pour manger et boire à Furumachi. Passez de la liste à la carte pour trouver une adresse — chacune s'ouvre aussi dans Google Maps.",
    market="Un autre visage du quartier, juste à côté. La halle couverte de Honcho, connue comme « la cuisine des habitants de Niigata », aligne les poissonniers sous un même toit ; on y mange sur place — plateaux de poisson grillé et bols de riz au sashimi. Aucun vernis touristique : un vrai marché, au travail. Le marché de rue de Honcho, hérité de l'époque d'Edo, et Ninjo Yokocho, une ruelle de petits restaurants, sont juste à côté.",
    intro=[
     "Furumachi, à Niigata, est le quartier où se retrouvent les amateurs de saké. Des grandes tables ryotei aux petits bars populaires, les adresses s'y côtoient dans les mêmes rues, à quelques minutes du Toki Messe, la halle qui accueille chaque mois de mars le festival Niigata Sake no Jin. À l'époque d'Edo, Furumachi comptait parmi les trois grands quartiers de geishas du Japon, cité aux côtés de Shinbashi à Tokyo et de Gion à Kyoto — et avec un peu de chance, en vous promenant dans ces rues aujourd'hui, vous croiserez peut-être encore une geigi, une geisha en kimono, en route pour sa soirée. Pour le dîner, venez à Furumachi, et savourez le saké à la manière locale, avec tsumami et ate, les petits plats pensés pour l'accompagner.",
@@ -750,6 +762,9 @@ def furumachi_page(lang):
   }}
   tr.shop:has(> td:target) {{ background:#fdf3d8; }}
   .tagline {{ font-size:1.02rem; color:#b3402a; letter-spacing:.14em; margin:.2rem 0 1rem; font-weight:700; }}
+  .pageguide {{ background:#f4efe2; border-left:4px solid var(--vermillion); padding:.7rem 1rem; margin:1rem 0 1.4rem; font-size:.95rem; }}
+  .pageguide .pg-l {{ font-weight:700; color:var(--accent); font-size:.82rem; letter-spacing:.06em; display:block; margin-bottom:.25rem; }}
+  .pageguide p {{ margin:0; }}
   .market {{ margin:.9rem 0 0; }}
 </style>
 </head>
@@ -758,6 +773,7 @@ def furumachi_page(lang):
 <main>
 <h1>{t['h1']}</h1>
 <p class="tagline">{t['tagline']}</p>
+<aside class="pageguide"><span class="pg-l">{t['guide_l']}</span><p>{t['guide']}</p></aside>
 {intro}
 <p class="market">{t['market']}</p>
 <div class="note">
