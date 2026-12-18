@@ -37,6 +37,7 @@ HERO = ROOT + "images/hoshitoge_kaii.jpg"
 
 GROUPS = [
     ["index.html", "ja.html", "fr.html"],
+    ["prefecture.html", "prefecture-ja.html", "prefecture-fr.html"],
     ["sake.html", "sake-ja.html", "sake-fr.html"],
     ["map.html", "map-ja.html", "map-fr.html"],
     ["sushi.html", "sushi-ja.html", "sushi-fr.html"],
@@ -48,7 +49,7 @@ GROUPS = [
 LANG_OF = {}
 for g in GROUPS:
     for f in g:
-        LANG_OF[f] = "en" if f in ("index.html", "sake.html", "map.html", "sushi.html", "sushi-map.html", "furumachi.html", "furumachi-map.html", "tsubame-sanjo.html") else ("fr" if f.endswith("-fr.html") or f == "fr.html" else "ja")
+        LANG_OF[f] = "en" if f in ("index.html", "sake.html", "map.html", "sushi.html", "sushi-map.html", "furumachi.html", "furumachi-map.html", "tsubame-sanjo.html", "prefecture.html") else ("fr" if f.endswith("-fr.html") or f == "fr.html" else "ja")
 GROUP_OF = {f: g for g in GROUPS for f in g}
 
 PAGES = {
@@ -1259,6 +1260,69 @@ HANDWRITTEN_HTML = ["index.html", "ja.html", "fr.html",
                     "sushi.html", "sushi-ja.html", "sushi-fr.html",
                     "sushi-map.html", "sushi-map-ja.html", "sushi-map-fr.html"]
 
+
+NAV_CSS = """.sitenav { position:sticky; top:0; z-index:60; background:#1d2a24; color:#e9e4d8; }
+.sitenav .in { max-width:960px; margin:0 auto; padding:.45rem 1.2rem; display:flex; flex-wrap:wrap; gap:.15rem 1.05rem; align-items:center; font-size:.9rem; }
+.sitenav a { color:#e9e4d8; text-decoration:none; }
+.sitenav a:hover { text-decoration:underline; }
+.sitenav .brand { font-weight:700; color:#fff; margin-right:.3rem; letter-spacing:.05em; }
+.sitenav a.cur { color:#e8b64c; font-weight:700; }
+.sitenav .langs { margin-left:auto; font-size:.85rem; }
+.sitenav .langs a { color:#b9c4bb; }
+"""
+NAV_SECTIONS = ["city", "prefecture", "sake", "furumachi", "sushi", "tsubame"]
+NAV_LABELS = {
+ "en": ["Niigata City", "Niigata Prefecture", "Sake Breweries", "Furumachi", "Sushi", "Sanjo & Tsubame"],
+ "ja": ["\u65b0\u6f5f\u5e02", "\u65b0\u6f5f\u770c", "\u9152\u8535", "\u53e4\u753a", "\u5bff\u53f8", "\u4e09\u6761\u5e02\u30fb\u71d5\u5e02"],
+ "fr": ["Niigata (ville)", "Préfecture de Niigata", "Brasseries de saké", "Furumachi", "Sushi", "Sanjo et Tsubame"],
+}
+NAV_TARGETS = {
+ "city": {"en": "index.html", "ja": "ja.html", "fr": "fr.html"},
+ "prefecture": {"en": "prefecture.html", "ja": "prefecture-ja.html", "fr": "prefecture-fr.html"},
+ "sake": {"en": "sake.html", "ja": "sake-ja.html", "fr": "sake-fr.html"},
+ "furumachi": {"en": "furumachi.html", "ja": "furumachi-ja.html", "fr": "furumachi-fr.html"},
+ "sushi": {"en": "sushi.html", "ja": "sushi-ja.html", "fr": "sushi-fr.html"},
+ "tsubame": {"en": "tsubame-sanjo.html", "ja": "tsubame-sanjo-ja.html", "fr": "tsubame-sanjo-fr.html"},
+}
+LANG_NAMES = {"en": "English", "ja": "\u65e5\u672c\u8a9e", "fr": "Français"}
+NAV_EXTRA = ["prefecture.html", "prefecture-ja.html", "prefecture-fr.html",
+             "tsubame-sanjo.html", "tsubame-sanjo-ja.html", "tsubame-sanjo-fr.html"]
+
+def section_of(fname):
+    if fname in ("index.html", "ja.html", "fr.html"):
+        return "city"
+    if fname.startswith("prefecture"):
+        return "prefecture"
+    if fname.startswith("sake") or fname.startswith("map"):
+        return "sake"
+    if fname.startswith("furumachi"):
+        return "furumachi"
+    if fname.startswith("sushi"):
+        return "sushi"
+    if fname.startswith("tsubame-sanjo"):
+        return "tsubame"
+    return None
+
+def nav_transform(fname, s):
+    """Insert the shared site navigation bar (idempotent)."""
+    if 'class="sitenav"' in s:
+        return s
+    lang = LANG_OF.get(fname)
+    sec = section_of(fname)
+    if not lang or not sec:
+        return s
+    sib = next((g for g in GROUPS if fname in g), [fname])
+    langlinks = " · ".join(f'<a href="{f}">{LANG_NAMES[LANG_OF[f]]}</a>' for f in sib if f != fname)
+    items = "".join(
+        f'<a href="{NAV_TARGETS[k][lang]}"' + (' class="cur"' if k == sec else "") + f'>{NAV_LABELS[lang][i]}</a>'
+        for i, k in enumerate(NAV_SECTIONS))
+    brand = "\u65b0\u6f5f 2027" if lang == "ja" else "Niigata 2027"
+    nav = (f'<nav class="sitenav"><div class="in"><span class="brand">{brand}</span>'
+           f'{items}<span class="langs">{langlinks}</span></div></nav>')
+    s = s.replace("</head>", "<style>\n" + NAV_CSS + "</style>\n</head>", 1)
+    s = re.sub(r"(<body[^>]*>)", lambda mo: mo.group(1) + "\n" + nav, s, count=1)
+    return s
+
 def main():
     global SHOPS, BY_SLUG, recs, data_js, colors_js
     shops, brews = load_data()
@@ -1311,6 +1375,13 @@ def main():
         if not p.exists():
             fail(f"missing page {fname} (expected in the repository)")
         outputs[fname] = seo_transform(fname, p.read_text(encoding="utf-8"))
+    for fname in GENERATED_HTML + HANDWRITTEN_HTML:
+        outputs[fname] = nav_transform(fname, outputs[fname])
+    for fname in NAV_EXTRA:
+        p = ROOT_DIR / fname
+        if not p.exists():
+            fail(f"missing page {fname} (expected in the repository)")
+        outputs[fname] = nav_transform(fname, p.read_text(encoding="utf-8"))
     outputs.update(sitemap_files())
     outputs["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {ROOT}sitemap.xml\n"
 
