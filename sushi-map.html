@@ -77,6 +77,8 @@ const map = L.map('map');
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
   maxZoom: 20, maxNativeZoom: 18, attribution: 'Esri, OpenStreetMap contributors'
 }).addTo(map);
+const bySlug = {};
+function slugOf(n) { return n.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
 const layer = L.geoJSON(DATA, {
   pointToLayer: (f, latlng) => L.circleMarker(latlng, {
     radius: 8, color: '#ffffff', weight: 1.5,
@@ -84,13 +86,22 @@ const layer = L.geoJSON(DATA, {
   }),
   onEachFeature: (f, l) => {
     const p = f.properties;
+    bySlug[slugOf(p.name_en)] = l;
     l.bindPopup(`<strong>${p.name_en}</strong><br><span style="color:#5c665f">${p.name_ja}</span><br>${p.area_en}<br>${p.note_en}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "") +
-          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.area_ja)}" target="_blank" rel="noopener">Open in Google Maps</a>`);
+          `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.area_ja)}" target="_blank" rel="noopener">Open in Google Maps</a>` +
+          `<br><a href="sushi.html#shop-${slugOf(p.name_en)}">See in the feature</a>`);
     l.bindTooltip(p.name_en, { permanent: true, direction: 'top', offset: [0, -9], className: 'name-label', interactive: false });
   }
 }).addTo(map);
 map.fitBounds(layer.getBounds().pad(0.12));
+function openFromHash() {
+  const slug = decodeURIComponent(location.hash.slice(1));
+  const l = bySlug[slug];
+  if (l) { map.setView(l.getLatLng(), 17); l.openPopup(); }
+}
+window.addEventListener('hashchange', openFromHash);
+openFromHash();
 const LABEL_ZOOM = 15;
 let namesOverride = null;
 const namesBox = document.getElementById('showNames');
