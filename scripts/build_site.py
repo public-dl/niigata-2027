@@ -129,17 +129,17 @@ PAGES = {
    schema_type="WebPage"),
  "furumachi.html": dict(
    og_type="website",
-   title="Furumachi — 100 Places to Eat and Drink | Niigata 2027",
+   title="Furumachi, the Sake Hanamachi — 100 Places to Eat and Drink | Niigata 2027",
    desc="One hundred restaurants and bars in Furumachi, Niigata City's old geisha district: kappo counters, izakaya, sushi, sake bars open until dawn, late-night soba, French and Italian — with the author's own recommendations marked.",
    schema_type="CollectionPage"),
  "furumachi-ja.html": dict(
    og_type="website",
-   title="古町100店 ― 食べる・飲む店の全名簿 | Niigata 2027",
+   title="酒の花街・古町100店 ― 食べる・飲む店の全名簿 | Niigata 2027",
    desc="新潟市の花街・古町とその周辺の飲食店100店の名簿。割烹・居酒屋、寿司、明け方まで開くバー、〆の蕎麦、フレンチとイタリアン。",
    schema_type="CollectionPage"),
  "furumachi-fr.html": dict(
    og_type="website",
-   title="Furumachi — 100 adresses pour manger et boire | Niigata 2027",
+   title="Furumachi, the Sake Hanamachi — 100 adresses pour manger et boire | Niigata 2027",
    desc="Cent restaurants et bars de Furumachi, l'ancien quartier des geishas de Niigata City : comptoirs kappo, izakaya, sushis, bars à saké ouverts jusqu'à l'aube, soba de fin de soirée, adresses françaises et italiennes — avec les recommandations de l'auteur.",
    schema_type="CollectionPage"),
  "furumachi-map.html": dict(
@@ -625,8 +625,10 @@ REC_TEXT = {
 
 TEXT = {
  "en": dict(
-   title="Furumachi — 100 Places to Eat and Drink | Niigata 2027",
+   title="Furumachi, the Sake Hanamachi — 100 Places to Eat and Drink | Niigata 2027",
    h1="Furumachi: one hundred places to eat and drink",
+   tagline="The Sake Hanamachi",
+   market="One more face of the neighbourhood, just next door. The covered market hall in Honcho, known as \"the kitchen of Niigata's citizens\", lines up fishmongers under one roof, and you can eat right there — grilled-fish set meals and bowls of sashimi over rice. No tourist polish: a real, working market. The Edo-period Honcho street market and Ninjo Yokocho, an alley of small eateries, are right beside it.",
    intro=[
     "Furumachi, in Niigata City, is where sake lovers gather. Restaurants of every kind, from high-end ryotei to humble drinking spots, line its streets, and it is an easy trip from Toki Messe, the hall that hosts the Niigata Sake no Jin festival each March. In the Edo period Furumachi was counted among Japan's three great geisha districts, named alongside Shinbashi in Tokyo and Gion in Kyoto — and if you are lucky, walking these streets today you may still pass a <em>geigi</em>, a geisha in full kimono, on her way to an evening engagement. Come to Furumachi for dinner, and enjoy sake the local way, with <em>tsumami</em> and <em>ate</em>, the small dishes made to go with it.",
     "Furumachi is about 2.5 km from Niigata Station: roughly 10 minutes by car, or 30 minutes on foot. The walk crosses the Bandai Bridge over the Shinano River — the symbol of Niigata City — and the crossing itself is part of the experience. If you have the time, walking is the way we recommend.",
@@ -639,8 +641,10 @@ TEXT = {
    part="Part of <a href=\"index.html\">Niigata 2027 — the place two travel magazines chose</a>, an independent guide made in Niigata, Japan.",
    langbar=[("index.html", "← Niigata 2027"), ("furumachi-ja.html", "日本語版"), ("furumachi-fr.html", "Version française")]),
  "ja": dict(
-   title="古町100店 ― 食べる・飲む店の全名簿 | Niigata 2027",
+   title="酒の花街・古町100店 ― 食べる・飲む店の全名簿 | Niigata 2027",
    h1="古町100店 ― 食べる・飲む店の全名簿",
+   tagline="酒の花街（The Sake Hanamachi）",
+   market="もう一つ、古町の隣の顔を。本町エリアの青海ショッピングセンターは「新潟市民の台所」と呼ばれる市場です。鮮魚店が軒を連ね、焼き魚の定食や海鮮丼をその場で食べられます。観光地の顔ではない、働く市場のリアルが好きな方に。隣には江戸時代から続く本町市場と人情横丁もあります。",
    intro=[
     "新潟市の古町は、酒好きが集まる街です。高級店から大衆店まで軒を連ね、酒の陣の会場・朱鷺メッセからも行きやすい場所にあります。古町は江戸時代、日本三大花街の一つとされ、東京の新橋、京都の祇園と並び称されました。今も運が良ければ、街を歩く芸妓の姿に出会うことができます。夕食はぜひ古町で、日本酒とつまみ、あてで楽しんでください。",
     "新潟駅からは約2.5キロ、車で約10分、歩いて約30分です。歩く道は信濃川に架かる萬代橋を渡ります。新潟市のシンボルである萬代橋からの眺めは、それ自体が新潟らしい体験です。時間に余裕があれば、歩くのがおすすめです。",
@@ -653,8 +657,10 @@ TEXT = {
    part="<a href=\"ja.html\">新潟 2027 ― 2誌が選んだ場所</a> の一部です。新潟で作った独立したガイドです。",
    langbar=[("ja.html", "← 新潟 2027"), ("furumachi.html", "English version"), ("furumachi-fr.html", "Version française")]),
  "fr": dict(
-   title="Furumachi — 100 adresses pour manger et boire | Niigata 2027",
+   title="Furumachi, the Sake Hanamachi — 100 adresses pour manger et boire | Niigata 2027",
    h1="Furumachi : cent adresses pour manger et boire",
+   tagline="The Sake Hanamachi",
+   market="Un autre visage du quartier, juste à côté. La halle couverte de Honcho, connue comme « la cuisine des habitants de Niigata », aligne les poissonniers sous un même toit ; on y mange sur place — plateaux de poisson grillé et bols de riz au sashimi. Aucun vernis touristique : un vrai marché, au travail. Le marché de rue de Honcho, hérité de l'époque d'Edo, et Ninjo Yokocho, une ruelle de petits restaurants, sont juste à côté.",
    intro=[
     "Furumachi, à Niigata, est le quartier où se retrouvent les amateurs de saké. Des grandes tables ryotei aux petits bars populaires, les adresses s'y côtoient dans les mêmes rues, à quelques minutes du Toki Messe, la halle qui accueille chaque mois de mars le festival Niigata Sake no Jin. À l'époque d'Edo, Furumachi comptait parmi les trois grands quartiers de geishas du Japon, cité aux côtés de Shinbashi à Tokyo et de Gion à Kyoto — et avec un peu de chance, en vous promenant dans ces rues aujourd'hui, vous croiserez peut-être encore une geigi, une geisha en kimono, en route pour sa soirée. Pour le dîner, venez à Furumachi, et savourez le saké à la manière locale, avec tsumami et ate, les petits plats pensés pour l'accompagner.",
     "Furumachi est à environ 2,5 km de la gare de Niigata : une dizaine de minutes en voiture, ou une trentaine de minutes à pied. À pied, on traverse le pont Bandai, symbole de la ville, au-dessus de la rivière Shinano — la traversée fait partie de l'expérience. Si vous avez le temps, c'est la marche que nous recommandons.",
@@ -666,11 +672,6 @@ TEXT = {
    src="Annuaire compilé en novembre 2026 à partir des sites officiels et comptes Instagram des établissements, de Tabelog, du guide officiel de Niigata Furumachi et de médias locaux. Liste arrêtée à novembre 2026.",
    part="Page du guide <a href=\"fr.html\">Niigata 2027 — l'endroit choisi par deux magazines de voyage</a>, un guide indépendant réalisé à Niigata, au Japon.",
    langbar=[("fr.html", "← Niigata 2027"), ("furumachi.html", "English version"), ("furumachi-ja.html", "日本語版")]),
-}
-ACCESS_MAP = {
- "en": ("furumachi_access_en.jpg", "Schematic map from Niigata Station across the Bandai Bridge to Furumachi", "How Niigata Station, the Bandai Bridge and Furumachi fit together (schematic). The walk crosses the Bandai Bridge, the symbol of the city."),
- "ja": ("furumachi_access_ja.jpg", "新潟駅から萬代橋を渡って古町へ向かう道の模式図", "新潟駅・萬代橋・古町の位置関係（模式図）。歩く道は、新潟市のシンボル・萬代橋を渡ります。"),
- "fr": ("furumachi_access_fr.jpg", "Schéma : de la gare de Niigata à Furumachi par le pont Bandai", "La gare de Niigata, le pont Bandai et Furumachi (schéma). À pied, on traverse le pont Bandai, symbole de la ville."),
 }
 NOTE_KEY = {"en": "note_en", "ja": "note_ja", "fr": "note_fr"}
 HOURS_IDX = {"en": 1, "ja": 0, "fr": 2}
@@ -748,17 +749,17 @@ def furumachi_page(lang):
     .maplink-m {{ display:block; margin-top:.35rem; font-size:.85em; font-weight:700; }}
   }}
   tr.shop:has(> td:target) {{ background:#fdf3d8; }}
-  .accessmap {{ margin:1.4rem 0 .6rem; }}
-  .accessmap img {{ width:100%; height:auto; display:block; border:1px solid #e5ddc8; }}
-  .accessmap figcaption {{ font-size:.85rem; color:#5c665f; margin-top:.45rem; }}
+  .tagline {{ font-size:1.02rem; color:#b3402a; letter-spacing:.14em; margin:.2rem 0 1rem; font-weight:700; }}
+  .market {{ margin:.9rem 0 0; }}
 </style>
 </head>
 <body>
 <div class="lang">{langbar}</div>
 <main>
 <h1>{t['h1']}</h1>
+<p class="tagline">{t['tagline']}</p>
 {intro}
-<figure class="accessmap"><img src="images/{ACCESS_MAP[lang][0]}" alt="{ACCESS_MAP[lang][1]}"><figcaption>{ACCESS_MAP[lang][2]}</figcaption></figure>
+<p class="market">{t['market']}</p>
 <div class="note">
 {rec_block(lang)}
 </div>
