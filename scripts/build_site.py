@@ -337,8 +337,8 @@ def rows(region, lang):
         url = r["url"]
         if lang == "en":
             brand = en_brand if en_brand else "—"
-            link = f'<a href="{html.escape(url)}">Website</a>' if url else "—"
-            mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Website</a>' if url else ""
+            link = f'<a href="{html.escape(url)}" target="_blank" rel="noopener">Website</a>' if url else "—"
+            mlink = f'<a class="sitelink-m" href="{html.escape(url)}" target="_blank" rel="noopener">Website</a>' if url else ""
             maplink = f'<a href="map.html#{r["slug"]}">See on the map</a>'
             cell = f"{link}<br>{maplink}" if url else maplink
             mmap = f'<a class="maplink-m" href="map.html#{r["slug"]}">See on the map</a>'
@@ -347,8 +347,8 @@ def rows(region, lang):
                        f"<td>{founding_en(r)}</td><td>{'Yes' if tours else '—'}</td><td class=\"links\">{cell}</td></tr>")
         elif lang == "fr":
             brand = en_brand if en_brand else "—"
-            link = f'<a href="{html.escape(url)}">Site officiel</a>' if url else "—"
-            mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Site officiel</a>' if url else ""
+            link = f'<a href="{html.escape(url)}" target="_blank" rel="noopener">Site officiel</a>' if url else "—"
+            mlink = f'<a class="sitelink-m" href="{html.escape(url)}" target="_blank" rel="noopener">Site officiel</a>' if url else ""
             maplink = f'<a href="map-fr.html#{r["slug"]}">Voir sur la carte</a>'
             cell = f"{link}<br>{maplink}" if url else maplink
             mmap = f'<a class="maplink-m" href="map-fr.html#{r["slug"]}">Voir sur la carte</a>'
@@ -356,8 +356,8 @@ def rows(region, lang):
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
                        f"<td>{founding_fr(r)}</td><td>{'Oui' if tours else '—'}</td><td class=\"links\">{cell}</td></tr>")
         else:
-            link = f'<a href="{html.escape(url)}">公式サイト</a>' if url else "—"
-            mlink = f'<a class="sitelink-m" href="{html.escape(url)}">公式サイト</a>' if url else ""
+            link = f'<a href="{html.escape(url)}" target="_blank" rel="noopener">公式サイト</a>' if url else "—"
+            mlink = f'<a class="sitelink-m" href="{html.escape(url)}" target="_blank" rel="noopener">公式サイト</a>' if url else ""
             maplink = f'<a href="map-ja.html#{r["slug"]}">地図で見る</a>'
             cell = f"{link}<br>{maplink}" if url else maplink
             mmap = f'<a class="maplink-m" href="map-ja.html#{r["slug"]}">地図で見る</a>'
@@ -671,7 +671,7 @@ def name_html(s, lang):
     disp = s["ja"] if lang == "ja" else s["en"]
     sub = "" if lang == "ja" else f"<br><span class='jp'>{s['ja']}</span>"
     if s["url"]:
-        return f"<a href=\"{s['url']}\"><strong>{disp}</strong></a>{sub}"
+        return f"<a href=\"{s['url']}\" target=\"_blank\" rel=\"noopener\"><strong>{disp}</strong></a>{sub}"
     return f"<strong>{disp}</strong>{sub}"
 
 def rec_block(lang):
@@ -699,7 +699,7 @@ def furumachi_page(lang):
         rows = [s for s in SHOPS if s["genre"] == g]
         trs = []
         for s in rows:
-            link = f"<a href=\"{s['url']}\">{t['link']}</a>" if s["url"] else "—"
+            link = f"<a href=\"{s['url']}\" target=\"_blank\" rel=\"noopener\">{t['link']}</a>" if s["url"] else "—"
             maplink = f"<a href=\"{t['mapfile']}#{s['slug']}\">{t['maplink']}</a>"
             cell = f"{link}<br>{maplink}" if s["url"] else maplink
             mlink = f'<a class="maplink-m" href="{t["mapfile"]}#{s["slug"]}">{t["maplink"]}</a>'
