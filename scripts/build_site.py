@@ -340,7 +340,7 @@ def rows(region, lang):
             link = f'<a href="{html.escape(url)}">Website</a>' if url else "—"
             mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Website</a>' if url else ""
             maplink = f'<a href="map.html#{r["slug"]}">See on the map</a>'
-            cell = f"{link} \u00b7 {maplink}" if url else maplink
+            cell = f"{link}<br>{maplink}" if url else maplink
             mmap = f'<a class="maplink-m" href="map.html#{r["slug"]}">See on the map</a>'
             out.append(f"<tr><td id=\"brewery-{r['slug']}\"><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}{mmap}</td>"
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
@@ -350,7 +350,7 @@ def rows(region, lang):
             link = f'<a href="{html.escape(url)}">Site officiel</a>' if url else "—"
             mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Site officiel</a>' if url else ""
             maplink = f'<a href="map-fr.html#{r["slug"]}">Voir sur la carte</a>'
-            cell = f"{link} \u00b7 {maplink}" if url else maplink
+            cell = f"{link}<br>{maplink}" if url else maplink
             mmap = f'<a class="maplink-m" href="map-fr.html#{r["slug"]}">Voir sur la carte</a>'
             out.append(f"<tr><td id=\"brewery-{r['slug']}\"><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}{mmap}</td>"
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
@@ -359,7 +359,7 @@ def rows(region, lang):
             link = f'<a href="{html.escape(url)}">公式サイト</a>' if url else "—"
             mlink = f'<a class="sitelink-m" href="{html.escape(url)}">公式サイト</a>' if url else ""
             maplink = f'<a href="map-ja.html#{r["slug"]}">地図で見る</a>'
-            cell = f"{link} \u00b7 {maplink}" if url else maplink
+            cell = f"{link}<br>{maplink}" if url else maplink
             mmap = f'<a class="maplink-m" href="map-ja.html#{r["slug"]}">地図で見る</a>'
             out.append(f"<tr><td id=\"brewery-{r['slug']}\"><strong>{html.escape(r['name'])}</strong>{mlink}{mmap}</td>"
                        f"<td>{html.escape(r['municipality'])}</td><td>{html.escape(brand_ja)}</td>"
@@ -701,7 +701,7 @@ def furumachi_page(lang):
         for s in rows:
             link = f"<a href=\"{s['url']}\">{t['link']}</a>" if s["url"] else "—"
             maplink = f"<a href=\"{t['mapfile']}#{s['slug']}\">{t['maplink']}</a>"
-            cell = f"{link} · {maplink}" if s["url"] else maplink
+            cell = f"{link}<br>{maplink}" if s["url"] else maplink
             mlink = f'<a class="maplink-m" href="{t["mapfile"]}#{s["slug"]}">{t["maplink"]}</a>'
             trs.append(f"<tr class=\"shop\"><td id=\"shop-{s['slug']}\">{name_html(s, lang)}{mlink}</td><td>{s['addr']}</td>"
                        f"<td>{s[nk]}</td><td>{s['hours'][hi]}</td><td class=\"links\">{cell}</td></tr>")
