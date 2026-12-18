@@ -45,6 +45,12 @@
   h1 { font-size:clamp(1.4rem, 3.8vw, 2.1rem); color:var(--accent); line-height:1.4; }
   h2 { font-size:1.3rem; color:var(--accent); border-bottom:3px solid var(--vermillion); padding-bottom:.3rem; margin-top:2.4rem; }
   .shop:target { background:#fdf3d8; }
+  .shop.withimg { display:flex; gap:1.1rem; }
+  .shop.withimg figure { margin:0; flex:0 0 300px; }
+  .shop.withimg figure img { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; }
+  .shop.withimg figcaption { font-size:.78rem; color:#5c665f; margin-top:.35rem; line-height:1.5; }
+  .shop.withimg .txt { flex:1; min-width:0; }
+  @media (max-width:640px){ .shop.withimg { flex-direction:column; } .shop.withimg figure { flex:none; } }
   .shop { background:var(--card); border:1px solid #ddd5c3; border-left:5px solid var(--vermillion); padding:1rem 1.2rem; margin:1rem 0; }
   .shop h3 { margin:.1rem 0 .4rem; font-size:1.12rem; }
   .meta { font-size:.88rem; color:#5c665f; }
@@ -63,54 +69,54 @@
 
 <h2>おまかせカウンター</h2>
 
-<div class="shop" id="shop-kyodai-zushi">
+<div class="shop withimg" id="shop-kyodai-zushi"><figure><img src="images/sushi_kyodai.jpg" alt="兄弟寿しのカウンター"><figcaption>兄弟寿しのカウンター。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>兄弟寿し</h3>
   <p>「新潟前」を掲げる代表格。江戸前ではなく、新潟を表現する寿司です。二代目は地元食材にこだわり抜き、佐渡で水揚げされたマグロや南蛮エビを握ります。シャリは寿司用に開発された米「笑みの絆」を妙高山の伏流水で炊いたもの。食べログアワード2026 Silver、寿司EAST百名店2025選出。</p>
   <p class="meta">中央区・鍋茶屋通り（東堀通8）｜夜のみ・おまかせのみ｜目安 20,000〜29,999円｜日曜定休｜要予約｜<a href="sushi-map-ja.html#kyodai-zushi">地図で見る</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-tokiwa-zushi-niigata">
+<div class="shop withimg" id="shop-tokiwa-zushi-niigata"><figure><img src="images/sushi_tokiwa.jpg" alt="登喜和鮨の刺身"><figcaption>登喜和鮨の刺身。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>登喜和鮨 新潟店</h3>
   <p>1954年創業の新発田の老舗が、創業70年の2024年に新潟市に開いた店。三代目・小林宏輔さんは食材の約99％を新潟産で揃え、調味料まで地元にこだわります。新潟で獲れない雲丹は出さない、という徹底ぶり。シャリは羽釜で炊き上げます。新潟県ガストロノミーアワード2026 飲食店部門 DIAMOND グランプリ、食べログアワード2026 Bronze。予約はOMAKASEから（英語対応）。</p>
   <p class="meta">中央区・本町通り7（古町）｜フルコース 28,600円｜握りのみランチ（木・金）11,000円から｜平日は新潟店、土日は大将が新発田本店へ｜<a href="https://tokiwasushi.top">公式サイト</a>｜<a href="sushi-map-ja.html#tokiwa-zushi-niigata">地図で見る</a></p>
-</div>
+</div></div>
 
 
-<div class="shop" id="shop-sushi-hatakeyama">
+<div class="shop withimg" id="shop-sushi-hatakeyama"><figure><img src="images/sushi_hatakeyama.jpg" alt="鮨はたけやまの握り"><figcaption>鮨はたけやまの握り。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>鮨はたけやま</h3>
   <p>古町通の7席カウンターで、完全予約制。おまかせコース16,500円（約15品）のみを提供します。新潟ガストロノミーアワード2026 SILVER――登喜和鮨がグランプリに輝いたのと同じアワードで、古町の寿司を変えつつある小さなカウンターの新世代の一軒です。</p>
   <p class="meta">中央区・古町通9｜おまかせコース 16,500円｜月曜定休｜<a href="https://sushi-hatakeyama.com/">公式サイト</a>｜<a href="sushi-map-ja.html#sushi-hatakeyama">地図で見る</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-nakaku-hoshino">
+<div class="shop withimg" id="shop-sushi-nakaku-hoshino"><figure><img src="images/sushi_nakaku.jpg" alt="鮨 奈可久 星野のカウンター"><figcaption>鮨 奈可久 星野のカウンター。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>鮨 奈可久 星野</h3>
   <p>近海の地魚を江戸前の技で仕上げ、熟成で旨味を引き出す、夜だけの小さなカウンター。西堀通にあります。目安は17,000円ほど。</p>
   <p class="meta">中央区・西堀通5｜夜のみ｜目安 17,000円｜日・祝定休｜<a href="https://r986200.gorp.jp/">公式ページ（ぐるなび）</a>｜<a href="sushi-map-ja.html#sushi-nakaku-hoshino">地図で見る</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-hatsune-zushi-honten">
+<div class="shop withimg" id="shop-hatsune-zushi-honten"><figure><img src="images/sushi_hatsune.jpg" alt="はつね寿司 本店の店構え（夜）"><figcaption>はつね寿司 本店の店構え（夜）。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>はつね寿司 本店</h3>
   <p>上大川前通のカウンター6席、完全予約制・夜のみ。価格帯は兄弟寿しと同じクラスです。食べログ寿司EAST百名店2021・2022選出。</p>
   <p class="meta">中央区・上大川前通7｜目安 20,000〜29,999円｜水・日＋不定休｜<a href="https://tabelog.com/niigata/A1501/A150101/15002565/">食べログ</a>｜<a href="sushi-map-ja.html#hatsune-zushi-honten">地図で見る</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-kurogo">
+<div class="shop withimg" id="shop-sushi-kurogo"><figure><img src="images/sushi_kurogo.jpg" alt="すし 黒衣のカウンター"><figcaption>すし 黒衣のカウンター。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>すし 黒衣</h3>
   <p>2025年10月に東堀通のビル2階に開店した、古町で一番新しいカウンター。店主・長嶋直人は新発田「鮨和食 ながしま」出身。おまかせ握り7,700円／つまみと握り11,000円の2コースで、このページのカウンターでは最も入りやすい価格です。新潟ガストロノミーアワード2026 BRONZE。</p>
   <p class="meta">中央区・東堀通9（2F）｜コース 7,700円／11,000円｜日・祝定休｜<a href="https://www.instagram.com/sushi_kurogo/">Instagram</a>｜<a href="sushi-map-ja.html#sushi-kurogo">地図で見る</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-arai">
+<div class="shop withimg" id="shop-sushi-arai"><figure><img src="images/sushi_arai.jpg" alt="すし あらいのカウンター"><figcaption>すし あらいのカウンター。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>すし あらい</h3>
   <p>万代の東万代町にあるカウンター6席、完全予約制の店。2017年に荒井大心さんが開き、シャリは岩船産コシヒカリ、「新潟前」を掲げます。ミシュランガイド新潟2020で1つ星。コースは18,000円と23,000円です。</p>
   <p class="meta">中央区・東万代町｜コース 18,000円／23,000円｜水曜定休｜<a href="https://sushi-arai-niigata.com/">公式サイト</a>｜<a href="sushi-map-ja.html#sushi-arai">地図で見る</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-dokoro-megumi">
+<div class="shop withimg" id="shop-sushi-dokoro-megumi"><figure><img src="images/sushi_megumi.jpg" alt="寿し処 恵の店内"><figcaption>寿し処 恵の店内。イラストは写真をもとにAIで生成。</figcaption></figure><div class="txt">
   <h3>寿し処 恵</h3>
   <p>関屋駅近くの信濃町にある、店主・霜鳥忠幸さんの店。横浜で修業し、2009年に独立しました。天然マグロを一本買いするのが自慢で、夜はおまかせのみ。食べログ寿司EAST百名店2022、新潟ガストロノミーアワード2026 BRONZE。</p>
   <p class="meta">中央区・信濃町（関屋駅近く）｜目安 10,000〜14,999円（夜）｜水曜定休｜<a href="https://tabelog.com/niigata/A1501/A150101/15010035/">食べログ</a>｜<a href="sushi-map-ja.html#sushi-dokoro-megumi">地図で見る</a></p>
-</div>
+</div></div>
 
 <h2>古町の老舗・実力店</h2>
 
