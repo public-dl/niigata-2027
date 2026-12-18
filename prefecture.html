@@ -131,6 +131,21 @@
 .prefmapsec .ppin.main { background:#b3402a; font-weight:700; }
 @media (max-width:640px){ .prefmapsec .ppin{ font-size:.66rem; padding:.08rem .38rem; } }
 </style>
+
+<style>
+.collage { margin:2.2rem 0; border-radius:14px; overflow:hidden; position:relative; }
+.collage a { display:block; text-decoration:none; }
+.collage .grid { display:grid; grid-template-columns:2fr 1fr 1fr; grid-template-rows:180px 180px; gap:4px; background:#0d241b; }
+.collage .grid img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s ease; }
+.collage .grid .big { grid-row:1 / span 2; }
+.collage a:hover .grid img { transform:scale(1.04); }
+.collage .shade { position:absolute; inset:auto 0 0 0; padding:2.6rem 1.6rem 1.3rem; background:linear-gradient(transparent, rgba(7,18,12,.88) 55%); color:#fff; pointer-events:none; }
+.collage .shade .k { color:#e8b64c; font-size:.85rem; letter-spacing:.08em; margin:0 0 .3rem; }
+.collage .shade h2 { color:#fff; border:none; margin:0 0 .5rem; font-size:1.7rem; }
+.collage .shade .places { color:#e6efe9; margin:0 0 .9rem; font-size:.95rem; }
+.collage .btn { display:inline-block; background:#b3402a; color:#fff; padding:.55rem 1.3rem; border-radius:999px; font-weight:700; }
+@media (max-width:640px){ .collage .grid{ grid-template-rows:120px 120px; } .collage .shade h2{ font-size:1.3rem; } }
+</style>
 </head>
 <body>
 <header class="hero">
@@ -161,6 +176,21 @@
 <h2>The Niigata the world chose</h2>
 <p>In autumn 2026, National Geographic and Condé Nast Traveler named Niigata among the places to go in 2027. Most of their reasons lie not in Niigata City but across the prefecture: the Echigo-Tsumari Art Triennale, a centuries-old culture of fermentation, snow country and the island of Sado. This page gathers the prefecture the magazines saw.</p>
 </section>
+
+<section class="collage"><a href="index.html">
+<div class="grid">
+<img class="big" src="images/callout_bridge.jpg" alt="The Bandai Bridge">
+<img src="images/callout_furumachi.jpg" alt="A Furumachi street">
+<img src="images/sushi_kyodai.jpg" alt="A sushi counter">
+<img src="images/nabejaya.jpg" alt="Nabedyaya">
+<img src="images/sake_no_jin.jpg" alt="Niigata Sake no Jin">
+</div>
+<div class="shade"><p class="k">Niigata City — Furumachi and sushi</p>
+<h2>Tour Niigata City.</h2>
+<p class="places">Furumachi, the Sake Hanamachi; the Bandai Bridge; sushi made by craftsmen — the everyday Niigata beyond the magazines.</p>
+<span class="btn">To the Niigata City page →</span></div>
+</a></section>
+
 
 <section class="prefmapsec">
 <h2>Where they are</h2>
