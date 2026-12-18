@@ -121,6 +121,16 @@
 .loctag { display:inline-block; background:#1f5c3d; color:#fff; border-radius:999px; padding:.14rem .7rem; font-size:.8rem; font-weight:700; margin-right:.5rem; }
 .caploc { display:inline-block; border:1.5px solid #b3402a; color:#b3402a; border-radius:5px; padding:0 .35rem; font-size:.76rem; font-weight:700; margin-right:.3rem; vertical-align:.08em; }
 </style>
+<style>
+.prefmapsec .pmap { margin:.6rem 0; }
+.prefmapsec .ppos { position:relative; }
+.prefmapsec .ppos > img { width:100%; height:auto; display:block; border-radius:10px; aspect-ratio:auto; object-fit:contain; }
+.prefmapsec figcaption { font-size:.85rem; color:#5c665f; margin-top:.45rem; }
+.prefmapsec .ppin { position:absolute; transform:translate(-50%,-50%); background:rgba(24,32,28,.82); color:#fff; padding:.16rem .6rem; border-radius:999px; font-size:.82rem; white-space:nowrap; z-index:3; }
+.prefmapsec .ppin::after { content:""; position:absolute; left:50%; bottom:-5px; transform:translateX(-50%); width:9px; height:9px; border-radius:50%; background:#fff; border:2.5px solid #b3402a; }
+.prefmapsec .ppin.main { background:#b3402a; font-weight:700; }
+@media (max-width:640px){ .prefmapsec .ppin{ font-size:.66rem; padding:.08rem .38rem; } }
+</style>
 </head>
 <body>
 <header class="hero">
@@ -146,6 +156,20 @@
 
 <div style="max-width:880px;margin:0 auto;padding:.8rem 1.2rem 0;text-align:right;font-size:.9rem;"><a href="index.html">English version</a> · <a href="ja.html">日本語版</a></div>
 <main>
+
+<section class="prefmapsec">
+<h2>Les lieux de cette page</h2>
+<figure class="pmap"><div class="ppos"><img src="images/pref_map_illust.jpg" alt="Carte illustrée du département de Niigata">
+<span class="ppin main" style="left:47.7%;top:29.0%">Niigata</span>
+<span class="ppin " style="left:22.8%;top:24.3%">Sado</span>
+<span class="ppin " style="left:36%;top:41.5%">Tsubame-Sanjo</span>
+<span class="ppin " style="left:40.1%;top:51.0%">Nagaoka</span>
+<span class="ppin " style="left:44.4%;top:62.3%">Uonuma</span>
+<span class="ppin " style="left:36.9%;top:67.0%">Tōkamachi</span>
+<span class="ppin " style="left:32.9%;top:72.0%">Tsunan</span>
+<span class="ppin " style="left:38.7%;top:76.3%">Yuzawa</span>
+</div><figcaption>Carte illustrée du département de Niigata réalisée par IA à partir d'une photographie aérienne Google Earth. Les points indiquent les villes présentées sur cette page.</figcaption></figure>
+</section>
 <section class="accessmapsec">
 <h2>De la gare de Niigata à Furumachi, le Hanamachi du saké</h2>
 <figure class="amap"><div class="pos"><img src="images/access_map_illust.jpg" alt="Carte illustrée de la gare de Niigata au pont Bandai et à Furumachi">
