@@ -37,7 +37,7 @@ HERO = ROOT + "images/hoshitoge_kaii.jpg"
 
 GROUPS = [
     ["index.html", "ja.html", "fr.html"],
-    ["prefecture.html", "prefecture-ja.html", "prefecture-fr.html"],
+    ["niigata-city.html", "niigata-city-ja.html", "niigata-city-fr.html"],
     ["sake.html", "sake-ja.html", "sake-fr.html"],
     ["map.html", "map-ja.html", "map-fr.html"],
     ["sushi.html", "sushi-ja.html", "sushi-fr.html"],
@@ -49,7 +49,7 @@ GROUPS = [
 LANG_OF = {}
 for g in GROUPS:
     for f in g:
-        LANG_OF[f] = "en" if f in ("index.html", "sake.html", "map.html", "sushi.html", "sushi-map.html", "furumachi.html", "furumachi-map.html", "tsubame-sanjo.html", "prefecture.html") else ("fr" if f.endswith("-fr.html") or f == "fr.html" else "ja")
+        LANG_OF[f] = "en" if f in ("index.html", "sake.html", "map.html", "sushi.html", "sushi-map.html", "furumachi.html", "furumachi-map.html", "tsubame-sanjo.html", "niigata-city.html") else ("fr" if f.endswith("-fr.html") or f == "fr.html" else "ja")
 GROUP_OF = {f: g for g in GROUPS for f in g}
 
 PAGES = {
@@ -97,6 +97,21 @@ PAGES = {
    og_type="website",
    title="Carte des brasseries de saké de Niigata | Niigata 2027",
    desc="Une carte interactive des 92 brasseries de saké de la préfecture de Niigata, au Japon, colorées par région et filtrable sur les brasseries proposant des visites. Données de l'annuaire de l'Association des brasseurs de saké de Niigata.",
+   schema_type="WebPage"),
+ "niigata-city.html": dict(
+   og_type="website",
+   title="Touring Niigata City \u2014 Furumachi, the Sake Hanamachi, and Its Sushi | Niigata 2027",
+   desc="A guide to Niigata City: Furumachi, the sake hanamachi, and sushi made by craftsmen; the Bandai Bridge and the Shinano River; an access map from Niigata Station, and doors to the 100 Furumachi addresses and 30 sushi restaurants.",
+   schema_type="WebPage"),
+ "niigata-city-ja.html": dict(
+   og_type="website",
+   title="\u65b0\u6f5f\u5e02\u3092\u5de1\u308b \u2015 \u9152\u306e\u82b1\u8857\u30fb\u53e4\u753a\u3068\u8077\u4eba\u306e\u5bff\u53f8 | \u65b0\u6f5f 2027",
+   desc="\u65b0\u6f5f\u5e02\u306e\u6848\u5185\u3002\u9152\u306e\u82b1\u8857\u30fb\u53e4\u753a\u3068\u8077\u4eba\u306e\u5bff\u53f8\u3001\u842c\u4ee3\u6a4b\u3068\u4fe1\u6fc3\u5ddd\u3002\u65b0\u6f5f\u99c5\u304b\u3089\u306e\u30a2\u30af\u30bb\u30b9\u5730\u56f3\u3068\u3001\u53e4\u753a100\u5e97\u30fb\u5bff\u53f830\u5e97\u3078\u306e\u5165\u53e3\u3002",
+   schema_type="WebPage"),
+ "niigata-city-fr.html": dict(
+   og_type="website",
+   title="Visiter la ville de Niigata \u2014 Furumachi, le Hanamachi du sak\u00e9 et ses sushi | Niigata 2027",
+   desc="Guide de la ville de Niigata : Furumachi, le Hanamachi du sak\u00e9, et les sushi des artisans ; le pont Bandai et le fleuve Shinano ; une carte d\u2019acc\u00e8s depuis la gare, et les portes vers les 100 adresses de Furumachi et les 30 restaurants de sushi.",
    schema_type="WebPage"),
  "sushi.html": dict(
    og_type="website",
@@ -1257,6 +1272,7 @@ GENERATED_HTML = ["furumachi.html", "furumachi-ja.html", "furumachi-fr.html",
                   "sake.html", "sake-ja.html", "sake-fr.html",
                   "map.html", "map-ja.html", "map-fr.html"]
 HANDWRITTEN_HTML = ["index.html", "ja.html", "fr.html",
+                    "niigata-city.html", "niigata-city-ja.html", "niigata-city-fr.html",
                     "sushi.html", "sushi-ja.html", "sushi-fr.html",
                     "sushi-map.html", "sushi-map-ja.html", "sushi-map-fr.html"]
 
@@ -1270,29 +1286,28 @@ NAV_CSS = """.sitenav { position:sticky; top:0; z-index:60; background:#1d2a24; 
 .sitenav .langs { margin-left:auto; font-size:.85rem; }
 .sitenav .langs a { color:#b9c4bb; }
 """
-NAV_SECTIONS = ["city", "prefecture", "sake", "furumachi", "sushi", "tsubame"]
+NAV_SECTIONS = ["special", "city", "sake", "furumachi", "sushi", "tsubame"]
 NAV_LABELS = {
- "en": ["Niigata City", "Niigata 2027 Special", "Sake Breweries", "Furumachi", "Sushi", "Sanjo & Tsubame"],
- "ja": ["\u65b0\u6f5f\u5e02", "\u65b0\u6f5f2027\u7279\u8a2d", "\u9152\u8535", "\u53e4\u753a", "\u5bff\u53f8", "\u4e09\u6761\u5e02\u30fb\u71d5\u5e02"],
- "fr": ["Niigata (ville)", "Dossier Niigata 2027", "Brasseries de saké", "Furumachi", "Sushi", "Sanjo et Tsubame"],
+ "en": ["Niigata 2027 Special", "Niigata City", "Sake Breweries", "Furumachi", "Sushi", "Sanjo & Tsubame"],
+ "ja": ["\u65b0\u6f5f2027\u7279\u8a2d", "\u65b0\u6f5f\u5e02", "\u9152\u8535", "\u53e4\u753a", "\u5bff\u53f8", "\u4e09\u6761\u5e02\u30fb\u71d5\u5e02"],
+ "fr": ["Dossier Niigata 2027", "Niigata (ville)", "Brasseries de saké", "Furumachi", "Sushi", "Sanjo et Tsubame"],
 }
 NAV_TARGETS = {
- "city": {"en": "index.html", "ja": "ja.html", "fr": "fr.html"},
- "prefecture": {"en": "prefecture.html", "ja": "prefecture-ja.html", "fr": "prefecture-fr.html"},
+ "special": {"en": "index.html", "ja": "ja.html", "fr": "fr.html"},
+ "city": {"en": "niigata-city.html", "ja": "niigata-city-ja.html", "fr": "niigata-city-fr.html"},
  "sake": {"en": "sake.html", "ja": "sake-ja.html", "fr": "sake-fr.html"},
  "furumachi": {"en": "furumachi.html", "ja": "furumachi-ja.html", "fr": "furumachi-fr.html"},
  "sushi": {"en": "sushi.html", "ja": "sushi-ja.html", "fr": "sushi-fr.html"},
  "tsubame": {"en": "tsubame-sanjo.html", "ja": "tsubame-sanjo-ja.html", "fr": "tsubame-sanjo-fr.html"},
 }
 LANG_NAMES = {"en": "English", "ja": "\u65e5\u672c\u8a9e", "fr": "Français"}
-NAV_EXTRA = ["prefecture.html", "prefecture-ja.html", "prefecture-fr.html",
-             "tsubame-sanjo.html", "tsubame-sanjo-ja.html", "tsubame-sanjo-fr.html"]
+NAV_EXTRA = ["tsubame-sanjo.html", "tsubame-sanjo-ja.html", "tsubame-sanjo-fr.html"]
 
 def section_of(fname):
     if fname in ("index.html", "ja.html", "fr.html"):
+        return "special"
+    if fname.startswith("niigata-city"):
         return "city"
-    if fname.startswith("prefecture"):
-        return "prefecture"
     if fname.startswith("sake") or fname.startswith("map"):
         return "sake"
     if fname.startswith("furumachi"):
