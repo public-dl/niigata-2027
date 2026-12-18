@@ -45,6 +45,12 @@
   h1 { font-size:clamp(1.5rem, 4vw, 2.3rem); color:var(--accent); line-height:1.3; }
   h2 { font-size:1.35rem; color:var(--accent); border-bottom:3px solid var(--vermillion); padding-bottom:.3rem; margin-top:2.4rem; }
   .shop:target { background:#fdf3d8; }
+  .shop.withimg { display:flex; gap:1.1rem; }
+  .shop.withimg figure { margin:0; flex:0 0 300px; }
+  .shop.withimg figure img { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; }
+  .shop.withimg figcaption { font-size:.78rem; color:#5c665f; margin-top:.35rem; line-height:1.5; }
+  .shop.withimg .txt { flex:1; min-width:0; }
+  @media (max-width:640px){ .shop.withimg { flex-direction:column; } .shop.withimg figure { flex:none; } }
   .shop { background:var(--card); border:1px solid #ddd5c3; border-left:5px solid var(--vermillion); padding:1rem 1.2rem; margin:1rem 0; }
   .shop h3 { margin:.1rem 0 .4rem; font-size:1.15rem; }
   .shop .jp { color:#5c665f; font-size:.9em; }
@@ -64,54 +70,54 @@
 
 <h2>Les comptoirs omakase</h2>
 
-<div class="shop" id="shop-kyodai-zushi">
+<div class="shop withimg" id="shop-kyodai-zushi"><figure><img src="images/sushi_kyodai.jpg" alt="Le comptoir de Kyodai Zushi"><figcaption>Le comptoir de Kyodai Zushi. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Kyodai Zushi <span class="jp">兄弟寿し</span></h3>
   <p>Le porte-drapeau du « Niigatamae » — des sushis qui expriment Niigata au lieu de copier l'Edomae de Tokyo. Le chef de deuxième génération compose son omakase uniquement d'ingrédients locaux : thon débarqué à Sado, nanban-ebi, et un shari fait d'<em>Emi no Kizuna</em>, une variété de riz créée pour les sushis, cuit dans l'eau de source du mont Myoko. Tabelog Award 2026 Silver ; l'un des 100 meilleurs restaurants de sushis de l'est du Japon selon Tabelog (2025).</p>
   <p class="meta">Furumachi / Nabeyacho-dori, Chuo-ku · Dîner uniquement, omakase uniquement · Repère 20 000–29 999 ¥ · Fermé le dimanche · Réservation indispensable · <a href="sushi-map-fr.html#kyodai-zushi">Voir sur la carte</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-tokiwa-zushi-niigata">
+<div class="shop withimg" id="shop-tokiwa-zushi-niigata"><figure><img src="images/sushi_tokiwa.jpg" alt="Sashimi chez Tokiwa Zushi"><figcaption>Sashimi chez Tokiwa Zushi. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Tokiwa Zushi — adresse de Niigata <span class="jp">登喜和鮨 新潟店</span></h3>
   <p>L'adresse de la ville de Niigata (ouverte en 2024) d'une institution de Shibata fondée en 1954. Le chef de troisième génération, Kobayashi Kosuke, n'utilise presque rien qui vienne d'ailleurs : environ 99 % des ingrédients, assaisonnements compris, sont de la préfecture ; il ne sert pas d'uni, car l'uni n'est pas pêché ici. Le shari est cuit dans une marmite traditionnelle hagama. Lauréat du Niigata Gastronomy Award 2026 Diamond Grand Prix ; Tabelog Award 2026 Bronze. Réservation possible en anglais via la plateforme de réservation OMAKASE.</p>
   <p class="meta">Honcho-dori, Furumachi, Chuo-ku · Menu complet 28 600 ¥ · Déjeuner nigiri seul (jeu. &amp; ven.) dès 11 000 ¥ · En semaine dans la ville de Niigata (le chef est à Shibata le week-end) · <a href="https://tokiwasushi.top">Site officiel</a> · <a href="sushi-map-fr.html#tokiwa-zushi-niigata">Voir sur la carte</a></p>
-</div>
+</div></div>
 
 
-<div class="shop" id="shop-sushi-hatakeyama">
+<div class="shop withimg" id="shop-sushi-hatakeyama"><figure><img src="images/sushi_hatakeyama.jpg" alt="Un nigiri chez Sushi Hatakeyama"><figcaption>Un nigiri chez Sushi Hatakeyama. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Sushi Hatakeyama <span class="jp">鮨はたけやま</span></h3>
   <p>Un comptoir de sept places sur Furumachi-dori, sur réservation uniquement, avec un seul menu omakase (16 500 ¥, une quinzaine de pièces). Silver au Niigata Gastronomy Award 2026 — les mêmes prix où Tokiwa a remporté le grand prix — et membre de la nouvelle génération de petits comptoirs qui refont les sushis de Furumachi.</p>
   <p class="meta">Furumachi-dori 9, Chuo-ku · Menu omakase 16 500 ¥ · Fermé le lundi · <a href="https://sushi-hatakeyama.com/">Site officiel</a> · <a href="sushi-map-fr.html#sushi-hatakeyama">Voir sur la carte</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-nakaku-hoshino">
+<div class="shop withimg" id="shop-sushi-nakaku-hoshino"><figure><img src="images/sushi_nakaku.jpg" alt="Le comptoir de Sushi Nakaku Hoshino"><figcaption>Le comptoir de Sushi Nakaku Hoshino. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Sushi Nakaku Hoshino <span class="jp">鮨 奈可久 星野</span></h3>
   <p>Technique Edomae appliquée aux poissons de la mer proche, avec une maturation qui approfondit les saveurs avant le contact avec le riz. Une petite salle sur Nishibori-dori, dîner uniquement ; repère environ 17 000 ¥.</p>
   <p class="meta">Nishibori-dori 5, Chuo-ku · Dîner uniquement · Repère 17 000 ¥ · Fermé dim. &amp; jours fériés · <a href="https://r986200.gorp.jp/">Page officielle (Gurunavi)</a> · <a href="sushi-map-fr.html#sushi-nakaku-hoshino">Voir sur la carte</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-hatsune-zushi-honten">
+<div class="shop withimg" id="shop-hatsune-zushi-honten"><figure><img src="images/sushi_hatsune.jpg" alt="Hatsune Zushi Honten, le soir"><figcaption>Hatsune Zushi Honten, le soir. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Hatsune Zushi — maison mère <span class="jp">はつね寿司 本店</span></h3>
   <p>Un comptoir de six places sur Kamiookawa-mae-dori, sur réservation uniquement et le soir seulement, dans la même gamme de prix que Kyodai. Parmi les 100 meilleurs restaurants de sushis de l'est du Japon selon Tabelog en 2021 et 2022.</p>
   <p class="meta">Kamiookawa-mae-dori 7, Chuo-ku · Repère 20 000–29 999 ¥ · Fermé mer., dim. &amp; jours irréguliers · <a href="https://tabelog.com/niigata/A1501/A150101/15002565/">Tabelog</a> · <a href="sushi-map-fr.html#hatsune-zushi-honten">Voir sur la carte</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-kurogo">
+<div class="shop withimg" id="shop-sushi-kurogo"><figure><img src="images/sushi_kurogo.jpg" alt="Le comptoir de Sushi Kurogo"><figcaption>Le comptoir de Sushi Kurogo. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Sushi Kurogo <span class="jp">すし 黒衣</span></h3>
   <p>Le plus récent comptoir de Furumachi, ouvert en octobre 2025 au deuxième étage d'un immeuble de Higashibori-dori. Le chef Nagashima Naoto vient de Sushi Washoku Nagashima, à Shibata. Deux menus — omakase nigiri (7 700 ¥) ou petites assiettes et nigiri (11 000 ¥) — en font le comptoir le plus accessible de cette page ; Bronze au Niigata Gastronomy Award 2026.</p>
   <p class="meta">Higashibori-dori 9, Chuo-ku (2e étage) · Menus 7 700 / 11 000 ¥ · Fermé dim. &amp; jours fériés · <a href="https://www.instagram.com/sushi_kurogo/">Instagram</a> · <a href="sushi-map-fr.html#sushi-kurogo">Voir sur la carte</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-arai">
+<div class="shop withimg" id="shop-sushi-arai"><figure><img src="images/sushi_arai.jpg" alt="Le comptoir de Sushi Arai"><figcaption>Le comptoir de Sushi Arai. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Sushi Arai <span class="jp">すし あらい</span></h3>
   <p>Un comptoir de six places à Higashibandai, dans le quartier commerçant de Bandai, ouvert en 2017 par le chef Arai Taishin, sur réservation uniquement. Le shari est du Koshihikari d'Iwafune et le style est le « Niigatamae » — le poisson de Niigata présenté à la manière de Niigata. Le Guide Michelin Niigata 2020 lui a décerné une étoile.</p>
   <p class="meta">Higashibandai-cho, Chuo-ku · Menus 18 000 / 23 000 ¥ · Fermé le mercredi · <a href="https://sushi-arai-niigata.com/">Site officiel</a> · <a href="sushi-map-fr.html#sushi-arai">Voir sur la carte</a></p>
-</div>
+</div></div>
 
-<div class="shop" id="shop-sushi-dokoro-megumi">
+<div class="shop withimg" id="shop-sushi-dokoro-megumi"><figure><img src="images/sushi_megumi.jpg" alt="L’intérieur de Sushi-dokoro Megumi"><figcaption>L’intérieur de Sushi-dokoro Megumi. Illustration générée par IA à partir d’une photographie.</figcaption></figure><div class="txt">
   <h3>Sushi-dokoro Megumi <span class="jp">寿し処 恵</span></h3>
   <p>À l'ouest de la ville, près de la gare de Sekiya. Le chef Shimotori Tadayuki — formé à Yokohama, indépendant depuis 2009 — achète des thons sauvages entiers et les découpe lui-même ; le soir, omakase uniquement. Parmi les 100 meilleurs restaurants de sushis de l'est du Japon selon Tabelog (2022) ; Bronze au Niigata Gastronomy Award 2026.</p>
   <p class="meta">Shinano-cho, Chuo-ku · Près de la gare de Sekiya · Repère 10 000–14 999 ¥ (dîner) · Fermé le mercredi · <a href="https://tabelog.com/niigata/A1501/A150101/15010035/">Tabelog</a> · <a href="sushi-map-fr.html#sushi-dokoro-megumi">Voir sur la carte</a></p>
-</div>
+</div></div>
 
 <h2>Les classiques de Furumachi</h2>
 
