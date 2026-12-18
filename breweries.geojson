@@ -11,6 +11,7 @@
     ]
    },
    "properties": {
+    "slug": "abe",
     "name_en": "Abe Shuzo",
     "name_ja": "阿部酒造株式会社",
     "brand_en": "Koshi no Otokoyama",
@@ -34,6 +35,7 @@
     ]
    },
    "properties": {
+    "slug": "aoi",
     "name_en": "Aoi Shuzo",
     "name_ja": "葵酒造株式会社",
     "brand_en": "Maison Aoi",
@@ -57,6 +59,7 @@
     ]
    },
    "properties": {
+    "slug": "aoki",
     "name_en": "Aoki Shuzo",
     "name_ja": "青木酒造株式会社",
     "brand_en": "Kakurei",
@@ -80,6 +83,7 @@
     ]
    },
    "properties": {
+    "slug": "asahi",
     "name_en": "Asahi Shuzo",
     "name_ja": "朝日酒造株式会社",
     "brand_en": "Kubota",
@@ -103,6 +107,7 @@
     ]
    },
    "properties": {
+    "slug": "asazuma",
     "name_en": "Asazuma Shuzo",
     "name_ja": "朝妻酒造株式会社",
     "brand_en": "Yuki no Maboroshi",
@@ -126,6 +131,7 @@
     ]
    },
    "properties": {
+    "slug": "ayumasamune",
     "name_en": "Ayu Masamune Shuzo",
     "name_ja": "鮎正宗酒造株式会社",
     "brand_en": "Ayu Masamune",
@@ -149,6 +155,7 @@
     ]
    },
    "properties": {
+    "slug": "chiyonohikari",
     "name_en": "Chiyo no Hikari Shuzo",
     "name_ja": "千代の光酒造株式会社",
     "brand_en": "Chiyo no Hikari",
@@ -172,6 +179,7 @@
     ]
    },
    "properties": {
+    "slug": "denemon",
     "name_en": "Echigo Denemon",
     "name_ja": "株式会社越後伝衛門",
     "brand_en": "GOZ",
@@ -195,6 +203,7 @@
     ]
    },
    "properties": {
+    "slug": "dhc",
     "name_en": "DHC Shuzo",
     "name_ja": "株式会社DHC酒造",
     "brand_en": "Yuten",
@@ -218,6 +227,7 @@
     ]
    },
    "properties": {
+    "slug": "echigo",
     "name_en": "Echigo Shuzojo",
     "name_ja": "株式会社越後酒造場",
     "brand_en": "Koshi no Happo",
@@ -241,6 +251,7 @@
     ]
    },
    "properties": {
+    "slug": "echigotsurukame",
     "name_en": "Echigo Tsurukame",
     "name_ja": "株式会社越後鶴亀",
     "brand_en": "Echigo Tsurukame",
@@ -264,6 +275,7 @@
     ]
    },
    "properties": {
+    "slug": "echigozakura",
     "name_en": "Echigozakura Shuzo",
     "name_ja": "越後桜酒造株式会社",
     "brand_en": "Echigozakura",
@@ -287,6 +299,7 @@
     ]
    },
    "properties": {
+    "slug": "fujinoi",
     "name_en": "Fujinoi Shuzo",
     "name_ja": "ふじの井酒造株式会社",
     "brand_en": "Fujinoi",
@@ -310,6 +323,7 @@
     ]
    },
    "properties": {
+    "slug": "fukugao",
     "name_en": "Fukugao Shuzo",
     "name_ja": "福顔酒造株式会社",
     "brand_en": "Echigo Ikarashigawa",
@@ -333,6 +347,7 @@
     ]
    },
    "properties": {
+    "slug": "hakkai",
     "name_en": "Hakkaisan Brewery",
     "name_ja": "八海醸造株式会社",
     "brand_en": "Hakkaisan",
@@ -356,6 +371,7 @@
     ]
    },
    "properties": {
+    "slug": "hakuro",
     "name_en": "Hakuro Shuzo",
     "name_ja": "柏露酒造株式会社",
     "brand_en": "Hakuro",
@@ -379,6 +395,7 @@
     ]
    },
    "properties": {
+    "slug": "hakuryu",
     "name_en": "Hakuryu Shuzo",
     "name_ja": "白龍酒造株式会社",
     "brand_en": "Hakuryu",
@@ -402,6 +419,7 @@
     ]
    },
    "properties": {
+    "slug": "hara",
     "name_en": "Hara Shuzo",
     "name_ja": "原酒造株式会社",
     "brand_en": "Koshi no Homare",
@@ -425,6 +443,7 @@
     ]
    },
    "properties": {
+    "slug": "hasegawa",
     "name_en": "Hasegawa Shuzo",
     "name_ja": "長谷川酒造株式会社",
     "brand_en": "Echigo Sekkobai",
@@ -448,6 +467,7 @@
     ]
    },
    "properties": {
+    "slug": "henmi",
     "name_en": "Henmi Shuzo",
     "name_ja": "逸見酒造株式会社",
     "brand_en": "Shinryo",
@@ -471,6 +491,7 @@
     ]
    },
    "properties": {
+    "slug": "hiki",
     "name_en": "Hiki Shuzo",
     "name_ja": "樋木酒造株式会社",
     "brand_en": "Tsuru no Tomo",
@@ -494,6 +515,7 @@
     ]
    },
    "properties": {
+    "slug": "hokusetsu",
     "name_en": "Hokusetsu Shuzo",
     "name_ja": "株式会社北雪酒造",
     "brand_en": "Hokusetsu",
@@ -517,6 +539,7 @@
     ]
    },
    "properties": {
+    "slug": "ichishima",
     "name_en": "Aumont (Omon) Shuzo",
     "name_ja": "王紋酒造株式会社",
     "brand_en": "Aumont",
@@ -540,6 +563,7 @@
     ]
    },
    "properties": {
+    "slug": "ikedaya",
     "name_en": "Ikedaya Shuzo",
     "name_ja": "池田屋酒造株式会社",
     "brand_en": "Kenshin",
@@ -563,6 +587,7 @@
     ]
    },
    "properties": {
+    "slug": "ikeura",
     "name_en": "Ikeura Shuzo",
     "name_ja": "池浦酒造株式会社",
     "brand_en": "Waraku Goson",
@@ -586,6 +611,7 @@
     ]
    },
    "properties": {
+    "slug": "imayotsukasa",
     "name_en": "Imayo Tsukasa Sake Brewery",
     "name_ja": "今代司酒造株式会社",
     "brand_en": "Nishikigoi",
@@ -609,6 +635,7 @@
     ]
    },
    "properties": {
+    "slug": "inomata",
     "name_en": "Inomata Shuzo",
     "name_ja": "猪又酒造株式会社",
     "brand_en": "Tsukimizunoike",
@@ -632,6 +659,7 @@
     ]
    },
    "properties": {
+    "slug": "ishiduka",
     "name_en": "Ishizuka Shuzo",
     "name_ja": "石塚酒造株式会社",
     "brand_en": "Hime no I",
@@ -655,6 +683,7 @@
     ]
    },
    "properties": {
+    "slug": "ishimoto",
     "name_en": "Ishimoto Shuzo",
     "name_ja": "石本酒造株式会社",
     "brand_en": "Koshi no Kanbai",
@@ -678,6 +707,7 @@
     ]
    },
    "properties": {
+    "slug": "jouetsu",
     "name_en": "Joetsu Shuzo",
     "name_ja": "上越酒造株式会社",
     "brand_en": "Echigo Bijin",
@@ -701,6 +731,7 @@
     ]
    },
    "properties": {
+    "slug": "kaetsu",
     "name_en": "Kaetsu Shuzo",
     "name_ja": "下越酒造株式会社",
     "brand_en": "Homare Kirin",
@@ -724,6 +755,7 @@
     ]
    },
    "properties": {
+    "slug": "kaganoi",
     "name_en": "Kaganoi Shuzo",
     "name_ja": "加賀の井酒造株式会社",
     "brand_en": "Kaganoi",
@@ -747,6 +779,7 @@
     ]
    },
    "properties": {
+    "slug": "kamonishiki",
     "name_en": "Kamonishiki Shuzo",
     "name_ja": "加茂錦酒造株式会社",
     "brand_en": "Kamonishiki",
@@ -770,6 +803,7 @@
     ]
    },
    "properties": {
+    "slug": "kanemasu",
     "name_en": "Kanemasu Shuzo",
     "name_ja": "金升酒造株式会社",
     "brand_en": "Kanemasu",
@@ -793,6 +827,7 @@
     ]
    },
    "properties": {
+    "slug": "katoshuzo",
     "name_en": "Kato Shuzo (Joetsu)",
     "name_ja": "加藤酒造株式会社",
     "brand_en": "Kiyomasa",
@@ -816,6 +851,7 @@
     ]
    },
    "properties": {
+    "slug": "katoshuzoten",
     "name_en": "Kato Shuzoten (Sado)",
     "name_ja": "有限会社加藤酒造店",
     "brand_en": "Kintsuru",
@@ -839,6 +875,7 @@
     ]
    },
    "properties": {
+    "slug": "kawachu",
     "name_en": "Kawachu Shuzo",
     "name_ja": "河忠酒造株式会社",
     "brand_en": "Sotembo",
@@ -862,6 +899,7 @@
     ]
    },
    "properties": {
+    "slug": "kikusui",
     "name_en": "Kikusui Shuzo",
     "name_ja": "菊水酒造株式会社",
     "brand_en": "Kikusui",
@@ -885,6 +923,7 @@
     ]
    },
    "properties": {
+    "slug": "kiminoi",
     "name_en": "Kiminoi Shuzo",
     "name_ja": "君の井酒造株式会社",
     "brand_en": "Kiminoi",
@@ -908,6 +947,7 @@
     ]
    },
    "properties": {
+    "slug": "kinshihai",
     "name_en": "Kinshihai Shuzo",
     "name_ja": "金鵄盃酒造株式会社",
     "brand_en": "Echigo Toji",
@@ -931,6 +971,7 @@
     ]
    },
    "properties": {
+    "slug": "kirinzan",
     "name_en": "Kirinzan Shuzo",
     "name_ja": "麒麟山酒造株式会社",
     "brand_en": "Kirinzan",
@@ -954,6 +995,7 @@
     ]
    },
    "properties": {
+    "slug": "kondo",
     "name_en": "Kondo Shuzo",
     "name_ja": "近藤酒造株式会社",
     "brand_en": "Koshi no Karoku",
@@ -977,6 +1019,7 @@
     ]
    },
    "properties": {
+    "slug": "koshimeijo",
     "name_en": "Koshimeijo",
     "name_ja": "越銘醸株式会社",
     "brand_en": "Koshi no Tsuru",
@@ -1000,6 +1043,7 @@
     ]
    },
    "properties": {
+    "slug": "koshitsukano",
     "name_en": "Koshitsuka no Shuzo",
     "name_ja": "越つかの酒造株式会社",
     "brand_en": "Koshi no Ajiwai",
@@ -1023,6 +1067,7 @@
     ]
    },
    "properties": {
+    "slug": "koyama",
     "name_en": "Koyama Shuzoten",
     "name_ja": "株式会社小山酒造店",
     "brand_en": "Echigo Jiman",
@@ -1046,6 +1091,7 @@
     ]
    },
    "properties": {
+    "slug": "kubiki",
     "name_en": "Kubiki Shuzo",
     "name_ja": "頚城酒造株式会社",
     "brand_en": "Koshiji no Kobai",
@@ -1069,6 +1115,7 @@
     ]
    },
    "properties": {
+    "slug": "kusumi",
     "name_en": "Kusumi Shuzo",
     "name_ja": "久須美酒造株式会社",
     "brand_en": "Kiyoizumi",
@@ -1092,6 +1139,7 @@
     ]
    },
    "properties": {
+    "slug": "lagoonbrewery",
     "name_en": "Lagoon Brewery",
     "name_ja": "LAGOON BREWERY合同会社(ラグーンブリュワリー)",
     "brand_en": "Shoku",
@@ -1115,6 +1163,7 @@
     ]
    },
    "properties": {
+    "slug": "maruyama",
     "name_en": "Maruyama Shuzo",
     "name_ja": "株式会社丸山酒造場",
     "brand_en": "Setchubai",
@@ -1138,6 +1187,7 @@
     ]
    },
    "properties": {
+    "slug": "masukagami",
     "name_en": "Masukagami",
     "name_ja": "株式会社マスカガミ",
     "brand_en": "Masukagami",
@@ -1161,6 +1211,7 @@
     ]
    },
    "properties": {
+    "slug": "matsunoi",
     "name_en": "Matsunoi Shuzo",
     "name_ja": "株式会社松乃井酒造場",
     "brand_en": "Matsunoi",
@@ -1184,6 +1235,7 @@
     ]
    },
    "properties": {
+    "slug": "midorikawa",
     "name_en": "Midorikawa Shuzo",
     "name_ja": "緑川酒造株式会社",
     "brand_en": "Midorikawa",
@@ -1207,6 +1259,7 @@
     ]
    },
    "properties": {
+    "slug": "miho",
     "name_en": "Bihou Shurui — Niigata branch",
     "name_ja": "美峰酒類株式会社新潟支社",
     "brand_en": "Koshihikari rice shochu",
@@ -1230,6 +1283,7 @@
     ]
    },
    "properties": {
+    "slug": "minenohakubai",
     "name_en": "Mine no Hakubai Shuzo",
     "name_ja": "峰乃白梅酒造株式会社",
     "brand_en": "Mine no Hakubai",
@@ -1253,6 +1307,7 @@
     ]
    },
    "properties": {
+    "slug": "miyao",
     "name_en": "Miyao Shuzo",
     "name_ja": "宮尾酒造株式会社",
     "brand_en": "Shimeharitsuru",
@@ -1276,6 +1331,7 @@
     ]
    },
    "properties": {
+    "slug": "morohashi",
     "name_en": "Morohashi Shuzo",
     "name_ja": "諸橋酒造株式会社",
     "brand_en": "Koshi no Kagetora",
@@ -1299,6 +1355,7 @@
     ]
    },
    "properties": {
+    "slug": "murayu",
     "name_en": "Murayu Shuzo",
     "name_ja": "村祐酒造株式会社",
     "brand_en": "Hanakoshiji",
@@ -1322,6 +1379,7 @@
     ]
    },
    "properties": {
+    "slug": "musashino",
     "name_en": "Musashino Shuzo",
     "name_ja": "株式会社武蔵野酒造",
     "brand_en": "Ski Masamune",
@@ -1345,6 +1403,7 @@
     ]
    },
    "properties": {
+    "slug": "myoko",
     "name_en": "Myoko Shuzo",
     "name_ja": "妙高酒造株式会社",
     "brand_en": "Myokozan",
@@ -1368,6 +1427,7 @@
     ]
    },
    "properties": {
+    "slug": "naeba",
     "name_en": "Naeba Shuzo",
     "name_ja": "苗場酒造株式会社",
     "brand_en": "Kamosu Mori",
@@ -1391,6 +1451,7 @@
     ]
    },
    "properties": {
+    "slug": "nakagawa",
     "name_en": "Nakagawa Shuzo",
     "name_ja": "中川酒造株式会社",
     "brand_en": "Koshi no Hakugan",
@@ -1414,6 +1475,7 @@
     ]
    },
    "properties": {
+    "slug": "niigata",
     "name_en": "Niigata Meijo",
     "name_ja": "新潟銘醸株式会社",
     "brand_en": "Chojazakari",
@@ -1437,6 +1499,7 @@
     ]
    },
    "properties": {
+    "slug": "niigatadaiichi",
     "name_en": "Niigata Daiichi Shuzo",
     "name_ja": "新潟第一酒造株式会社",
     "brand_en": "Koshi no Hakucho",
@@ -1460,6 +1523,7 @@
     ]
    },
    "properties": {
+    "slug": "obata",
     "name_en": "Obata Shuzo",
     "name_ja": "尾畑酒造株式会社",
     "brand_en": "Manotsuru",
@@ -1483,6 +1547,7 @@
     ]
    },
    "properties": {
+    "slug": "ohuku",
     "name_en": "Ofuku Shuzo",
     "name_ja": "お福酒造株式会社",
     "brand_en": "Ofuku Masamune",
@@ -1506,6 +1571,7 @@
     ]
    },
    "properties": {
+    "slug": "onda",
     "name_en": "Onda Shuzo",
     "name_ja": "恩田酒造株式会社",
     "brand_en": "Maitsuru Tsuzumi",
@@ -1529,6 +1595,7 @@
     ]
    },
    "properties": {
+    "slug": "sakeai",
     "name_en": "Sakeai",
     "name_ja": "株式会社サケアイ",
     "brand_en": "SAKENOVA",
@@ -1552,6 +1619,7 @@
     ]
    },
    "properties": {
+    "slug": "sasaiwai",
     "name_en": "Sasaiwai Shuzo",
     "name_ja": "笹祝酒造株式会社",
     "brand_en": "Sasaiwai",
@@ -1575,6 +1643,7 @@
     ]
    },
    "properties": {
+    "slug": "sekihara",
     "name_en": "Sekihara Shuzo",
     "name_ja": "関原酒造株式会社",
     "brand_en": "Gunki",
@@ -1598,6 +1667,7 @@
     ]
    },
    "properties": {
+    "slug": "shiokawa",
     "name_en": "Shiokawa Shuzo",
     "name_ja": "塩川酒造株式会社",
     "brand_en": "Koshi no Seki",
@@ -1621,6 +1691,7 @@
     ]
    },
    "properties": {
+    "slug": "shirataki",
     "name_en": "Shirataki Shuzo",
     "name_ja": "白瀧酒造株式会社",
     "brand_en": "Jozen Mizunogotoshi",
@@ -1644,6 +1715,7 @@
     ]
    },
    "properties": {
+    "slug": "snowsatoyama",
     "name_en": "Yuki to Satoyama Jozo",
     "name_ja": "雪と里山醸造所",
     "brand_en": null,
@@ -1667,6 +1739,7 @@
     ]
    },
    "properties": {
+    "slug": "suminoi",
     "name_en": "Suminoi Shuzo",
     "name_ja": "住乃井酒造株式会社",
     "brand_en": "Suminoi",
@@ -1690,6 +1763,7 @@
     ]
    },
    "properties": {
+    "slug": "tahara",
     "name_en": "Tahara Shuzo",
     "name_ja": "田原酒造株式会社",
     "brand_en": "Yukitsuru",
@@ -1713,6 +1787,7 @@
     ]
    },
    "properties": {
+    "slug": "taiyo",
     "name_en": "Taiyo Shuzo",
     "name_ja": "大洋酒造株式会社",
     "brand_en": "Taiyozakari",
@@ -1736,6 +1811,7 @@
     ]
    },
    "properties": {
+    "slug": "takachiyo",
     "name_en": "Takachiyo Shuzo",
     "name_ja": "髙千代酒造株式会社",
     "brand_en": "Takachiyo",
@@ -1759,6 +1835,7 @@
     ]
    },
    "properties": {
+    "slug": "takano",
     "name_en": "Takano Shuzo",
     "name_ja": "高野酒造株式会社",
     "brand_en": "Koshiji Fubuki",
@@ -1782,6 +1859,7 @@
     ]
    },
    "properties": {
+    "slug": "takanoi",
     "name_en": "Takanoi Shuzo",
     "name_ja": "高の井酒造株式会社",
     "brand_en": "Koshi no Hatsuume",
@@ -1805,6 +1883,7 @@
     ]
    },
    "properties": {
+    "slug": "takarayama",
     "name_en": "Takarayama Jozo",
     "name_ja": "たからやま醸造株式会社",
     "brand_en": "Takarayama",
@@ -1828,6 +1907,7 @@
     ]
    },
    "properties": {
+    "slug": "takeda",
     "name_en": "Takeda Shuzoten",
     "name_ja": "合資会社竹田酒造店",
     "brand_en": "Katafune",
@@ -1851,6 +1931,7 @@
     ]
    },
    "properties": {
+    "slug": "tamagawa",
     "name_en": "Tamagawa Shuzo",
     "name_ja": "玉川酒造株式会社",
     "brand_en": "Tamafumi",
@@ -1874,6 +1955,7 @@
     ]
    },
    "properties": {
+    "slug": "tanaka",
     "name_en": "Tanaka Shuzo",
     "name_ja": "田中酒造株式会社",
     "brand_en": "Notaka",
@@ -1897,6 +1979,7 @@
     ]
    },
    "properties": {
+    "slug": "tenryohai",
     "name_en": "Tenryohai Shuzo",
     "name_ja": "天領盃酒造株式会社",
     "brand_en": "Tenryohai",
@@ -1920,6 +2003,7 @@
     ]
    },
    "properties": {
+    "slug": "tochikura",
     "name_en": "Tochikura Shuzo",
     "name_ja": "栃倉酒造株式会社",
     "brand_en": "Kome Hyappyo",
@@ -1943,6 +2027,7 @@
     ]
    },
    "properties": {
+    "slug": "tsunan",
     "name_en": "Tsunan Jozo",
     "name_ja": "津南醸造株式会社",
     "brand_en": "Tsunan",
@@ -1966,6 +2051,7 @@
     ]
    },
    "properties": {
+    "slug": "uonuma",
     "name_en": "Uonuma Shuzo",
     "name_ja": "魚沼酒造株式会社",
     "brand_en": "Tenjinbayashi",
@@ -1989,6 +2075,7 @@
     ]
    },
    "properties": {
+    "slug": "watanabe",
     "name_en": "Watanabe Shuzoten",
     "name_ja": "合名会社渡辺酒造店",
     "brand_en": "Nechi Otokoyama",
@@ -2012,6 +2099,7 @@
     ]
    },
    "properties": {
+    "slug": "yahiko",
     "name_en": "Yahiko Shuzo",
     "name_ja": "弥彦酒造株式会社",
     "brand_en": "Koshi no Hakusetsu",
@@ -2035,6 +2123,7 @@
     ]
    },
    "properties": {
+    "slug": "yoshikawa",
     "name_en": "Yoshikawa Toji no Sato",
     "name_ja": "株式会社よしかわ杜氏の郷",
     "brand_en": "Yoshikawa Toji",
@@ -2058,6 +2147,7 @@
     ]
    },
    "properties": {
+    "slug": "yoshinogawa",
     "name_en": "Yoshinogawa",
     "name_ja": "吉乃川株式会社",
     "brand_en": "Yoshinogawa",
@@ -2081,6 +2171,7 @@
     ]
    },
    "properties": {
+    "slug": "yoyogiku",
     "name_en": "Yoyogiku Jozo",
     "name_ja": "代々菊醸造株式会社",
     "brand_en": "Gindagawa",
@@ -2104,6 +2195,7 @@
     ]
    },
    "properties": {
+    "slug": "yukitsubaki",
     "name_en": "Yukitsubaki Shuzo",
     "name_ja": "雪椿酒造株式会社",
     "brand_en": "Koshi no Yukitsubaki",

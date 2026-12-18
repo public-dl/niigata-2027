@@ -339,22 +339,31 @@ def rows(region, lang):
             brand = en_brand if en_brand else "—"
             link = f'<a href="{html.escape(url)}">Website</a>' if url else "—"
             mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Website</a>' if url else ""
-            out.append(f"<tr><td><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}</td>"
+            maplink = f'<a href="map.html#{r["slug"]}">See on the map</a>'
+            cell = f"{link} \u00b7 {maplink}" if url else maplink
+            mmap = f'<a class="maplink-m" href="map.html#{r["slug"]}">See on the map</a>'
+            out.append(f"<tr><td id=\"brewery-{r['slug']}\"><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}{mmap}</td>"
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
-                       f"<td>{founding_en(r)}</td><td>{'Yes' if tours else '—'}</td><td class=\"links\">{link}</td></tr>")
+                       f"<td>{founding_en(r)}</td><td>{'Yes' if tours else '—'}</td><td class=\"links\">{cell}</td></tr>")
         elif lang == "fr":
             brand = en_brand if en_brand else "—"
             link = f'<a href="{html.escape(url)}">Site officiel</a>' if url else "—"
             mlink = f'<a class="sitelink-m" href="{html.escape(url)}">Site officiel</a>' if url else ""
-            out.append(f"<tr><td><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}</td>"
+            maplink = f'<a href="map-fr.html#{r["slug"]}">Voir sur la carte</a>'
+            cell = f"{link} \u00b7 {maplink}" if url else maplink
+            mmap = f'<a class="maplink-m" href="map-fr.html#{r["slug"]}">Voir sur la carte</a>'
+            out.append(f"<tr><td id=\"brewery-{r['slug']}\"><strong>{html.escape(en_name)}</strong><br><span class='jp'>{html.escape(r['name'])}</span>{mlink}{mmap}</td>"
                        f"<td>{MUNI_EN.get(r['municipality'], r['municipality'])}</td><td>{html.escape(brand)}</td>"
-                       f"<td>{founding_fr(r)}</td><td>{'Oui' if tours else '—'}</td><td class=\"links\">{link}</td></tr>")
+                       f"<td>{founding_fr(r)}</td><td>{'Oui' if tours else '—'}</td><td class=\"links\">{cell}</td></tr>")
         else:
             link = f'<a href="{html.escape(url)}">公式サイト</a>' if url else "—"
             mlink = f'<a class="sitelink-m" href="{html.escape(url)}">公式サイト</a>' if url else ""
-            out.append(f"<tr><td><strong>{html.escape(r['name'])}</strong>{mlink}</td>"
+            maplink = f'<a href="map-ja.html#{r["slug"]}">地図で見る</a>'
+            cell = f"{link} \u00b7 {maplink}" if url else maplink
+            mmap = f'<a class="maplink-m" href="map-ja.html#{r["slug"]}">地図で見る</a>'
+            out.append(f"<tr><td id=\"brewery-{r['slug']}\"><strong>{html.escape(r['name'])}</strong>{mlink}{mmap}</td>"
                        f"<td>{html.escape(r['municipality'])}</td><td>{html.escape(brand_ja)}</td>"
-                       f"<td>{founding_ja(r)}</td><td>{'あり' if tours else '—'}</td><td class=\"links\">{link}</td></tr>")
+                       f"<td>{founding_ja(r)}</td><td>{'あり' if tours else '—'}</td><td class=\"links\">{cell}</td></tr>")
     return "\n".join(out)
 
 CSS = """
@@ -374,9 +383,12 @@ CSS = """
   footer { border-top:1px solid #ddd5c3; margin-top:3rem; padding-top:1.2rem; font-size:.85rem; color:#5c665f; }
   .tablewrap { overflow-x:auto; }
   .sitelink-m { display:none; }
+  .maplink-m { display:none; }
+  td:target { background:#fdf3d8; }
   @media (max-width:640px) {
     th:nth-child(6), td.links { display:none; }
     .sitelink-m { display:block; margin-top:.35rem; font-size:.85em; font-weight:700; }
+    .maplink-m { display:block; margin-top:.35rem; font-size:.85em; font-weight:700; }
   }
 """
 
@@ -918,6 +930,7 @@ def brewery_map_page(lang):
           (p.founded ? `<br>Founded: ${p.founded}` : "") +
           `<br>Tours: ${p.tours ? "Yes" : "—"}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Official website</a>` : "") +
+          `<br><a href="sake.html#brewery-${p.slug}">See in the directory</a>` +
           `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.municipality_ja)}" target="_blank" rel="noopener">Open in Google Maps</a>`"""
         tooltip = "p.name_en"
         names_label = "Show names"
@@ -943,6 +956,7 @@ def brewery_map_page(lang):
           (p.founded ? `<br>Fondation : ${p.founded}` : "") +
           `<br>Visites : ${p.tours ? "Oui" : "—"}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">Site officiel</a>` : "") +
+          `<br><a href="sake-fr.html#brewery-${p.slug}">Voir dans l'annuaire</a>` +
           `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.municipality_ja)}" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>`"""
         tooltip = "p.name_en"
         names_label = "Afficher les noms"
@@ -968,6 +982,7 @@ def brewery_map_page(lang):
           (p.founded ? `<br>創業：${p.founded}年` : "") +
           `<br>見学：${p.tours ? "あり" : "—"}` +
           (p.url ? `<br><a href="${p.url}" target="_blank" rel="noopener">公式サイト</a>` : "") +
+          `<br><a href="sake-ja.html#brewery-${p.slug}">名簿で見る</a>` +
           `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name_ja + ' ' + p.municipality_ja)}" target="_blank" rel="noopener">Googleマップで開く</a>`"""
         tooltip = "p.name_ja"
         names_label = "店名を表示"
@@ -1027,6 +1042,7 @@ const map = L.map('map');
 L.tileLayer('{tile_url}', {{
   maxZoom: 20, maxNativeZoom: {tile_native}, attribution: '{tile_attr}'
 }}).addTo(map);
+const bySlug = {{}};
 let layer = null;
 function draw() {{
   const toursOnly = document.getElementById('toursOnly').checked;
@@ -1039,6 +1055,7 @@ function draw() {{
     }}),
     onEachFeature: (f, l) => {{
       const p = f.properties;
+      bySlug[f.properties.slug] = l;
       l.bindPopup({popup});
       l.bindTooltip({tooltip}, {{ permanent: true, direction: 'top', offset: [0, -9], className: 'name-label', interactive: false }});
     }}
@@ -1047,6 +1064,18 @@ function draw() {{
 }}
 const full = draw();
 map.fitBounds(full.getBounds().pad(0.05));
+function openFromHash() {{
+  const slug = decodeURIComponent(location.hash.slice(1));
+  if (!slug) return;
+  const f = DATA.features.find(x => x.properties.slug === slug);
+  if (!f) return;
+  const box = document.getElementById('toursOnly');
+  if (box.checked && !f.properties.tours) {{ box.checked = false; draw(); }}
+  const l = bySlug[slug];
+  if (l) {{ map.setView(l.getLatLng(), 15); l.openPopup(); }}
+}}
+window.addEventListener('hashchange', openFromHash);
+openFromHash();
 document.getElementById('toursOnly').addEventListener('change', draw);
 const LABEL_ZOOM = 10;
 let namesOverride = null;
@@ -1135,6 +1164,7 @@ def breweries_geojson(brews):
             "type": "Feature",
             "geometry": {"type": "Point", "coordinates": [b["lng"], b["lat"]]},
             "properties": {
+                "slug": b["slug"],
                 "name_en": b["name_en"], "name_ja": b["name_ja"],
                 "brand_en": b["brand_en"], "brand_ja": b["brand_ja"],
                 "municipality_en": b["municipality_en"],
