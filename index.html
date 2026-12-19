@@ -36,24 +36,37 @@
   }
 }
 </script>
+
+
+
+
+
+
+
+
+
+
+
+
 <style>
   :root { --ink:#1d2a24; --accent:#1f5c3d; --vermillion:#b3402a; --paper:#faf7f0; --card:#ffffff; }
   * { box-sizing: border-box; }
-  body { margin:0; font-family: Georgia, 'Times New Roman', serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+  body { margin:0; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, Georgia, serif; color:var(--ink); background:var(--paper); line-height:1.8; }
   header.hero { position:relative; }
   header.hero img { width:100%; height:auto; display:block; }
   header.hero { max-width:1080px; margin:1.4rem auto 0; }
   header.hero .title { position:absolute; left:1.2rem; right:1.2rem; bottom:1.2rem; padding:.85rem 1.2rem .95rem; background:rgba(9,20,13,.8); border-left:5px solid var(--vermillion); color:#fff; }
   .herocredit { max-width:1080px; margin:.45rem auto 0; font-size:.8rem; color:#5c665f; }
   .herolead { max-width:880px; margin:1rem auto 0; font-size:1.02rem; }
-  header.hero h1 { margin:0; font-size:clamp(1.3rem, 3.2vw, 2rem); line-height:1.3; }
+  header.hero h1 { margin:0; font-size:clamp(1.3rem, 3.2vw, 2rem); line-height:1.35; }
   header.hero .title p { margin:.6rem 0 0; font-size:clamp(.92rem, 1.8vw, 1.05rem); }
+  .lang { max-width:880px; margin:0 auto; padding:.8rem 1.2rem 0; text-align:right; font-size:.9rem; }
   main { max-width:880px; margin:0 auto; padding:0 1.2rem 3rem; }
   section { margin-top:2.6rem; }
-  h2 { font-size:1.55rem; color:var(--accent); border-bottom:3px solid var(--vermillion); padding-bottom:.3rem; }
+  h2 { font-size:1.45rem; color:var(--accent); border-bottom:3px solid var(--vermillion); padding-bottom:.3rem; }
   .badges { display:flex; gap:.8rem; flex-wrap:wrap; margin-top:1.4rem; }
   .badge { background:var(--card); border:1px solid #ddd5c3; border-left:5px solid var(--vermillion); padding:.8rem 1rem; flex:1 1 260px; }
-  .badge strong { display:block; font-size:1.05rem; }
+  .badge strong { display:block; font-size:1.02rem; }
   figure { margin:1.2rem 0; }
   figure img { width:100%; border-radius:6px; display:block; }
   .cols figure img { aspect-ratio:3/2; object-fit:cover; }
@@ -101,32 +114,66 @@ h2.withimg{display:flex;align-items:center;gap:1rem}
 h2.withimg .hthumb{margin-left:auto;width:138px;height:58px;object-fit:cover;border-radius:6px;flex:none}
 @media (max-width:640px){h2.withimg .hthumb{width:104px;height:48px}}
 
+/* sample13: ec-orange taste */
+body{background:#fff;color:#161616;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif}
+.hero h1{font-family:inherit;font-weight:700;letter-spacing:.02em}
 .dlead{max-width:880px;margin:2.1rem auto 0}
 .dbig{font-size:clamp(1.9rem,4.6vw,2.9rem);font-weight:800;letter-spacing:-.01em;line-height:1.05;color:#111}
+.dsub{margin-top:1.2rem;font-size:1.02rem;line-height:1.9;color:#333;max-width:40em;margin-top:1.1rem}
+.cardrow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;max-width:1080px;margin:2.2rem auto 0}
+.dcard{text-decoration:none;color:#161616}
+.dcard img{width:100%;aspect-ratio:3/3.8;object-fit:cover;display:block;border-radius:0}
+.clab{margin-top:.55rem;display:flex;flex-direction:column;gap:.1rem}
+.cen{font-size:.62rem;letter-spacing:.14em;color:#8a8a8a;font-weight:600}
+.cja{font-size:.98rem;font-weight:700}
+main section{margin-top:3.8rem}
+h2{color:#111;border-bottom:none;font-family:inherit;font-size:1.55rem;font-weight:800;letter-spacing:.01em;margin-bottom:1.2rem}
 .ovgrid{display:grid;grid-template-columns:1fr 300px;gap:1.8rem;align-items:start}
 .ovgrid p{margin:0;line-height:1.95}
 .ovimg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-
+.factgrid{display:grid;grid-template-columns:1fr 330px;gap:1.8rem;align-items:start}
+.factgrid p{margin:0;line-height:1.95}
+.factgrid .badges{flex-direction:column;margin-top:0}
+.factgrid .badge{flex:none;background:#fff;border:none;border-top:2px solid #111;border-radius:0;box-shadow:none;padding:.9rem 0 0}
+.firstguide{border:none;background:#f7f7f5;border-radius:0}
+.locline .loctag{background:#111}
+@media (max-width:760px){.cardrow{grid-template-columns:repeat(2,1fr);gap:20px 16px;padding:0 20px}.dcard img{aspect-ratio:4/3}.ovgrid,.factgrid{grid-template-columns:1fr}.ovimg{aspect-ratio:16/9}}
 
 .koiband{max-width:880px;margin:1.1rem auto 0;height:76px;background:#000 url(images/koi_band.jpg) right center/auto 300% no-repeat;display:flex;align-items:center}
 .koitext{color:#fff;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;font-size:clamp(1.05rem,2.4vw,1.3rem);letter-spacing:.06em;margin:0;padding-left:1.6rem;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .koicap{max-width:880px;margin:.4rem auto 0;font-size:.75rem;color:#8a8a8a;text-align:right}
-
+@media (max-width:640px){.koiband{height:64px}.koitext{padding-left:1rem}}
 
 .hafter{height:32px;width:auto;vertical-align:-.45em;margin-left:.55rem}
+@media (max-width:640px){h2{font-size:1.38rem}.hafter{height:25px;vertical-align:-.38em;margin-left:.35rem}}
 
 .tkoi{height:50px;width:auto;vertical-align:-9px;margin-left:.9rem}
+@media (max-width:640px){.tkoi{height:42px;vertical-align:-7px;margin-left:.6rem}}
 
 .dbig{display:flex;align-items:center;flex-wrap:wrap}
 .tnote{font-size:.78rem;font-weight:400;color:#666;letter-spacing:0;max-width:200px;line-height:1.55;margin-left:.9rem}
+@media (max-width:640px){.tnote{flex-basis:100%;max-width:none;margin:.4rem 0 0}}
+
+.covers{display:flex;gap:1.4rem;justify-content:center;margin-top:1.8rem;flex-wrap:wrap}
+.cover{width:208px;flex:none}
+.cover .cv{position:relative;overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.18)}
+.cover img.ph{width:100%;height:100%;object-fit:cover;display:block}
+.cover .cvng{border:11px solid #ffcc00;aspect-ratio:3/4.1;background:#123}
+.cover .cvcnt{background:#fff;border:1px solid #ddd;aspect-ratio:3/4.1;display:flex;flex-direction:column}
+.cover .mast{position:absolute;top:.55rem;left:0;right:0;text-align:center;color:#fff;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:.86rem;letter-spacing:.14em;text-shadow:0 1px 6px rgba(0,0,0,.45);line-height:1.5}
+.cover .bot{position:absolute;bottom:.6rem;left:0;right:0;text-align:center;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.cover .cntmast{text-align:center;font-family:Georgia,"Times New Roman",serif;color:#111;padding:.7rem .4rem .5rem;line-height:1.3}
+.cover .cntmast .l1{font-size:1.02rem;font-weight:700;letter-spacing:.1em}
+.cover .cntmast .l2{font-size:.8rem;letter-spacing:.42em;margin-top:.15rem}
+.cover .cvcnt .phwrap{flex:1;overflow:hidden}
+.cover .cntbot{text-align:center;font-size:.68rem;font-weight:700;letter-spacing:.18em;color:#111;padding:.55rem .3rem .65rem}
+.cover figcaption{font-size:.72rem;color:#777;text-align:center;margin-top:.45rem}
+.coversnote{flex-basis:100%;text-align:center;font-size:.72rem;color:#999;margin-top:.1rem}
 
 .magstrip{margin:1.3rem 0 0}
 .magstrip img{width:100%;height:185px;object-fit:cover;object-position:center 58%;display:block}
 .magstrip figcaption{font-size:.72rem;color:#999;text-align:right;margin-top:.35rem}
-
-@media (max-width:640px){h2{font-size:1.38rem}.hafter{height:25px;vertical-align:-.38em;margin-left:.35rem}}
-@media (max-width:640px){.tkoi{height:42px;vertical-align:-7px;margin-left:.6rem}}
-@media (max-width:640px){.tnote{flex-basis:100%;max-width:none;margin:.4rem 0 0}}
+@media (max-width:640px){.magstrip img{height:150px}}
 </style>
 <style>
 .accessmapsec .amap { margin:.6rem 0; }
@@ -164,7 +211,6 @@ h2.withimg .hthumb{margin-left:auto;width:138px;height:58px;object-fit:cover;bor
 .prefmapsec .ppin.main { background:#b3402a; font-weight:700; }
 @media (max-width:640px){ .prefmapsec .ppin{ font-size:.66rem; padding:.08rem .38rem; } }
 </style>
-
 <style>
 .collage { margin:2.2rem 0; border-radius:14px; overflow:hidden; position:relative; }
 .collage a { display:block; text-decoration:none; }
@@ -179,7 +225,6 @@ h2.withimg .hthumb{margin-left:auto;width:138px;height:58px;object-fit:cover;bor
 .collage .btn { display:inline-block; background:#b3402a; color:#fff; padding:.55rem 1.3rem; border-radius:999px; font-weight:700; }
 @media (max-width:640px){ .collage .grid{ grid-template-rows:120px 120px; } .collage .shade h2{ font-size:1.3rem; } }
 </style>
-
 <style>
 .firstguide { max-width:880px; margin:1.3rem auto 0; padding:0 1.2rem; }
 .firstguide .box { background:#fff; border:1px solid #ddd5c3; border-left:5px solid #1f5c3d; padding:.85rem 1.1rem; font-size:.95rem; }
@@ -187,7 +232,6 @@ h2.withimg .hthumb{margin-left:auto;width:138px;height:58px;object-fit:cover;bor
 .firstguide p { margin:0; }
 main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 </style>
-
 <style>
 .factpanel { background:#fff; border:1px solid #ddd5c3; border-top:4px solid #b3402a; padding:1rem 1.2rem; margin:1.4rem 0 0; }
 .factpanel h2 { border:none; margin:0 0 .6rem; font-size:1.15rem; }
@@ -214,6 +258,14 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 <p class="koicap">The koi illustrations were generated with AI.</p>
 <p class="herolead">National Geographic and Condé Nast Traveler both picked Niigata Prefecture — and no other part of Japan. Here is what they saw, explained from Niigata itself.</p></div>
 <div style="max-width:880px;margin:0 auto;padding:.8rem 1.2rem 0;text-align:right;font-size:.9rem;"><a href="ja.html">日本語版はこちら</a> · <a href="fr.html">Version française</a></div>
+<div class="cardrow">
+<a class="dcard" href="niigata-city.html"><img src="images/callout_bridge.jpg" alt="Bandai Bridge"><div class="clab"><span class="cen">NIIGATA CITY</span><span class="cja">Niigata City</span></div></a>
+<a class="dcard" href="sake.html"><img src="images/ponshukan_bottles.jpg" alt="Sake bottles on shelves"><div class="clab"><span class="cen">SAKE BREWERIES</span><span class="cja">Sake Breweries</span></div></a>
+<a class="dcard" href="furumachi.html"><img src="images/callout_furumachi.jpg" alt="A street in Furumachi"><div class="clab"><span class="cen">FURUMACHI</span><span class="cja">Furumachi</span></div></a>
+<a class="dcard" href="sushi.html"><img src="images/sushi_kyodai.jpg" alt="A sushi counter"><div class="clab"><span class="cen">SUSHI</span><span class="cja">Sushi</span></div></a>
+<a class="dcard" href="tsubame-sanjo.html"><img src="images/tsubame_cutlery.jpg" alt="Cutlery from Sanjo and Tsubame"><div class="clab"><span class="cen">SANJO &amp; TSUBAME</span><span class="cja">Sanjo &amp; Tsubame</span></div></a>
+</div>
+
 <main>
 
 <section>
@@ -221,12 +273,10 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 </section>
 <section>
   <h2>Chosen twice<img class="hafter" src="images/koi_after_orange.jpg" alt=""></h2>
-  <p>In autumn 2026, two of America's leading travel magazines published their lists of where to go in 2027. Niigata Prefecture, on the Sea of Japan coast of Honshu, appears in both — as the <strong>only destination in Japan</strong> in each list. According to the Niigata Prefecture Tourism Association, it is the first time since 2013 that the same Japanese prefecture has been chosen by two of the US "big three" travel magazines (National Geographic, Condé Nast Traveler, Travel + Leisure) in the same year.</p>
-  <div class="badges">
+  <div class="factgrid"><div class="fleft"><p>In autumn 2026, two of America's leading travel magazines published their lists of where to go in 2027. Niigata Prefecture, on the Sea of Japan coast of Honshu, appears in both — as the <strong>only destination in Japan</strong> in each list. According to the Niigata Prefecture Tourism Association, it is the first time since 2013 that the same Japanese prefecture has been chosen by two of the US "big three" travel magazines (National Geographic, Condé Nast Traveler, Travel + Leisure) in the same year.</p><figure class="magstrip"><img src="images/magazines_table.jpg" alt=""><figcaption>The two magazines that chose Niigata. Image generated with AI.</figcaption></figure></div><div class="badges">
     <div class="badge"><strong>National Geographic — Best of the World 2027</strong>25 destinations, announced 20 October 2026. Niigata's reasons: the Echigo-Tsumari Art Triennale and a centuries-old fermentation culture.</div>
     <div class="badge"><strong>Condé Nast Traveler — The 27 Best Places to Go in 2027</strong>27 destinations, announced 13 November 2026. Niigata's headline: "landscapes reimagined through art" — a model of regenerative travel beyond the big cities.</div>
-  </div>
-<figure class="magstrip"><img src="images/magazines_table.jpg" alt=""><figcaption>The two magazines that chose Niigata. Image generated with AI.</figcaption></figure>
+  </div></div>
 </section>
 
 
