@@ -1227,6 +1227,10 @@ def seo_transform(fname, s):
     m = PAGES[fname]
     if 'rel="canonical"' in s:
         s = OLD_BLOCK.sub("", s, count=1)
+    # Always refresh the meta description from PAGES (pages created by copying
+    # another page otherwise keep that page's description forever).
+    s = re.sub(r'<meta name="description" content="[^"]*">',
+               lambda mo: '<meta name="description" content="' + esc(m["desc"]) + '">', s, count=1)
     if '<meta name="description"' not in s:
         desc_line = '<meta name="description" content="' + esc(m["desc"]) + '">'
         s = re.sub(r"(</title>)", lambda mo: mo.group(1) + "\n" + desc_line, s, count=1)
@@ -1239,10 +1243,12 @@ def seo_transform(fname, s):
         fail(f"{fname}: no meta description anchor found")
     return s.replace(anchor, anchor + "\n" + block(fname, m).rstrip(), 1)
 
+BUILD_DATE = __import__("datetime").date.today().isoformat()
+
 def _urlset(urls):
     body = "\n".join(f"""  <url>
     <loc>{u}</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>{BUILD_DATE}</lastmod>
   </url>""" for u in urls)
     return """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1260,9 +1266,9 @@ def sitemap_files():
         files[f"sitemap-{lang}.xml"] = _urlset(by_lang[lang])
     index_entries = "\n".join(f"""  <sitemap>
     <loc>{ROOT}sitemap-{lang}.xml</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>{BUILD_DATE}</lastmod>
   </sitemap>""" for lang in ("en", "ja", "fr"))
-    files["sitemap.xml"] = """<?xml version="1.0" encoding="UTF-8"?>
+    files["sitemap.xml"] = f"""<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 """ + index_entries + "\n</sitemapindex>\n"
     return files
@@ -1285,6 +1291,16 @@ NAV_CSS = """.sitenav { position:sticky; top:0; z-index:60; background:#1d2a24; 
 .sitenav a.cur { color:#e8b64c; font-weight:700; }
 .sitenav .langs { margin-left:auto; font-size:.85rem; }
 .sitenav .langs a { color:#b9c4bb; }
+.hamb{display:none}
+@media (max-width:760px){
+.sitenav .in{display:none}
+.sitenav.open .in{display:flex;flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:.55rem;padding:.7rem 1.2rem .9rem}
+.sitenav .langs{margin-left:0}
+.hamb{display:flex;align-items:center;gap:.5rem;background:none;border:none;color:#e9e4d8;font-size:.9rem;padding:.55rem 1.2rem;cursor:pointer;width:100%}
+.hamb .bars{display:inline-flex;flex-direction:column;gap:4px}
+.hamb .bars i{display:block;width:20px;height:2px;background:#e9e4d8}
+.hamb .cur2{font-weight:700;color:#e8b64c}
+}
 """
 NAV_SECTIONS = ["special", "city", "sake", "furumachi", "sushi", "tsubame"]
 NAV_LABELS = {
@@ -1318,6 +1334,19 @@ def section_of(fname):
         return "tsubame"
     return None
 
+HAMB_JS = """<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var nav=document.querySelector('.sitenav'); if(!nav) return;
+  var cur=nav.querySelector('a.cur');
+  var isJa=(document.documentElement.lang||'').indexOf('ja')===0;
+  var b=document.createElement('button');
+  b.className='hamb'; b.setAttribute('aria-label', isJa?'\u30e1\u30cb\u30e5\u30fc':'Menu');
+  b.innerHTML='<span class="bars"><i></i><i></i><i></i></span><span class="cur2">'+(cur?cur.textContent:(isJa?'\u30e1\u30cb\u30e5\u30fc':'Menu'))+'</span>';
+  b.addEventListener('click',function(){ nav.classList.toggle('open'); });
+  nav.insertBefore(b, nav.firstChild);
+});
+</script>"""
+
 def nav_transform(fname, s):
     """Insert the shared site navigation bar (rebuilt fresh each run)."""
     lang = LANG_OF.get(fname)
@@ -1333,7 +1362,9 @@ def nav_transform(fname, s):
         for i, k in enumerate(NAV_SECTIONS))
     nav = (f'<nav class="sitenav"><div class="in">'
            f'{items}<span class="langs">{langlinks}</span></div></nav>')
+    s = re.sub(r"\n?<script>\ndocument\.addEventListener\('DOMContentLoaded',function\(\)\{\n  var nav=document\.querySelector\('\.sitenav'\).*?</script>", "", s, flags=re.S)
     s = s.replace("</head>", "<style>\n" + NAV_CSS + "</style>\n</head>", 1)
+    s = s.replace("</body>", HAMB_JS + "\n</body>", 1)
     s = re.sub(r"(<body[^>]*>)", lambda mo: mo.group(1) + "\n" + nav, s, count=1)
     return s
 
