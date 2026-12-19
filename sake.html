@@ -73,6 +73,16 @@
 .sitenav a.cur { color:#e8b64c; font-weight:700; }
 .sitenav .langs { margin-left:auto; font-size:.85rem; }
 .sitenav .langs a { color:#b9c4bb; }
+.hamb{display:none}
+@media (max-width:760px){
+.sitenav .in{display:none}
+.sitenav.open .in{display:flex;flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:.55rem;padding:.7rem 1.2rem .9rem}
+.sitenav .langs{margin-left:0}
+.hamb{display:flex;align-items:center;gap:.5rem;background:none;border:none;color:#e9e4d8;font-size:.9rem;padding:.55rem 1.2rem;cursor:pointer;width:100%}
+.hamb .bars{display:inline-flex;flex-direction:column;gap:4px}
+.hamb .bars i{display:block;width:20px;height:2px;background:#e9e4d8}
+.hamb .cur2{font-weight:700;color:#e8b64c}
+}
 </style>
 </head>
 <body>
@@ -216,5 +226,17 @@
 </main>
 <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var nav=document.querySelector('.sitenav'); if(!nav) return;
+  var cur=nav.querySelector('a.cur');
+  var isJa=(document.documentElement.lang||'').indexOf('ja')===0;
+  var b=document.createElement('button');
+  b.className='hamb'; b.setAttribute('aria-label', isJa?'メニュー':'Menu');
+  b.innerHTML='<span class="bars"><i></i><i></i><i></i></span><span class="cur2">'+(cur?cur.textContent:(isJa?'メニュー':'Menu'))+'</span>';
+  b.addEventListener('click',function(){ nav.classList.toggle('open'); });
+  nav.insertBefore(b, nav.firstChild);
+});
+</script>
 </body>
 </html>

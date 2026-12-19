@@ -64,8 +64,6 @@
 .sitenav a.cur { color:#e8b64c; font-weight:700; }
 .sitenav .langs { margin-left:auto; font-size:.85rem; }
 .sitenav .langs a { color:#b9c4bb; }
-</style>
-<style>
 .hamb{display:none}
 @media (max-width:760px){
 .sitenav .in{display:none}
@@ -144,8 +142,8 @@ document.addEventListener('DOMContentLoaded',function(){
   var cur=nav.querySelector('a.cur');
   var isJa=(document.documentElement.lang||'').indexOf('ja')===0;
   var b=document.createElement('button');
-  b.className='hamb'; b.setAttribute('aria-label', isJa?'\u30e1\u30cb\u30e5\u30fc':'Menu');
-  b.innerHTML='<span class="bars"><i></i><i></i><i></i></span><span class="cur2">'+(cur?cur.textContent:(isJa?'\u30e1\u30cb\u30e5\u30fc':'Menu'))+'</span>';
+  b.className='hamb'; b.setAttribute('aria-label', isJa?'メニュー':'Menu');
+  b.innerHTML='<span class="bars"><i></i><i></i><i></i></span><span class="cur2">'+(cur?cur.textContent:(isJa?'メニュー':'Menu'))+'</span>';
   b.addEventListener('click',function(){ nav.classList.toggle('open'); });
   nav.insertBefore(b, nav.firstChild);
 });
