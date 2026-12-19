@@ -248,6 +248,8 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 .sitenav a.cur { color:#e8b64c; font-weight:700; }
 .sitenav .langs { margin-left:auto; font-size:.85rem; }
 .sitenav .langs a { color:#b9c4bb; }
+</style>
+<style>
 .hamb{display:none}
 @media (max-width:760px){
 .sitenav .in{display:none}
@@ -259,14 +261,26 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 .hamb .cur2{font-weight:700;color:#e8b64c}
 }
 </style>
+
+<style>
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.heroart{position:relative;max-width:1080px;margin:34px auto 0}
+.heroart img{width:100%;height:auto;display:block}
+.visover{position:absolute;left:0;right:0;bottom:0;padding:2.6rem 1.4rem .9rem;background:linear-gradient(transparent,rgba(0,0,0,.58));color:#fff}
+.visover p{margin:0;font-size:1.02rem;line-height:1.75;max-width:680px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.vislang{text-align:right;margin-top:.4rem;font-size:.9rem}
+.vislang a{color:#fff}
+.headmeta{max-width:1080px;margin:.35rem auto 0;display:flex;justify-content:space-between;font-size:.78rem;color:#666}
+@media (max-width:640px){.visover p{font-size:.94rem;line-height:1.7}.headmeta{flex-direction:column;gap:.1rem}}
+</style>
 </head>
 <body>
 <nav class="sitenav"><div class="in"><a href="fr.html" class="cur">Dossier Niigata 2027</a><a href="niigata-city-fr.html">Niigata (ville)</a><a href="sake-fr.html">Brasseries de saké</a><a href="furumachi-fr.html">Furumachi</a><a href="sushi-fr.html">Sushi</a><a href="tsubame-sanjo-fr.html">Sanjo et Tsubame</a><span class="langs"><a href="index.html">English</a> · <a href="ja.html">日本語</a></span></div></nav>
-<div class="dlead"><h1 class="dbig">Niigata 2027<img class="tkoi" src="images/koi_after_pair.jpg" alt=""><span class="tnote">Les nishikigoi sont nés ici — à Ojiya et Yamakoshi, dans la préfecture de Niigata.</span></h1>
-<div class="koiband"><p class="koitext">Parcourir le Niigata que le monde a choisi.</p></div>
-<p class="koicap">Les illustrations de koï ont été générées par IA.</p>
-<p class="herolead">National Geographic et Condé Nast Traveler ont tous deux choisi la préfecture de Niigata — et aucune autre région du Japon. Voici ce qu'ils y ont vu, expliqué depuis Niigata même.</p></div>
-<div style="max-width:880px;margin:0 auto;padding:.8rem 1.2rem 0;text-align:right;font-size:.9rem;"><a href="index.html">English version</a> · <a href="ja.html">日本語版</a></div>
+<h1 class="sr">Niigata 2027</h1>
+<div class="heroart"><img src="images/hero_art.jpg" alt="Rizières en terrasses de Hoshitoge et carpes koï">
+<div class="visover"><p>National Geographic et Condé Nast Traveler ont tous deux choisi la préfecture de Niigata — et aucune autre région du Japon. Voici ce qu'ils y ont vu, expliqué depuis Niigata même.</p>
+<div class="vislang"><a href="index.html">English version</a> · <a href="ja.html">日本語版</a></div></div></div>
+<div class="headmeta"><span>Les nishikigoi sont nés ici — à Ojiya et Yamakoshi, dans la préfecture de Niigata.</span><span>Les illustrations de koï ont été générées par IA.</span></div>
 <div class="cardrow">
 <a class="dcard" href="niigata-city-fr.html"><img src="images/callout_bridge.jpg" alt="Le pont Bandai"><div class="clab"><span class="cen">NIIGATA CITY</span><span class="cja">Ville de Niigata</span></div></a>
 <a class="dcard" href="sake-fr.html"><img src="images/ponshukan_bottles.jpg" alt="Bouteilles de saké sur des étagères"><div class="clab"><span class="cen">SAKE BREWERIES</span><span class="cja">Brasseries de saké</span></div></a>
@@ -454,8 +468,8 @@ document.addEventListener('DOMContentLoaded',function(){
   var cur=nav.querySelector('a.cur');
   var isJa=(document.documentElement.lang||'').indexOf('ja')===0;
   var b=document.createElement('button');
-  b.className='hamb'; b.setAttribute('aria-label', isJa?'メニュー':'Menu');
-  b.innerHTML='<span class="bars"><i></i><i></i><i></i></span><span class="cur2">'+(cur?cur.textContent:(isJa?'メニュー':'Menu'))+'</span>';
+  b.className='hamb'; b.setAttribute('aria-label', isJa?'\u30e1\u30cb\u30e5\u30fc':'Menu');
+  b.innerHTML='<span class="bars"><i></i><i></i><i></i></span><span class="cur2">'+(cur?cur.textContent:(isJa?'\u30e1\u30cb\u30e5\u30fc':'Menu'))+'</span>';
   b.addEventListener('click',function(){ nav.classList.toggle('open'); });
   nav.insertBefore(b, nav.firstChild);
 });
