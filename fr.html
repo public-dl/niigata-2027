@@ -282,15 +282,21 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 .vislang{margin-top:.45rem}
 .vislang a{color:#0b6e4f}
 }
+
+.heroart canvas{position:absolute;inset:0;width:100%;height:100%}
+#koibtn{position:absolute;bottom:4%;right:1.6%;background:rgba(4,26,19,.6);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:50%;width:clamp(26px,3vw,42px);aspect-ratio:1;cursor:pointer;z-index:3;line-height:1}
+.vistag{z-index:2}
+.visover{position:static;background:none;padding:.9rem .2rem 0;color:#222;max-width:880px;margin:0 auto}
+.visover p{color:#222;text-shadow:none;max-width:none}
+.vislang a{color:#0b6e4f}
 </style>
 </head>
 <body>
 <nav class="sitenav"><div class="in"><a href="fr.html" class="cur">Dossier Niigata 2027</a><a href="niigata-city-fr.html">Niigata (ville)</a><a href="sake-fr.html">Brasseries de saké</a><a href="furumachi-fr.html">Furumachi</a><a href="sushi-fr.html">Sushi</a><a href="tsubame-sanjo-fr.html">Sanjo et Tsubame</a><span class="langs"><a href="index.html">English</a> · <a href="ja.html">日本語</a></span></div></nav>
 <h1 class="sr">Niigata 2027</h1>
-<div class="heroart"><img src="images/hero_art.jpg" alt="Rizières en terrasses de Hoshitoge et carpes koï">
-<p class="vistag">Un coup d’œil sur le Niigata que le monde a choisi.</p>
+<div class="heroart"><img src="images/hero_bg.jpg" alt="Rizières en terrasses de Hoshitoge et carpes koï"><canvas id="koicanvas" width="2048" height="768" aria-hidden="true"></canvas><p class="vistag">Un coup d’œil sur le Niigata que le monde a choisi.</p><button id="koibtn" type="button" aria-label="再生／一時停止">Ⅱ</button></div>
 <div class="visover"><p>National Geographic et Condé Nast Traveler ont tous deux choisi la préfecture de Niigata — et aucune autre région du Japon. Voici ce qu'ils y ont vu, expliqué depuis Niigata même.</p>
-<div class="vislang"><a href="index.html">English version</a> · <a href="ja.html">日本語版</a></div></div></div>
+<div class="vislang"><a href="index.html">English version</a> · <a href="ja.html">日本語版</a></div></div>
 <div class="headmeta"><span>Les nishikigoi sont nés ici — à Ojiya et Yamakoshi, dans la préfecture de Niigata.</span><span>Les illustrations de koï ont été générées par IA.</span></div>
 <div class="cardrow">
 <a class="dcard" href="niigata-city-fr.html"><img src="images/callout_bridge.jpg" alt="Le pont Bandai"><div class="clab"><span class="cen">NIIGATA CITY</span><span class="cja">Ville de Niigata</span></div></a>
@@ -484,6 +490,27 @@ document.addEventListener('DOMContentLoaded',function(){
   b.addEventListener('click',function(){ nav.classList.toggle('open'); });
   nav.insertBefore(b, nav.firstChild);
 });
+</script>
+
+<script>
+const c=document.getElementById('koicanvas').getContext('2d'),button=document.getElementById('koibtn'),fish=new Image(),{sin,cos,PI}=Math;
+let t=0,last=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function swim(i){
+ const p=t*PI/12,beat=(i?19:14)*p+2*i+.32*sin(3*p),drift=p+i*.7;
+ const length=i?328:488;
+ let x=(i?1290:1390)+120*cos(drift),y=(i?473:277)+30*sin(2*drift)+5*sin(beat),z=0;
+ const pitch=(i?-.14:.035)+.085*cos(2*drift);
+ for(let j=0;j<410;j++){
+ const u=j/410,phase=beat-5.7*u, yaw=.12+.86*u*u*sin(phase), tilt=pitch+.30*u*u*cos(phase);
+ const step=length/410,dx=step*cos(yaw)*cos(tilt),dy=step*sin(tilt);
+ const h=length*.31*(1+z/1800)*(1+.05*sin(phase)*u);
+ c.drawImage(fish,44+j*2,i?225:0,2,225,x,y-h*.5,dx+.68,h);
+ x+=dx;y+=dy;z+=step*sin(yaw)*cos(tilt);
+ }}
+function draw(){c.clearRect(0,0,2048,768);swim(0);swim(1);button.textContent=paused?'\u25B6':'\u2161'}
+function frame(now){if(paused)return;if(last)t+=Math.min(.06,(now-last)/1000);last=now;draw();requestAnimationFrame(frame)}
+button.onclick=()=>{paused=!paused;last=0;draw();if(!paused)requestAnimationFrame(frame)};
+fish.onload=()=>{draw();requestAnimationFrame(frame)};fish.src='images/hero_fish.png';
 </script>
 </body>
 </html>
