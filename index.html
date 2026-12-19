@@ -100,6 +100,33 @@
 h2.withimg{display:flex;align-items:center;gap:1rem}
 h2.withimg .hthumb{margin-left:auto;width:138px;height:58px;object-fit:cover;border-radius:6px;flex:none}
 @media (max-width:640px){h2.withimg .hthumb{width:104px;height:48px}}
+
+.dlead{max-width:880px;margin:2.1rem auto 0}
+.dbig{font-size:clamp(1.9rem,4.6vw,2.9rem);font-weight:800;letter-spacing:-.01em;line-height:1.05;color:#111}
+.ovgrid{display:grid;grid-template-columns:1fr 300px;gap:1.8rem;align-items:start}
+.ovgrid p{margin:0;line-height:1.95}
+.ovimg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+
+
+.koiband{max-width:880px;margin:1.1rem auto 0;height:76px;background:#000 url(images/koi_band.jpg) right center/auto 300% no-repeat;display:flex;align-items:center}
+.koitext{color:#fff;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;font-size:clamp(1.05rem,2.4vw,1.3rem);letter-spacing:.06em;margin:0;padding-left:1.6rem;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.koicap{max-width:880px;margin:.4rem auto 0;font-size:.75rem;color:#8a8a8a;text-align:right}
+
+
+.hafter{height:44px;width:auto;vertical-align:-.62em;margin-left:.6rem}
+
+.tkoi{height:66px;width:auto;vertical-align:-12px;margin-left:1rem}
+
+.dbig{display:flex;align-items:center;flex-wrap:wrap}
+.tnote{font-size:.78rem;font-weight:400;color:#666;letter-spacing:0;max-width:200px;line-height:1.55;margin-left:.9rem}
+
+.magstrip{margin:1.3rem 0 0}
+.magstrip img{width:100%;height:185px;object-fit:cover;object-position:center 58%;display:block}
+.magstrip figcaption{font-size:.72rem;color:#999;text-align:right;margin-top:.35rem}
+
+@media (max-width:640px){h2{font-size:1.38rem}.hafter{height:25px;vertical-align:-.38em;margin-left:.35rem}}
+@media (max-width:640px){.tkoi{height:42px;vertical-align:-7px;margin-left:.6rem}}
+@media (max-width:640px){.tnote{flex-basis:100%;max-width:none;margin:.4rem 0 0}}
 </style>
 <style>
 .accessmapsec .amap { margin:.6rem 0; }
@@ -182,30 +209,24 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 </head>
 <body>
 <nav class="sitenav"><div class="in"><a href="index.html" class="cur">Niigata 2027 Special</a><a href="niigata-city.html">Niigata City</a><a href="sake.html">Sake Breweries</a><a href="furumachi.html">Furumachi</a><a href="sushi.html">Sushi</a><a href="tsubame-sanjo.html">Sanjo & Tsubame</a><span class="langs"><a href="ja.html">日本語</a> · <a href="fr.html">Français</a></span></div></nav>
-<header class="hero">
-  <img src="images/hoshitoge_kaii.jpg" alt="Illustration of the snow-covered Hoshitoge rice terraces, Tokamachi">
-  <div class="title">
-    <h1>Tour the Niigata the world chose.</h1>
-  </div>
-</header>
-<p class="herocredit">The illustration above was generated with AI, based on a photograph of the snow-covered Hoshitoge rice terraces (Tokamachi City). The sunset illustration by the headings was also generated with AI.</p>
-<p class="herolead">National Geographic and Condé Nast Traveler both picked Niigata Prefecture — and no other part of Japan. Here is what they saw, explained from Niigata itself.</p>
-
-
+<div class="dlead"><h1 class="dbig">Niigata 2027<img class="tkoi" src="images/koi_after_pair.jpg" alt=""><span class="tnote">Nishikigoi were born here — in Ojiya and Yamakoshi, Niigata.</span></h1>
+<div class="koiband"><p class="koitext">Tour the Niigata the world chose.</p></div>
+<p class="koicap">The koi illustrations were generated with AI.</p>
+<p class="herolead">National Geographic and Condé Nast Traveler both picked Niigata Prefecture — and no other part of Japan. Here is what they saw, explained from Niigata itself.</p></div>
 <div style="max-width:880px;margin:0 auto;padding:.8rem 1.2rem 0;text-align:right;font-size:.9rem;"><a href="ja.html">日本語版はこちら</a> · <a href="fr.html">Version française</a></div>
 <main>
 
-<section class="faintbg">
-<h2 class="withimg">Niigata 2027 — The Niigata the Two Magazines Chose<img class="hthumb" src="images/fact_bg_sunset.jpg" alt="Sunset over the Sea of Japan, rice terraces in front and Sado Island on the horizon" title="Sunset over the Sea of Japan"></h2>
-<p>In autumn 2026, National Geographic and Condé Nast Traveler named Niigata among the places to go in 2027. Most of their reasons lie not in Niigata City but across the prefecture: the Echigo-Tsumari Art Triennale, a centuries-old culture of fermentation, snow country and the island of Sado. This page gathers the prefecture the magazines saw.</p>
+<section>
+<h2>Niigata 2027 — The Niigata the Two Magazines Chose<img class="hafter" src="images/koi_after_pair.jpg" alt=""></h2><div class="ovgrid"><p>In autumn 2026, National Geographic and Condé Nast Traveler named Niigata among the places to go in 2027. Most of their reasons lie not in Niigata City but across the prefecture: the Echigo-Tsumari Art Triennale, a centuries-old culture of fermentation, snow country and the island of Sado. This page gathers the prefecture the magazines saw.</p><img class="ovimg" src="images/kiyotsu.jpg" alt="Kiyotsu Gorge, Tokamachi"></div>
 </section>
-<section class="faintbg2">
-  <h2 class="withimg">Chosen twice<img class="hthumb" src="images/kiyotsu_tunnel.jpg" alt="The Kiyotsu Gorge tunnel and its reflecting pool (Tokamachi City)" title="Kiyotsu Gorge (Tokamachi City)"></h2>
+<section>
+  <h2>Chosen twice<img class="hafter" src="images/koi_after_orange.jpg" alt=""></h2>
   <p>In autumn 2026, two of America's leading travel magazines published their lists of where to go in 2027. Niigata Prefecture, on the Sea of Japan coast of Honshu, appears in both — as the <strong>only destination in Japan</strong> in each list. According to the Niigata Prefecture Tourism Association, it is the first time since 2013 that the same Japanese prefecture has been chosen by two of the US "big three" travel magazines (National Geographic, Condé Nast Traveler, Travel + Leisure) in the same year.</p>
   <div class="badges">
     <div class="badge"><strong>National Geographic — Best of the World 2027</strong>25 destinations, announced 20 October 2026. Niigata's reasons: the Echigo-Tsumari Art Triennale and a centuries-old fermentation culture.</div>
     <div class="badge"><strong>Condé Nast Traveler — The 27 Best Places to Go in 2027</strong>27 destinations, announced 13 November 2026. Niigata's headline: "landscapes reimagined through art" — a model of regenerative travel beyond the big cities.</div>
   </div>
+<figure class="magstrip"><img src="images/magazines_table.jpg" alt=""><figcaption>The two magazines that chose Niigata. Image generated with AI.</figcaption></figure>
 </section>
 
 
@@ -216,7 +237,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 
 
 <section>
-  <h2>Reason one: art across 200 villages</h2>
+  <h2>Reason one: art across 200 villages<img class="hafter" src="images/koi_after_pair.jpg" alt=""></h2>
   <p class="locline"><span class="loctag">Tokamachi &amp; Tsunan</span>About 1 h 10 min by train from Niigata Station, or 1 h 30 min by car — a mountain region some 60 km south of Niigata City.</p>
   <p>Both magazines lead with the <strong><a href="https://www.echigo-tsumari.jp/triennale/">Echigo-Tsumari Art Triennale</a></strong>, one of the world's largest art festivals, held in the mountain villages of Tokamachi and Tsunan. Its 10th edition runs from <strong>17 July to 7 November 2027</strong>. Artworks stand in rice fields, closed schools and empty houses across some 200 villages — art used, as Condé Nast Traveler put it, to revive a rural region of terraced paddies and beech forest, the landscape Japanese call <em>satoyama</em>.</p>
   <div class="cols">
@@ -244,7 +265,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
   <p>And eat while you are there. Tokamachi, the Triennale's main stage, is also one of Niigata's great soba towns — the home of hegisoba. Three names to know: <strong><a href="https://www.kojimaya.co.jp/">Kojimaya Sōhonten</a></strong>, founded in 1922, whose first master is credited with the funori-seaweed binder itself; <strong>Yoshiya</strong>, a hegisoba-and-tempura shop once favoured by the artist Tarō Okamoto; and <strong>Matsuo</strong> in Matsudai, serving hand-cut funori soba with mountain-vegetable tempura right beside the artworks.</p>
 </section>
 <section>
-<h2>Reason two: a culture of fermentation</h2>
+<h2>Reason two: a culture of fermentation<img class="hafter" src="images/koi_after_orange.jpg" alt=""></h2>
 <p class="locline"><span class="loctag">Nagaoka, Yuzawa &amp; Niigata City</span>Settaya is in Nagaoka (about 25 min by Shinkansen from Niigata Station); Ponshukan is at Echigo-Yuzawa Station in Yuzawa (about 40 min by Shinkansen) and at Niigata Station.</p>
 <p>National Geographic's second reason is taste. Niigata's heavy snow, pure water and rice have supported centuries of fermentation — sake, miso and soy sauce. The prefecture has <strong>88 sake breweries</strong>, more than any other in Japan, and in winter many open their doors for tastings.</p>
 <p>In <strong>Settaya</strong>, a brewing district of Nagaoka City, a self-guided walking route of about a mile — the “Hakko Trip” — links an old miso storehouse, a historic dango shop and bakery, and a sake brewery founded in 1548. Nagaoka is also home to <strong>HAKKO HOUSE</strong>, a one-group-a-day food stay opened in 2022, where chef Sho Suzuki serves an 11-course menu built entirely on fermented foods, each course paired with sake. The place to taste it all is <strong><a href="https://ponshukan.com/en/niigata/">Ponshukan</a></strong>, the sake hall inside Echigo-Yuzawa Station — the gateway to the Triennale country. For ¥500, its wall of tasting machines pours five small cups of your choice, drawn from the flagship labels of breweries across the prefecture. Niigata City has its own Ponshukan inside Niigata Station, too.</p>
@@ -284,7 +305,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 <span class="btn">To the Niigata City page →</span></div>
 </a></section>
 <section>
-  <h2>Snow country, and an island of gold</h2>
+  <h2>Snow country, and an island of gold<img class="hafter" src="images/koi_after_pair.jpg" alt=""></h2>
   <p class="locline"><span class="loctag">Yuzawa &amp; Sado</span>GALA Yuzawa is about 40 min by Shinkansen from Niigata Station; Sado is about 65 min by jetfoil from Niigata Port.</p>
   <p>Niigata is one of the snowiest inhabited places on Earth — up to 12 metres (40 feet) of snow can fall in its mountains — with <strong>55 ski resorts</strong>, from Yuzawa (about an hour from Tokyo by bullet train) to Myoko. Offshore lies <strong>Sado Island</strong>, whose gold mines were inscribed as a UNESCO World Heritage Site in 2024. In summer 2027 the island's Earth Celebration festival, built around the Kodo taiko drummers, marks its 40th edition; the island is also home to the revived toki crested ibis and the little tarai-bune tub boats.</p>
   <p>Yuzawa's access is spectacular in itself: a ropeway toward the slopes leaves just minutes from Echigo-Yuzawa Station, and in winter the Shinkansen opens <strong>GALA Yuzawa Station</strong> — a seasonal station directly connected to the ski slopes. Step off the train, and you are at the gondola.</p>
@@ -307,7 +328,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 </section>
 
 <section>
-  <h2>And from a local: what we would add</h2>
+  <h2>And from a local: what we would add<img class="hafter" src="images/koi_after_orange.jpg" alt=""></h2>
   <p class="locline"><span class="loctag">Niigata City</span>Every dish on this page can be eaten in Niigata City.</p>
   <p>This guide is made by someone who lives in Niigata Prefecture. The two magazines chose well — but they only had a page each. Living here, we would add these.</p>
   <ul>
@@ -332,7 +353,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
   </div>
 </section>
 <section class="prefmapsec">
-<h2>Where they are</h2>
+<h2>Where they are<img class="hafter" src="images/koi_after_pair.jpg" alt=""></h2>
 <figure class="pmap"><div class="ppos"><img src="images/pref_map_illust_wide.jpg" alt="Illustrated map of Niigata Prefecture">
 <span class="ppin main" style="left:53.9%;top:32.4%">Niigata City</span>
 <span class="ppin " style="left:40.1%;top:28.0%">Sado</span>
@@ -345,7 +366,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
 </div><figcaption>An illustrated map of Niigata Prefecture made with AI from a Google Earth aerial photograph. The dots show the cities and towns introduced on this page.</figcaption></figure>
 </section>
 <section>
-  <h2>Getting there</h2>
+  <h2>Getting there<img class="hafter" src="images/koi_after_orange.jpg" alt=""></h2>
   <ul>
     <li><strong>Tokyo → Echigo-Yuzawa:</strong> about 1 hour by Jōetsu Shinkansen. From here, most Triennale visitors ride the Hokuhoku Line on to Matsudai or Tokamachi station, in the heart of the art country — so the Ponshukan tasting wall inside Echigo-Yuzawa Station is on almost every visitor's route. The town is also the setting of <em>Snow Country</em>, the novel by Nobel laureate Yasunari Kawabata.</li>
     <li><strong>Rock fans, remember the name Yuzawa:</strong> every July, the Fuji Rock Festival fills the Naeba ski resort in Yuzawa Town — Japan's biggest outdoor music festival. Oasis, Radiohead, Bob Dylan and Björk have all played its main stage.</li>
@@ -355,7 +376,7 @@ main .firstguide { padding:0; margin:1.3rem 0 0; max-width:none; }
   </ul>
 </section>
 <section>
-  <h2>Read the originals</h2>
+  <h2>Read the originals<img class="hafter" src="images/koi_after_pair.jpg" alt=""></h2>
   <ul>
     <li><a href="https://www.nationalgeographic.com/travel/article/best-of-the-world-2027">National Geographic — Best of the World 2027</a> and its <a href="https://www.nationalgeographic.com/travel/best-of-the-world-2027/article/niigata-japan">Niigata guide</a></li>
     <li><a href="https://www.cntraveler.com/story/27-best-places-to-go-in-2027">Condé Nast Traveler — The 27 Best Places to Go in 2027</a></li>
