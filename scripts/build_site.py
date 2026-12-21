@@ -458,7 +458,7 @@ def build_en():
   <p>Powered by <a href="https://public-dl.github.io/wooltech/">WoolTech</a></p>
 </footer>
 </main>
-<script data-goatcounter="https://niigata2027.goatcounter.com/count"
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V89F3SBB1J'); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>"""
@@ -509,7 +509,7 @@ def build_ja():
   <p>Powered by <a href="https://public-dl.github.io/wooltech/">WoolTech</a></p>
 </footer>
 </main>
-<script data-goatcounter="https://niigata2027.goatcounter.com/count"
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V89F3SBB1J'); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>"""
@@ -563,7 +563,7 @@ def build_fr():
   <p>Powered by <a href="https://public-dl.github.io/wooltech/">WoolTech</a></p>
 </footer>
 </main>
-<script data-goatcounter="https://niigata2027.goatcounter.com/count"
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V89F3SBB1J'); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>"""
@@ -803,7 +803,7 @@ def furumachi_page(lang):
   <p>Powered by <a href="https://public-dl.github.io/wooltech/">WoolTech</a></p>
 </footer>
 </main>
-<script data-goatcounter="https://niigata2027.goatcounter.com/count"
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V89F3SBB1J'); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>"""
@@ -950,7 +950,7 @@ map.on('zoomend', () => {{ if (namesOverride === null) updateLabels(); }});
 namesBox.addEventListener('change', () => {{ namesOverride = namesBox.checked; updateLabels(); }});
 updateLabels();
 </script>
-<script data-goatcounter="https://niigata2027.goatcounter.com/count"
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V89F3SBB1J'); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>"""
@@ -1134,7 +1134,7 @@ map.on('zoomend', () => {{ if (namesOverride === null) updateLabels(); }});
 namesBox.addEventListener('change', () => {{ namesOverride = namesBox.checked; updateLabels(); }});
 updateLabels();
 </script>
-<script data-goatcounter="https://niigata2027.goatcounter.com/count"
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-V89F3SBB1J'); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>"""
