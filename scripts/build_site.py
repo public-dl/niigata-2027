@@ -1223,7 +1223,7 @@ def breweries_geojson(brews):
     return {"type": "FeatureCollection", "features": features}
 
 def seo_transform(fname, s):
-    """The apply_seo.py logic, in memory: refresh the SEO head block."""
+    """The apply_seo.py logic, in memory: refresh the SEO head block."""; add_ga4 = lambda s: s.replace('<script data-goatcounter="https://niigata2027.goatcounter.com/count"', '<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-V89F3SBB1J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-V89F3SBB1J"); </script> <script data-goatcounter="https://niigata2027.goatcounter.com/count"', 1) if "G-V89F3SBB1J" not in s else s
     m = PAGES[fname]
     if 'rel="canonical"' in s:
         s = OLD_BLOCK.sub("", s, count=1)
@@ -1241,7 +1241,7 @@ def seo_transform(fname, s):
             break
     if not anchor:
         fail(f"{fname}: no meta description anchor found")
-    return s.replace(anchor, anchor + "\n" + block(fname, m).rstrip(), 1)
+    return add_ga4(s.replace(anchor, anchor + "\n" + block(fname, m).rstrip(), 1))
 
 BUILD_DATE = __import__("datetime").date.today().isoformat()
 
