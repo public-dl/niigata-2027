@@ -1,14 +1,70 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-21",
  "total": 181,
  "counts": {
-  "ok": 146,
+  "ok": 124,
   "dead": 0,
-  "restricted": 33,
-  "error": 2
+  "restricted": 30,
+  "error": 27
  },
  "dead": [],
  "errors": [
+  [
+   "酒蔵",
+   "朝日酒造株式会社",
+   "https://www.asahi-shuzo.co.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "千代の光酒造株式会社",
+   "http://www.chiyonohikari.com",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "株式会社DHC酒造",
+   "http://bairi.net/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "柏露酒造株式会社",
+   "http://www.hakuroshuzo.co.jp",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "白龍酒造株式会社",
+   "http://hakuryu-sake.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "王紋酒造株式会社",
+   "https://aumont.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "池浦酒造株式会社",
+   "http://ikeura-shuzo.com",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "今代司酒造株式会社",
+   "http://imayotsukasa.co.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
   [
    "酒蔵",
    "猪又酒造株式会社",
@@ -18,8 +74,127 @@
   ],
   [
    "酒蔵",
+   "金鵄盃酒造株式会社",
+   "http://www.kinshihai.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "麒麟山酒造株式会社",
+   "http://www.kirinzan.co.jp",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "近藤酒造株式会社",
+   "https://kondo-shuzo.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
    "諸橋酒造株式会社",
    "http://www.morohashi-shuzo.co.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "お福酒造株式会社",
+   "https://ofuku-shuzo.co.jp",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "恩田酒造株式会社",
+   "http://www.maitsuru.com",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "合資会社竹田酒造店",
+   "http://www.katafune.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "田中酒造株式会社",
+   "http://www.noutaka.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "津南醸造株式会社",
+   "https://tsunan-sake.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "酒蔵",
+   "魚沼酒造株式会社",
+   "http://www.tenjinkk.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "料亭 鍋茶屋",
+   "https://www.nabedyaya.co.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "古町 五常",
+   "https://gojoh.net",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "新潟 日本橋",
+   "https://www.niigata-nihonnbashi.jp/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "日本料理 蘭（あららぎ）",
+   "https://araragi-niigata.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "港すし",
+   "https://3710-sushi.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "鮨はたけやま",
+   "https://sushi-hatakeyama.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "ONUZIM（オヌジム）",
+   "https://www.onuzim.com/",
+   "error",
+   "URLError: <urlopen error timed out>"
+  ],
+  [
+   "古町",
+   "リストランテ イタリアーノ イン サリータ",
+   "https://lasalita-niigata.com/",
    "error",
    "URLError: <urlopen error timed out>"
   ]
@@ -34,22 +209,8 @@
   ],
   [
    "酒蔵",
-   "合資会社竹田酒造店",
-   "http://www.katafune.jp/",
-   "restricted",
-   "403"
-  ],
-  [
-   "酒蔵",
    "雪椿酒造株式会社",
    "http://www.yukitsubaki.co.jp/",
-   "restricted",
-   "403"
-  ],
-  [
-   "古町",
-   "料亭 鍋茶屋",
-   "https://www.nabedyaya.co.jp/",
    "restricted",
    "403"
   ],
@@ -225,13 +386,6 @@
    "古町",
    "ラーメン 古町 浦咲",
    "https://tabelog.com/niigata/A1501/A150101/15020010/",
-   "restricted",
-   "403"
-  ],
-  [
-   "古町",
-   "リストランテ イタリアーノ イン サリータ",
-   "https://lasalita-niigata.com/",
    "restricted",
    "403"
   ],

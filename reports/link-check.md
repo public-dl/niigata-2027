@@ -1,9 +1,34 @@
-# リンクチェック 2026-12-14
-対象 181 件（酒蔵と古町の公式リンク等）: 正常 146 / リンク切れ 0 / 制限の可能性 33 / エラー 2
+# リンクチェック 2026-12-21
+対象 181 件（酒蔵と古町の公式リンク等）: 正常 124 / リンク切れ 0 / 制限の可能性 30 / エラー 27
 
 ## エラー（5xx・接続不可など）
+- [古町] ONUZIM（オヌジム） — https://www.onuzim.com/ （URLError: <urlopen error timed out>）
+- [古町] リストランテ イタリアーノ イン サリータ — https://lasalita-niigata.com/ （URLError: <urlopen error timed out>）
+- [古町] 古町 五常 — https://gojoh.net （URLError: <urlopen error timed out>）
+- [古町] 料亭 鍋茶屋 — https://www.nabedyaya.co.jp/ （URLError: <urlopen error timed out>）
+- [古町] 新潟 日本橋 — https://www.niigata-nihonnbashi.jp/ （URLError: <urlopen error timed out>）
+- [古町] 日本料理 蘭（あららぎ） — https://araragi-niigata.com/ （URLError: <urlopen error timed out>）
+- [古町] 港すし — https://3710-sushi.com/ （URLError: <urlopen error timed out>）
+- [古町] 鮨はたけやま — https://sushi-hatakeyama.com/ （URLError: <urlopen error timed out>）
+- [酒蔵] お福酒造株式会社 — https://ofuku-shuzo.co.jp （URLError: <urlopen error timed out>）
+- [酒蔵] 今代司酒造株式会社 — http://imayotsukasa.co.jp/ （URLError: <urlopen error timed out>）
+- [酒蔵] 千代の光酒造株式会社 — http://www.chiyonohikari.com （URLError: <urlopen error timed out>）
+- [酒蔵] 合資会社竹田酒造店 — http://www.katafune.jp/ （URLError: <urlopen error timed out>）
+- [酒蔵] 恩田酒造株式会社 — http://www.maitsuru.com （URLError: <urlopen error timed out>）
+- [酒蔵] 朝日酒造株式会社 — https://www.asahi-shuzo.co.jp/ （URLError: <urlopen error timed out>）
+- [酒蔵] 柏露酒造株式会社 — http://www.hakuroshuzo.co.jp （URLError: <urlopen error timed out>）
+- [酒蔵] 株式会社DHC酒造 — http://bairi.net/ （URLError: <urlopen error timed out>）
+- [酒蔵] 池浦酒造株式会社 — http://ikeura-shuzo.com （URLError: <urlopen error timed out>）
+- [酒蔵] 津南醸造株式会社 — https://tsunan-sake.com/ （URLError: <urlopen error timed out>）
 - [酒蔵] 猪又酒造株式会社 — http://www.tsukimizunoike.com/ （URLError: <urlopen error timed out>）
+- [酒蔵] 王紋酒造株式会社 — https://aumont.jp/ （URLError: <urlopen error timed out>）
+- [酒蔵] 田中酒造株式会社 — http://www.noutaka.jp/ （URLError: <urlopen error timed out>）
+- [酒蔵] 白龍酒造株式会社 — http://hakuryu-sake.com/ （URLError: <urlopen error timed out>）
 - [酒蔵] 諸橋酒造株式会社 — http://www.morohashi-shuzo.co.jp/ （URLError: <urlopen error timed out>）
+- [酒蔵] 近藤酒造株式会社 — https://kondo-shuzo.com/ （URLError: <urlopen error timed out>）
+- [酒蔵] 金鵄盃酒造株式会社 — http://www.kinshihai.com/ （URLError: <urlopen error timed out>）
+- [酒蔵] 魚沼酒造株式会社 — http://www.tenjinkk.com/ （URLError: <urlopen error timed out>）
+- [酒蔵] 麒麟山酒造株式会社 — http://www.kirinzan.co.jp （URLError: <urlopen error timed out>）
 
 ## アクセス制限の可能性（401/403など、自動アクセス遮断）
 - [古町] Bar Laric — https://tabelog.com/niigata/A1501/A150101/15021619/ （403）
@@ -23,12 +48,10 @@
 - [古町] カフェ&バー スープ — https://tabelog.com/niigata/A1501/A150101/15018764/ （403）
 - [古町] クチーナ ヴィットーリア — https://tabelog.com/niigata/A1501/A150101/15025156/ （403）
 - [古町] ラーメン 古町 浦咲 — https://tabelog.com/niigata/A1501/A150101/15020010/ （403）
-- [古町] リストランテ イタリアーノ イン サリータ — https://lasalita-niigata.com/ （403）
 - [古町] ワインバー コルク — https://tabelog.com/niigata/A1501/A150101/15015206/ （403）
 - [古町] 中国料理 慶龍飯店 — https://tabelog.com/niigata/A1501/A150101/15004909/ （403）
 - [古町] 寿し処 天狗 — https://tabelog.com/niigata/A1501/A150101/15001734/ （403）
 - [古町] 慶 — https://tabelog.com/niigata/A1501/A150101/15002752/ （403）
-- [古町] 料亭 鍋茶屋 — https://www.nabedyaya.co.jp/ （403）
 - [古町] 料理とお酒 すずむら — https://tabelog.com/niigata/A1501/A150101/15018580/ （403）
 - [古町] 新堀寿司 — https://tabelog.com/niigata/A1501/A150101/15001547/ （403）
 - [古町] 新潟古町 ぽん酒がぁる — https://www.facebook.com/PonsyuGirl （400）
@@ -37,5 +60,4 @@
 - [古町] 町家 — https://tabelog.com/niigata/A1501/A150101/15023995/ （403）
 - [古町] 翁寿し — https://tabelog.com/niigata/A1501/A150101/15001306/ （403）
 - [酒蔵] 久須美酒造株式会社 — https://www.facebook.com/profile.php?id=100057280607069 （400）
-- [酒蔵] 合資会社竹田酒造店 — http://www.katafune.jp/ （403）
 - [酒蔵] 雪椿酒造株式会社 — http://www.yukitsubaki.co.jp/ （403）
