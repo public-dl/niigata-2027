@@ -1,70 +1,14 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "total": 181,
  "counts": {
-  "ok": 124,
+  "ok": 123,
   "dead": 0,
-  "restricted": 30,
-  "error": 27
+  "restricted": 56,
+  "error": 2
  },
  "dead": [],
  "errors": [
-  [
-   "酒蔵",
-   "朝日酒造株式会社",
-   "https://www.asahi-shuzo.co.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "千代の光酒造株式会社",
-   "http://www.chiyonohikari.com",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "株式会社DHC酒造",
-   "http://bairi.net/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "柏露酒造株式会社",
-   "http://www.hakuroshuzo.co.jp",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "白龍酒造株式会社",
-   "http://hakuryu-sake.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "王紋酒造株式会社",
-   "https://aumont.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "池浦酒造株式会社",
-   "http://ikeura-shuzo.com",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "今代司酒造株式会社",
-   "http://imayotsukasa.co.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
   [
    "酒蔵",
    "猪又酒造株式会社",
@@ -74,127 +18,8 @@
   ],
   [
    "酒蔵",
-   "金鵄盃酒造株式会社",
-   "http://www.kinshihai.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "麒麟山酒造株式会社",
-   "http://www.kirinzan.co.jp",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "近藤酒造株式会社",
-   "https://kondo-shuzo.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
    "諸橋酒造株式会社",
    "http://www.morohashi-shuzo.co.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "お福酒造株式会社",
-   "https://ofuku-shuzo.co.jp",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "恩田酒造株式会社",
-   "http://www.maitsuru.com",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "合資会社竹田酒造店",
-   "http://www.katafune.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "田中酒造株式会社",
-   "http://www.noutaka.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "津南醸造株式会社",
-   "https://tsunan-sake.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "酒蔵",
-   "魚沼酒造株式会社",
-   "http://www.tenjinkk.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "料亭 鍋茶屋",
-   "https://www.nabedyaya.co.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "古町 五常",
-   "https://gojoh.net",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "新潟 日本橋",
-   "https://www.niigata-nihonnbashi.jp/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "日本料理 蘭（あららぎ）",
-   "https://araragi-niigata.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "港すし",
-   "https://3710-sushi.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "鮨はたけやま",
-   "https://sushi-hatakeyama.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "ONUZIM（オヌジム）",
-   "https://www.onuzim.com/",
-   "error",
-   "URLError: <urlopen error timed out>"
-  ],
-  [
-   "古町",
-   "リストランテ イタリアーノ イン サリータ",
-   "https://lasalita-niigata.com/",
    "error",
    "URLError: <urlopen error timed out>"
   ]
@@ -209,6 +34,20 @@
   ],
   [
    "酒蔵",
+   "雪と里山醸造所",
+   "https://www.instagram.com/snow_satoyama/",
+   "restricted",
+   "429"
+  ],
+  [
+   "酒蔵",
+   "合資会社竹田酒造店",
+   "http://www.katafune.jp/",
+   "restricted",
+   "403"
+  ],
+  [
+   "酒蔵",
    "雪椿酒造株式会社",
    "http://www.yukitsubaki.co.jp/",
    "restricted",
@@ -216,10 +55,52 @@
   ],
   [
    "古町",
+   "酒と飯 古今",
+   "https://www.instagram.com/saketomeshi_cocon/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "古町さいとう",
+   "https://www.instagram.com/furumachisaito/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "柳都古町 旬菜 すゞ家",
+   "https://www.instagram.com/suzuya_ryuto_furumachi",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "料亭 鍋茶屋",
+   "https://www.nabedyaya.co.jp/",
+   "restricted",
+   "403"
+  ],
+  [
+   "古町",
+   "あがの割烹 千原六助",
+   "https://www.instagram.com/chihara.rokusuke/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
    "さい三郎",
    "https://tabelog.com/niigata/A1501/A150101/15005829/",
    "restricted",
    "403"
+  ],
+  [
+   "古町",
+   "ひとてま小皿 くわばら",
+   "https://www.instagram.com/hitotema_kuwabara",
+   "restricted",
+   "429"
   ],
   [
    "古町",
@@ -234,6 +115,13 @@
    "https://tabelog.com/niigata/A1501/A150101/15015177/",
    "restricted",
    "403"
+  ],
+  [
+   "古町",
+   "腹ぺこむっこ",
+   "https://www.instagram.com/harapecomucco/",
+   "restricted",
+   "429"
   ],
   [
    "古町",
@@ -279,10 +167,38 @@
   ],
   [
    "古町",
+   "居酒屋 ひゃくさい",
+   "https://www.instagram.com/hyakusai.furumachi/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "佐渡自然食レストラン 貴支",
+   "https://www.instagram.com/sado_takashi0901",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "兄弟寿し",
+   "https://www.instagram.com/kyodaisushi_niigata/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
    "新堀寿司",
    "https://tabelog.com/niigata/A1501/A150101/15001547/",
    "restricted",
    "403"
+  ],
+  [
+   "古町",
+   "すし 黒衣",
+   "https://www.instagram.com/sushi_kurogo/",
+   "restricted",
+   "429"
   ],
   [
    "古町",
@@ -363,10 +279,24 @@
   ],
   [
    "古町",
+   "winebar Chouette",
+   "https://www.instagram.com/wine_bar_chouette",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
    "ワインバー コルク",
    "https://tabelog.com/niigata/A1501/A150101/15015206/",
    "restricted",
    "403"
+  ],
+  [
+   "古町",
+   "ワイン屋えいち",
+   "https://www.instagram.com/wine_eichi/",
+   "restricted",
+   "429"
   ],
   [
    "古町",
@@ -377,6 +307,13 @@
   ],
   [
    "古町",
+   "Jyozo",
+   "https://www.instagram.com/jyozo2009",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
    "くまじ（孫四郎そば）",
    "https://tabelog.com/niigata/A1501/A150101/15021911/",
    "restricted",
@@ -384,10 +321,52 @@
   ],
   [
    "古町",
+   "西堀そば",
+   "https://www.instagram.com/nishibori_soba/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "らぁめん 倉井",
+   "https://www.instagram.com/ramen_kurai/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
    "ラーメン 古町 浦咲",
    "https://tabelog.com/niigata/A1501/A150101/15020010/",
    "restricted",
    "403"
+  ],
+  [
+   "古町",
+   "めん処 乃木",
+   "https://www.instagram.com/mendokoro_nogi/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "リストランテ イタリアーノ イン サリータ",
+   "https://lasalita-niigata.com/",
+   "restricted",
+   "403"
+  ],
+  [
+   "古町",
+   "おこめとぶどう こふ",
+   "https://www.instagram.com/risoevitigno.cof.it/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "bistro meiku（ビストロメイク）",
+   "https://www.instagram.com/bistro___meiku",
+   "restricted",
+   "429"
   ],
   [
    "古町",
@@ -405,10 +384,38 @@
   ],
   [
    "古町",
+   "ふるまち見上",
+   "https://www.instagram.com/furumachi.mikami/",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "旬菜中華 十嵐",
+   "https://www.instagram.com/tougarasi2023",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
    "中国料理 慶龍飯店",
    "https://tabelog.com/niigata/A1501/A150101/15004909/",
    "restricted",
    "403"
+  ],
+  [
+   "古町",
+   "小皿中華 non-",
+   "https://www.instagram.com/non_kozara_chuka",
+   "restricted",
+   "429"
+  ],
+  [
+   "古町",
+   "宇呀（うが）",
+   "https://www.instagram.com/restaurant_uga/",
+   "restricted",
+   "429"
   ]
  ]
 }
